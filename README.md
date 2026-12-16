@@ -4,8 +4,8 @@ Trivia Quiz page + API: pick a world (Star Trek, Star Wars, Marvel, the Arrowver
 and get a multiple-choice quiz about that world's people, places, ships and peoples. Answer on the
 page (each question shows at once whether it was right, and the sentence of the article it rests
 on), print it with its answers in a line at the foot, or ask for the answers. Java app (Spring
-Boot, port 8098). New 2026-12-15 (cluster-build#54): in cluster-build's composite build; not yet
-in Forgejo, CI or under launchd.
+Boot, port 8098). New 2026-12-15 (cluster-build#54): in Forgejo, CI and cluster-build's composite
+build since 2026-12-16; not yet under launchd.
 
 Playing asks no model and no other service: the questions were written ahead of time and come
 with the app, one file per world (`src/main/resources/questions/<topic>.json`).
