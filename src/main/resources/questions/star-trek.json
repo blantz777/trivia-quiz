@@ -1,0 +1,890 @@
+[
+  {
+    "article" : "James T. Kirk",
+    "kind" : "character",
+    "text" : "Which male Human Starfleet officer, born in 2233 in Iowa, served as captain of the Constitution class starship USS Enterprise (NCC-1701)?",
+    "quote" : "The highly decorated Kirk served as the commanding officer of the Constitution class starship USS Enterprise (NCC-1701) and the Constitution II class starship USS Enterprise (NCC-1701-A), where he served Federation interests as an explorer, soldier, diplomat, and time traveler."
+  },
+  {
+    "article" : "Jean-Luc Picard",
+    "kind" : "character",
+    "text" : "Which Starfleet officer, born on July 13, 2305 in La Barre, France, later commanded the USS Enterprise‑D and the USS Enterprise‑E?",
+    "quote" : "The highlights of his career were centered around assignments as commanding officer of the Federation starships USS Stargazer (NCC-2893), USS Enterprise (NCC-1701-D), and the USS Enterprise (NCC-1701-E)."
+  },
+  {
+    "article" : "Chakotay",
+    "kind" : "character",
+    "text" : "Which Human male of Nicarao descent served as a Starfleet officer, joined the Maquis, and later became the first officer of the USS Voyager under Captain Janeway?",
+    "quote" : "After his ship, the Val Jean, was transported and subsequently destroyed in the Delta Quadrant, he joined the crew of the starship USS Voyager as its first officer under Captain Kathryn Janeway during their seven-year journey back to Earth."
+  },
+  {
+    "article" : "Spock",
+    "kind" : "character",
+    "text" : "Which male Human/Vulcan hybrid served as science officer aboard the USS Enterprise (NCC-1701) and later became a Federation ambassador?",
+    "quote" : "Spock – whose full name was generally considered unpronounceable by Humans – was a male Human/Vulcan hybrid who lived during the 23rd and 24th centuries, and who became one of the most distinguished and respected figures in the United Federation of Planets."
+  },
+  {
+    "article" : "Kathryn Janeway",
+    "kind" : "character",
+    "text" : "Which Human Federation Starfleet officer commanded the USS Voyager during its journey through the Delta Quadrant?",
+    "quote" : "Admiral Kathryn M. Janeway was a 24th and early 25th century Starfleet officer."
+  },
+  {
+    "article" : "Worf",
+    "kind" : "character",
+    "text" : "Which Klingon warrior and Starfleet officer, son of Mogh and husband of Jadzia Dax, was the first Klingon in Starfleet?",
+    "quote" : "Worf – son of Mogh, of the Klingon House of Martok, of the Human family Rozhenko; mate to K'Ehleyr, father to Alexander Rozhenko, and husband to Jadzia Dax; Starfleet officer and soldier of the Empire; bane of the House of Duras; slayer of Gowron; Federation ambassador to Qo'noS – was one of the most influential Klingons of the latter half of the 24th century."
+  },
+  {
+    "article" : "Christopher Pike",
+    "kind" : "character",
+    "text" : "Which 23rd‑century male Human Starfleet officer, born in Mojave, California, served as commanding officer of the USS Enterprise (NCC‑1701)?",
+    "quote" : "Christopher \"Chris\" Pike was a 23rd century male Human Federation Starfleet officer who was perhaps best known for serving as the commanding officer of the USS Enterprise (NCC-1701)."
+  },
+  {
+    "article" : "William T. Riker",
+    "kind" : "character",
+    "text" : "Which human Starfleet officer served as first officer for fifteen years on the USS Enterprise-D and later commanded the USS Titan?",
+    "quote" : "William Thomas \"Will\" Riker was a 24th century male Human Starfleet officer."
+  },
+  {
+    "article" : "Battle of Genesis",
+    "kind" : "event",
+    "text" : "Which 2285 clash between a Klingon Bird-of-Prey and the USS Enterprise in the Mutara sector’s terraforming‑planet resulted in both vessels’ destruction?",
+    "quote" : "This confrontation took place in 2285 and involved the crew of a Klingon Bird-of-Prey, under the command of Kruge, entering conflict with Starfleet forces in orbit and on the surface of the planet Genesis."
+  },
+  {
+    "article" : "Data",
+    "kind" : "character",
+    "text" : "Which Soong-type android, the first to join Starfleet and who sacrificed himself in 2379, was later resurrected as Daystrom Android M-5-10?",
+    "quote" : "Lieutenant Commander Data was a Soong-type android, the first and only such being ever to enter Starfleet."
+  },
+  {
+    "article" : "The Doctor",
+    "kind" : "character",
+    "text" : "Which emergency medical holographic program became chief medical officer for a seven‑year journey through the Delta Quadrant?",
+    "quote" : "\"The Doctor\" (also known as just \"Doctor\" or \"Doc\") was USS Voyager's Emergency Medical Holographic program (or \"EMH\") and chief medical officer during the ship's seven-year journey through the Delta Quadrant."
+  },
+  {
+    "article" : "Jonathan Archer",
+    "kind" : "character",
+    "text" : "Which 22nd‑century human Starfleet officer captained United Earth's first full‑fledged starship and made first contact with Klingons, Andorians and Xindi?",
+    "quote" : "In that role, he was responsible for greatly expanding United Earth's presence in the Alpha and Beta Quadrants, and making first contact with more than a dozen species, among them Klingons, Andorians, and Xindi."
+  },
+  {
+    "article" : "Deanna Troi",
+    "kind" : "character",
+    "text" : "Which half‑Betazoid Starfleet officer served as counselor on the Enterprise‑D and later transferred to the Titan, and is married to William T. Riker?",
+    "quote" : "She served as the counselor aboard the USS Enterprise (NCC-1701-D) and the USS Enterprise (NCC-1701-E)."
+  },
+  {
+    "article" : "Carol Freeman",
+    "kind" : "character",
+    "text" : "Which female Human Starfleet captain, commander of the USS Cerritos and mother of Beckett Mariner, is married to Alonzo?",
+    "quote" : "spouse: Alonzo Freeman (husband)"
+  },
+  {
+    "article" : "Tom Paris",
+    "kind" : "character",
+    "text" : "Which 24th‑century human Starfleet officer, son of a Starfleet admiral, served as Voyager’s flight control officer after being dishonorably discharged and joining the Maquis?",
+    "quote" : "Thomas Eugene \"Tom\" Paris was a 24th century Human Starfleet officer who served for seven years as flight control officer of the Federation starship USS Voyager, under the command of Captain Kathryn Janeway."
+  },
+  {
+    "article" : "Seven of Nine",
+    "kind" : "character",
+    "text" : "Which human female Starfleet captain, born Annika Hansen and liberated from the Borg in 2374, assumed command of the USS Enterprise‑G by 2402?",
+    "quote" : "Seven, formal designation Seven of Nine, was a human female Starfleet captain active in the late 24th and early 25th centuries."
+  },
+  {
+    "article" : "Dukat",
+    "kind" : "character",
+    "text" : "Which Cardassian military officer served as Prefect of Bajor and later became ruler of the Cardassian Union after negotiating its entry into the Dominion?",
+    "quote" : "Dukat, S.G. was a Cardassian military officer who served as Prefect of Bajor in the final years of the Bajoran Occupation."
+  },
+  {
+    "article" : "CGI",
+    "kind" : "object",
+    "text" : "What is the relatively advanced computer‑aided method of producing on‑screen illusory effects that distinguishes post‑production visual effects from live set effects?",
+    "quote" : "CGI, or computer-generated imaging (or imagery), is a relatively advanced computer-aided, or digital, method of producing on-screen illusory effects to depict imaginary events and/or settings."
+  },
+  {
+    "article" : "Earth",
+    "kind" : "place",
+    "text" : "Which third planet in the Sol system, a Class M world with a single natural satellite named Luna, is described?",
+    "quote" : "The planet had one natural satellite, named Luna, and many artificial satellites."
+  },
+  {
+    "article" : "Prime Directive",
+    "kind" : "object",
+    "text" : "What Starfleet principle, described as the embodiment of non‑interference with other cultures and upheld by officers even at the cost of their lives?",
+    "quote" : "The Prime Directive, also known as Starfleet Command General Order 1, the Non-Interference Directive, or the principle of non-interference, was the embodiment of one of Starfleet's most important ethical principles: noninterference with other cultures and civilizations."
+  },
+  {
+    "article" : "Benjamin Sisko",
+    "kind" : "character",
+    "text" : "Which Starfleet captain, born in 2332 in New Orleans and later known as the Emissary of the Prophets, commanded Deep Space 9?",
+    "quote" : "Benjamin Lafayette \"Ben\" Sisko, was a well known Human male Starfleet commanding officer who was perhaps best known for his seven-year assignment aboard starbase Deep Space 9 in the Bajor sector."
+  },
+  {
+    "article" : "Nyota Uhura",
+    "kind" : "character",
+    "text" : "Which female Human Starfleet officer, born in 2237 in Kenya and later commanded the USS Leondegrance, served from the mid‑23rd through the early‑24th century?",
+    "quote" : "Nyota Uhura was a female Human Starfleet officer who served from the mid-23rd through the early 24th century."
+  },
+  {
+    "article" : "Battlestar Galactica",
+    "kind" : "ship",
+    "text" : "Which capital warship, commanded by Adama, leads the refugee fleet searching for Earth?",
+    "quote" : "Led by, Humanity's last surviving capital warship, called a \"battlestar battlestar\" and under the command of Commander Adama (TOS) Adama, a \"The Fleet (TOS) Rag Tag Refugee Fleet\" carrying the last few remaining Humans, sets out to find the lost and mythical thirteenth colony of mankind, only known as \"Earth\"."
+  },
+  {
+    "article" : "Paramount Network",
+    "kind" : "organization",
+    "text" : "Which American basic cable television channel, formerly Spike and rebranded in January 2018, is owned by a Skydance Corporation division and headquartered at the studio lot in Los Angeles?",
+    "quote" : "On 18 January 2018, by which time the broadcaster was now fully owned by (new) Viacom, Spike was rebranded as the Paramount Network, though the majority of the foreign subsidiaries initially kept the \"Spike\" brand without the \"TV\" qualifier however."
+  },
+  {
+    "article" : "Michael Burnham",
+    "kind" : "character",
+    "text" : "Which female 23rd‑century Human Starfleet officer, raised on Vulcan by Sarek and Amanda, served as first officer aboard the USS Shenzhou in 2256?",
+    "quote" : "Admiral Michael Burnham was a female 23rd century Human Starfleet officer raised on Vulcan by Ambassador Sarek and Amanda Grayson following the death of her parents."
+  },
+  {
+    "article" : "USS Enterprise",
+    "kind" : "ship",
+    "text" : "Which 23rd‑century Federation Constitution‑class starship, registry NCC‑1701, served as the Federation flagship from 2245 until its scuttling in 2285?",
+    "quote" : "The USS Enterprise (NCC-1701) was a 23rd century Federation Constitution class starship operated by Starfleet, and the first Federation starship to bear the name Enterprise. During its career, the Enterprise served as the Federation flagship and was in service from 2245 to 2285."
+  },
+  {
+    "article" : "Tuvok",
+    "kind" : "character",
+    "text" : "Which Vulcan male served as a junior science officer on the Excelsior under Hikaru Sulu and later as chief security on Voyager?",
+    "quote" : "Tuvok was a Vulcan male who served in Starfleet twice during the late 23rd century, and again in the mid-24th century, where he served under two legendary captains."
+  },
+  {
+    "article" : "Beverly Crusher",
+    "kind" : "character",
+    "text" : "Which female Human served as chief medical officer of the USS Enterprise-D and later became head of Starfleet Medical in the 24th century?",
+    "quote" : "Beverly C. Crusher, MD (née Howard) was a female Human who notably served as the chief medical officer of the USS Enterprise (NCC-1701-D) and the USS Enterprise (NCC-1701-E), both under the command of Captain Jean-Luc Picard, in the 24th century."
+  },
+  {
+    "article" : "Hikaru Sulu",
+    "kind" : "character",
+    "text" : "Who served aboard the USS Enterprise (NCC-1701) and later became the commanding officer of the USS Excelsior (NCC-2000)?",
+    "quote" : "Over a period of four decades, Sulu served aboard at least three different Federation starships, including the USS Enterprise (NCC-1701), and the USS Enterprise (NCC-1701-A), before finally becoming the commanding officer of the USS Excelsior (NCC-2000)."
+  },
+  {
+    "article" : "Klingon history",
+    "kind" : "other",
+    "text" : "Which article describes the violent but colorful past of a people, their creation myth at Qui'Tu, and Kahless defeating Molor with the first bat'leth?",
+    "quote" : "Kahless the Unforgettable, a commoner, emerged as a champion of the people, and stood against Molor's troops at Qam-Chee."
+  },
+  {
+    "article" : "Ni'Var",
+    "kind" : "place",
+    "text" : "Which inhabited M-class planet orbiting 40 Eridani A, renamed after the post‑Burn era and rejoined the Federation in 3190, was formerly known as Vulcan?",
+    "quote" : "Ni'Var, formerly Vulcan, was an inhabited M-class planet orbiting the star 40 Eridani A in the Vulcan system."
+  },
+  {
+    "article" : "Odo",
+    "kind" : "character",
+    "text" : "Which Changeling served as chief of security on Deep Space 9 and was studied by Doctor Mora for seven years before rebelling against him?",
+    "quote" : "Odo was a Changeling who served as chief of security aboard the space station Terok Nor, later known as Deep Space 9."
+  },
+  {
+    "article" : "Transporter",
+    "kind" : "object",
+    "text" : "What subspace device uses matter-energy conversion to beam objects instantly between locations?",
+    "quote" : "The transporter was a type of teleportation machine, or simply teleporter."
+  },
+  {
+    "article" : "USS Voyager",
+    "kind" : "ship",
+    "text" : "Which Intrepid‑class starship, registry NCC‑74656, completed an unscheduled seven‑year journey across the Delta Quadrant from 2371 to 2378?",
+    "quote" : "The USS Voyager (NCC-74656) was a 24th century Federation Intrepid class starship operated by Starfleet from 2371 to 2378."
+  },
+  {
+    "article" : "T'Pol",
+    "kind" : "character",
+    "text" : "Which female Vulcan was the first to serve aboard a Human ship for a substantial period in the mid‑22nd century?",
+    "quote" : "She was the first Vulcan to serve aboard a Human ship for any substantial period."
+  },
+  {
+    "article" : "Romulan history",
+    "kind" : "other",
+    "text" : "Which article details the rise of a people from Vulcan emigrants to an interstellar empire and mentions a Garden of Eden‑like myth called Vorta Vor?",
+    "quote" : "Romulan history describes the rise of the Romulan people from being a group of Vulcan emigrants to an interstellar empire."
+  },
+  {
+    "article" : "Matter-energy conversion",
+    "kind" : "other",
+    "text" : "Which process, observed in a sun’s natural activity and replicated by transporters, involves turning a substance into radiation and then back again?",
+    "quote" : "Matter-energy conversion was the process in which matter was transferred to energy and back to matter again."
+  },
+  {
+    "article" : "Quark",
+    "kind" : "character",
+    "text" : "Which 24th‑century Ferengi owned a bar on Deep Space 9 and briefly served as Grand Nagus in 2369?",
+    "quote" : "Quark was a 24th century Ferengi and the eponymous proprietor of Quark's Bar, Grill, Gaming House and Holosuite Arcade on space station Deep Space 9 (previously known as Terok Nor); in 2369, he also served as Grand Nagus of the Ferengi Alliance for a few days."
+  },
+  {
+    "article" : "Mirror universe",
+    "kind" : "place",
+    "text" : "Which parallel dimension, coexisting in the same space on another dimensional plane, was first recorded as visited by Kirk in 2267 but actually encountered by Discovery a decade earlier?",
+    "quote" : "The mirror universe was a parallel universe widely recorded as first being visited by James T. Kirk and several officers from the USS Enterprise (NCC-1701) in 2267, though in reality already encountered by the USS Discovery around a decade earlier."
+  },
+  {
+    "article" : "Kira Nerys",
+    "kind" : "character",
+    "text" : "Which Bajoran who was a major then colonel in the Bajoran Militia, served as liaison officer on Deep Space 9 and later commanded the station?",
+    "quote" : "Kira Nerys was a major, later colonel, in the Bajoran Militia, following years in the Bajoran Resistance during the Cardassian Occupation and a Starfleet commander for a brief period during 2375."
+  },
+  {
+    "article" : "Montgomery Scott",
+    "kind" : "character",
+    "text" : "Which human Starfleet officer born in Scotland in 2222 served as chief engineer of both the USS Enterprise (NCC-1701) and the USS Enterprise (NCC-1701-A) under Captain Kirk?",
+    "quote" : "For a period of nearly thirty years, he served as the chief engineer of both the USS Enterprise (NCC-1701) and the USS Enterprise (NCC-1701-A), both under the command of Captain James T. Kirk."
+  },
+  {
+    "article" : "Zefram Cochrane",
+    "kind" : "character",
+    "text" : "Which human scientist invented warp drive and became the first recorded human to travel faster than light, prompting official first contact with the Vulcans?",
+    "quote" : "He was the inventor of warp drive on Earth and became the first recorded Human to travel faster than light, prompting official first contact with the Vulcans."
+  },
+  {
+    "article" : "Borg history",
+    "kind" : "other",
+    "text" : "Which article details the Delta Quadrant origin, a 1484 encounter with the Vaadwaur, and assimilation of thousands of systems by 2373?",
+    "quote" : "By 1484, the Borg had encountered the Vaadwaur, but they had assimilated only a handful of star systems of the Delta Quadrant."
+  },
+  {
+    "article" : "Holographic duplicate",
+    "kind" : "object",
+    "text" : "Which term describes a re‑creation of a biological or technological lifeform, sentient or not, serving as a doppelgänger for its counterpart?",
+    "quote" : "A holographic duplicate was a holographic re-creation of a biological or technological lifeform, including other holograms, that was either a sentient or non-sentient doppelgänger of their respective counterpart."
+  },
+  {
+    "article" : "Miles O'Brien",
+    "kind" : "character",
+    "text" : "Which 24th‑century Human senior chief petty officer, born in Ireland in 2328, served as transporter chief on the USS Enterprise‑D before becoming chief of operations on Deep Space 9?",
+    "quote" : "Senior Chief Petty Officer Miles Edward O'Brien was a 24th century Human Starfleet non-commissioned officer who, following his service during the Federation-Cardassian War, served as transporter chief on board the USS Enterprise (NCC-1701-D) for several years before being promoted to chief of operations aboard starbase Deep Space 9."
+  },
+  {
+    "article" : "Michael Eddington",
+    "kind" : "character",
+    "text" : "Which former Starfleet security officer on Deep Space 9 resigned to join the Maquis and was killed in 2373?",
+    "quote" : "Michael Eddington was a Starfleet security officer assigned to space station Deep Space 9. He became disillusioned with Starfleet and the Federation, and joined the Maquis, becoming a leading member."
+  },
+  {
+    "article" : "B'Elanna Torres",
+    "kind" : "character",
+    "text" : "Which Human/Klingon hybrid born on Kessik IV later became chief engineer of the USS Dauntless?",
+    "quote" : "She would later serve as chief engineer on the USS Dauntless (NCC-80816), under the command of Admiral Janeway."
+  },
+  {
+    "article" : "Christine Chapel",
+    "kind" : "character",
+    "text" : "Which female Human Starfleet officer served in the medical department aboard the USS Enterprise from the late 2250s to the 2270s before later working at Starfleet Headquarters in the 2280s?",
+    "quote" : "Christine Chapel was a female Human Starfleet officer who lived during the 23rd century. She served in the medical department, a subsection of the sciences division, aboard the USS Enterprise (NCC-1701) from the late 2250s to the 2270s, before later serving at Starfleet Headquarters during the 2280s."
+  },
+  {
+    "article" : "Scope",
+    "kind" : "object",
+    "text" : "Which device, adopted by Starfleet in April 2151 for science stations on NX‑class starships, has two halves separated by a thin metallic silver divider and a lower half that retracts into a hidden recess?",
+    "quote" : "By April 2151, an early scope had been designed and adopted by Starfleet for science station use on NX class starships."
+  },
+  {
+    "article" : "USS Defiant",
+    "kind" : "ship",
+    "text" : "Which 24th‑century Federation prototype warship, designed for combat, served against the Borg and the Klingon Empire and was destroyed at the Second Battle of Chin'toka?",
+    "quote" : "Designed primarily for combat, the ship would serve with distinction in conflicts against the Klingon Empire and the Borg, as well as several key battles of the Dominion War before its destruction at the Second Battle of Chin'toka."
+  },
+  {
+    "article" : "Klingon",
+    "kind" : "species",
+    "text" : "Which humanoid warrior species originated from the planet Qo'noS and became an endangered species after the Burn?",
+    "quote" : "Klingons (tlhIngan in Klingonese) were a humanoid warrior species that originated from the planet Qo'noS (pronounced Kronos), an M-class planet in the Beta Quadrant."
+  },
+  {
+    "article" : "Enterprise",
+    "kind" : "ship",
+    "text" : "Which starship, launched in 2151 as the first warp‑5 capable vessel and the first Earth ship equipped with a transporter, was the culmination of the NX Project?",
+    "quote" : "The NX-01 was the first NX class starship, launched by the United Earth Starfleet in 2151."
+  },
+  {
+    "article" : "Sarek",
+    "kind" : "character",
+    "text" : "Which male Vulcan ambassador to Earth, father of Spock and husband of Amanda Grayson, fits this description?",
+    "quote" : "He was also well known as the father of noted Starfleet officer (and fellow diplomat) Spock, the foster father of the first Starfleet mutineer Michael Burnham, and the former husband of the Earth woman Amanda Grayson."
+  },
+  {
+    "article" : "Charles Tucker III",
+    "kind" : "character",
+    "text" : "Which 22nd‑century human Starfleet officer served as chief engineer on Earth's first warp‑5 starship and was the first human male to be impregnated?",
+    "quote" : "He was the first human male to be impregnated."
+  },
+  {
+    "article" : "Jem'Hadar",
+    "kind" : "species",
+    "text" : "Which genetically engineered reptilian-like humanoid species from the Gamma Quadrant served as the Dominion's military arm and depended on a white drug for loyalty?",
+    "quote" : "The Jem'Hadar were a genetically-engineered reptilian-like humanoid species from the Gamma Quadrant. They served as the military arm of the Dominion and were one of the most powerful military forces in the galaxy during their time."
+  },
+  {
+    "article" : "Saavik",
+    "kind" : "character",
+    "text" : "Which Vulcan Starfleet officer served aboard both the Enterprise and the Grissom in the mid-2280s and was involved in the failed Genesis project?",
+    "quote" : "Lieutenant junior grade Saavik was a Vulcan Starfleet officer who, in the mid-2280s, served aboard both the USS Enterprise (NCC-1701) and the USS Grissom (NCC-638)."
+  },
+  {
+    "article" : "Breen",
+    "kind" : "species",
+    "text" : "Which reclusive warlike humanoid species native to a planet in the Alpha Quadrant always wore refrigeration suits that concealed their bodies?",
+    "quote" : "They almost always wore refrigeration suits that entirely concealed their bodies."
+  },
+  {
+    "article" : "Julian Bashir",
+    "kind" : "character",
+    "text" : "Which 24th‑century Human Starfleet officer served as chief medical officer of the space station Deep Space 9?",
+    "quote" : "Julian Subatoi Bashir was a 24th century Human Starfleet officer who served as chief medical officer of the Federation space station Deep Space 9."
+  },
+  {
+    "article" : "Maquis",
+    "kind" : "organization",
+    "text" : "Which resistance group of Federation-born colonists and discontented Starfleet officers fought the Cardassian occupation in the Demilitarized Zone after treaties in the late 2360s?",
+    "quote" : "The Maquis (pronounced mah-KEE), otherwise known as the Maquis Resistance, or simply the Rebellion, were a resistance group that consisted of Federation-born colonists and discontented Starfleet officers who organized against the Cardassian occupation of their homes in the Demilitarized Zone after their colonies were ceded to the Cardassian Union by Federation Cardassian Treaties in the late 2360s"
+  },
+  {
+    "article" : "Wesley Crusher",
+    "kind" : "character",
+    "text" : "Which human born in 2348, son of a Starfleet lieutenant commander and a chief medical officer, served as a lieutenant junior grade on the USS Enterprise (NCC-1701-D)?",
+    "quote" : "Lieutenant junior grade Wesley R. Crusher was the gifted son of Starfleet officers Lieutenant Commander Jack R. Crusher and Doctor Beverly Crusher and half-brother of Jack Crusher."
+  },
+  {
+    "article" : "Geordi La Forge",
+    "kind" : "character",
+    "text" : "Which human Starfleet officer, born blind in Mogadishu in 2335, later became chief engineer of the Enterprise‑D and Enterprise‑E?",
+    "quote" : "As his career progressed, he transitioned to engineering, and was promoted to lieutenant, and later lieutenant commander, rising to become the chief engineer of the Enterprise-D, and later USS Enterprise (NCC-1701-E), both under Captain Jean-Luc Picard."
+  },
+  {
+    "article" : "Leonard McCoy",
+    "kind" : "character",
+    "text" : "Which human Starfleet officer, born in 2227 in Georgia, served as chief medical officer aboard the USS Enterprise for a combined twenty‑seven years?",
+    "quote" : "As chief medical officer, he served aboard the USS Enterprise (NCC-1701) and USS Enterprise (NCC-1701-A) for a combined twenty-seven years."
+  },
+  {
+    "article" : "Phlox",
+    "kind" : "character",
+    "text" : "Who was the Denobulan chief medical officer who served on the historic voyage and was married to three wives?",
+    "quote" : "Doctor Phlox was the Denobulan chief medical officer of during its historic voyage."
+  },
+  {
+    "article" : "Beckett Mariner",
+    "kind" : "character",
+    "text" : "Who is the female Human Starfleet officer, daughter of a captain and an admiral, who was promoted to provisional first officer of the USS Cerritos?",
+    "quote" : "Beckett Mariner Freeman was a female Human Starfleet officer who lived during the late 24th century."
+  },
+  {
+    "article" : "Qo'noS",
+    "kind" : "place",
+    "text" : "Which inhabited third planet, homeworld of the warp‑capable Klingon species and devastated in the 3069 Burn, fits this description?",
+    "quote" : "In 3069, it was devastated in the Burn, forcing a mass exodus from the planet."
+  },
+  {
+    "article" : "Reginald Barclay",
+    "kind" : "character",
+    "text" : "Which nervous Human Starfleet systems diagnostic engineer, nicknamed Lieutenant Broccoli, transferred from the USS Zhukov to the Enterprise-D in 2366?",
+    "quote" : "During his service aboard the USS Zhukov, he earned satisfactory ratings, and when he transferred to the Enterprise-D the Zhukov's commanding officer, Captain Gleason, spoke highly of Barclay to his new ship's crew."
+  },
+  {
+    "article" : "Starfleet",
+    "kind" : "organization",
+    "text" : "Which organization founded in the 2130s by United Earth, headquartered at Federation Headquarters, has the mission of exploration and defense?",
+    "quote" : "Starfleet or Star Fleet was the deep space exploratory and defense service maintained by the."
+  },
+  {
+    "article" : "Galaxy class",
+    "kind" : "ship",
+    "text" : "Which Starfleet heavy capital ship, first introduced in the mid‑2360s and measuring 641 m in length, served prominently in the Dominion War?",
+    "quote" : "The Galaxy-class was a Starfleet heavy capital ship class first introduced in the mid 2360s."
+  },
+  {
+    "article" : "General Orders and Regulations",
+    "kind" : "object",
+    "text" : "Which series of Federation law guidelines instruct Starfleet members on proper etiquette and policy, forming the foundation of Starfleet and subject to court‑martial penalties for violations?",
+    "quote" : "Starfleet Command General Orders and Regulations were a series of guidelines used to instruct members of Starfleet on the proper etiquette and policy in a situation that required consultation for a resolution."
+  },
+  {
+    "article" : "Quarters",
+    "kind" : "place",
+    "text" : "What term refers to accommodations on board spacecraft and also to accommodations in a building?",
+    "quote" : "The term quarters referred to accommodations on board spacecraft and space stations and also to accommodations in a building."
+  },
+  {
+    "article" : "Vulcan",
+    "kind" : "species",
+    "text" : "Which warp‑capable humanoid species from Ni'Var is renowned for strict adherence to logic and remarkable stoicism?",
+    "quote" : "The Vulcans, or Vulcanians, were a warp-capable humanoid species from the planet Vulcan, later known as Ni'Var."
+  },
+  {
+    "article" : "Borg",
+    "kind" : "species",
+    "text" : "Which pseudo-species of cybernetic humanoids from the Delta Quadrant was decimated by a neurolytic pathogen in 2378 and presumed extinct in 2401?",
+    "quote" : "In 2378, the original Collective was decimated by a neurolytic pathogen introduced by an alternate Kathryn Janeway, leading to their decay over the next two decades and eventually their presumed destruction on Frontier Day, 2401."
+  },
+  {
+    "article" : "Babylon 5",
+    "kind" : "organization",
+    "text" : "Which American sci‑fi franchise, created by J. Michael Straczynski, ran from 26 January 1994 to 25 November 1998 and was the first successful space‑oriented series outside Star Trek?",
+    "quote" : "The primary series ran from 26 January 1994 to 25 November 1998 after its pilot episode was broadcast on 22 February 1993."
+  },
+  {
+    "article" : "Denobulan",
+    "kind" : "species",
+    "text" : "Which humanoid species from a Beta Quadrant planet with twelve billion inhabitants sharing a single continent?",
+    "quote" : "The Denobulans were a humanoid species from the planet Denobula, which was located in the Beta Quadrant."
+  },
+  {
+    "article" : "Kes",
+    "kind" : "character",
+    "text" : "Which female Ocampa who joined Voyager after it was catapulted into the Delta Quadrant served as a field medic and later left to explore her increasingly powerful mental abilities?",
+    "quote" : "Kes was a female Ocampa who joined the USS Voyager after it was catapulted into the Delta Quadrant by the Caretaker's array."
+  },
+  {
+    "article" : "Martok",
+    "kind" : "character",
+    "text" : "Which Klingon born in Ketha Province, owned a pet targ, and rose from civilian laborer to Chancellor of the Klingon Empire?",
+    "quote" : "Martok, leader of the House of Martok, was a well-regarded Klingon warrior who served as a general in the Klingon Defense Force, who, during the Dominion War, became the Supreme Commander of the Ninth Fleet, and ultimately, Chancellor of the Klingon Empire."
+  },
+  {
+    "article" : "Q",
+    "kind" : "character",
+    "text" : "Which powerful godlike alien, who appeared as a green ball of gas in 2261 and later as a humanoid captain in the 2360s, matches this description?",
+    "quote" : "Q was a powerful individual from a race of godlike aliens also known as the Q."
+  },
+  {
+    "article" : "Bajoran history",
+    "kind" : "other",
+    "text" : "Which account stretches back hundreds of thousands of years, describes a spiritual people guided by the Prophets, and notes their strategic location attracting outsiders?",
+    "quote" : "Stretching back at least hundreds of thousands of years, Bajoran history is the story of a spiritual people shepherded by supernatural beings."
+  },
+  {
+    "article" : "Harry Kim",
+    "kind" : "character",
+    "text" : "Which human Starfleet officer served as operations officer on Voyager and later as tactical officer on the Dauntless?",
+    "quote" : "Admiral Harry S.L. Kim was a Human Starfleet officer who served as the operations officer aboard the starship USS Voyager during the seven years it was lost in the Delta Quadrant and, in the 2380s, he served as a tactical officer aboard the USS Dauntless (NCC-80816)."
+  },
+  {
+    "article" : "Kruge",
+    "kind" : "character",
+    "text" : "Which male Klingon commander of the 23rd century, who captained a Bird-of-Prey and was killed by James T. Kirk, fits this description?",
+    "quote" : "Commander Kruge was a male Klingon officer of the 23rd century Klingon Empire."
+  },
+  {
+    "article" : "Winn Adami",
+    "kind" : "character",
+    "text" : "Which ambitious Bajoran religious leader, the first kai elected after the Cardassian Occupation, was killed by Dukat in 2375?",
+    "quote" : "Winn Adami was an ambitious Bajoran religious leader and the first kai of Bajor elected after the Cardassian Occupation."
+  },
+  {
+    "article" : "Neelix",
+    "kind" : "character",
+    "text" : "Which 24th‑century Talaxian‑Mylean hybrid joined Voyager in 2371 and served as its chef, morale officer and ambassador to the Delta Quadrant?",
+    "quote" : "Neelix was a primarily Talaxian (also one-eighth Mylean) hybrid who lived in the 24th century."
+  },
+  {
+    "article" : "Performers considered for film roles",
+    "kind" : "other",
+    "text" : "What is the name of the list that records actors who auditioned for Star Trek movies but never appeared?",
+    "quote" : "This is a list of performers who were considered for Star Trek films roles, but ultimately did not appear in that role."
+  },
+  {
+    "article" : "Quark's Bar, Grill, Gaming House and Holosuite Arcade",
+    "kind" : "place",
+    "text" : "Where is the multi-level establishment owned by a Ferengi entrepreneur, located on Level 7, Section 5 of the station’s Promenade?",
+    "quote" : "Quark's was the multi-level, vibrant and popular central attraction of Deep Space 9's Promenade, drawing crowds of travelers and station inhabitants with its offerings of drink, food, gossip, gaming and fantasy fulfillment."
+  },
+  {
+    "article" : "Time travel",
+    "kind" : "other",
+    "text" : "What is the ability to move forward or backward, breaking the irreversible flow of temporality, regulated by the Federation to prevent timeline alterations?",
+    "quote" : "Time travel is having the ability to or the act of travel forward or backward in time, thus breaking the seemingly irreversible flow of time."
+  },
+  {
+    "article" : "United Federation of Planets",
+    "kind" : "organization",
+    "text" : "Which interstellar union, founded in 2161 in San Francisco, Earth, includes Humans, Vulcans, Andorians, and Tellarites?",
+    "quote" : "The Federation was founded in San Francisco, Earth in 2161."
+  },
+  {
+    "article" : "Elim Garak",
+    "kind" : "character",
+    "text" : "Which Cardassian tailor and former Obsidian Order operative, exiled to Deep Space 9, was the son of Enabran Tain?",
+    "quote" : "Elim Garak was the son of Enabran Tain: a nefarious Cardassian who never grew tired of repeating to his son \"I should have killed your mother before you were born. You have always been a weakness I can't afford.\""
+  },
+  {
+    "article" : "Industrial Light & Magic",
+    "kind" : "organization",
+    "text" : "Which visual effects company founded in May 1975 by George Lucas to provide VFX for his first movie and later worked on Star Trek films?",
+    "quote" : "Industrial Light & Magic, or ILM, is a visual effects (VFX) company, which over the course of its existence has achieved a near legendary status in the motion picture industry."
+  },
+  {
+    "article" : "Jadzia Dax",
+    "kind" : "character",
+    "text" : "Which joined Trill science officer served on Deep Space 9 and was married to Worf?",
+    "quote" : "Jadzia Dax was a joined Trill consisting of the Dax symbiont and the eighth host of the symbiont, Jadzia, from 2367 to 2374."
+  },
+  {
+    "article" : "Nog",
+    "kind" : "character",
+    "text" : "Which Ferengi male, former Quark's waiter and resident of Terok Nor during the Occupation of Bajor, became the first Ferengi to join Starfleet and served aboard the USS Defiant in 2370?",
+    "quote" : "Nog became the first Ferengi to enter Starfleet, and served with distinction aboard Deep Space 9 and the USS Defiant (2370) during many of the most important battles of the Dominion War."
+  },
+  {
+    "article" : "Battle of Wolf 359",
+    "kind" : "event",
+    "text" : "Which early 2367 conflict in the system eight light‑years from Earth resulted in a decisive Borg victory with 39 Federation ships destroyed and nearly eleven thousand casualties?",
+    "quote" : "The Battle of Wolf 359 took place in early 2367 in the Wolf system, roughly eight light years from Earth, between the forces of the United Federation of Planets and the Borg Collective."
+  },
+  {
+    "article" : "Human history",
+    "kind" : "other",
+    "text" : "What term refers to the record of the species from Earth that begins with ancient DNA seeding 4.5 billion years ago and includes their pre‑warp societies?",
+    "quote" : "Human history was the history of the Human species from the planet Earth."
+  },
+  {
+    "article" : "Janice Rand",
+    "kind" : "character",
+    "text" : "Which female human Starfleet officer served as Captain Kirk's personal yeoman aboard the USS Enterprise in 2266?",
+    "quote" : "Rand was a non-commissioned officer serving aboard the USS Enterprise (NCC-1701) in 2266, under the command of Captain James T. Kirk. She was assigned as the captain's personal yeoman by Starfleet Headquarters."
+  },
+  {
+    "article" : "NX class",
+    "kind" : "ship",
+    "text" : "Which United Earth starship type, active in the mid‑22nd century, was the first built with a warp‑five engine?",
+    "quote" : "The class is notable for having been the first to be constructed with the warp five engine, allowing Humanity to explore beyond neighboring star systems."
+  },
+  {
+    "article" : "Section 31",
+    "kind" : "organization",
+    "text" : "Which secret organization, founded in the 2140s with an espionage mission and linked to Starfleet Intelligence, is described as operating with plausible deniability?",
+    "quote" : "Section 31 was an organization which claimed to protect the security interests of United Earth and, later, the United Federation of Planets."
+  },
+  {
+    "article" : "Gorn",
+    "kind" : "species",
+    "text" : "Which reptilian, bipedal, warp‑capable species from the Beta Quadrant has an interstellar government called the Hegemony with its capital on their homeworld?",
+    "quote" : "The Gorn were a warp-capable, bipedal reptilian species from the Beta Quadrant. Their interstellar government was known as the Gorn Hegemony with its capital planet being the Gorn homeworld."
+  },
+  {
+    "article" : "Guinan",
+    "kind" : "character",
+    "text" : "Which enigmatic bartender who ran Ten Forward aboard the USS Enterprise‑D was an El‑Aurian?",
+    "quote" : "Guinan was an enigmatic bartender who ran Ten Forward, the lounge aboard the USS Enterprise (NCC-1701-D)."
+  },
+  {
+    "article" : "Phaser",
+    "kind" : "object",
+    "text" : "Which directed energy weapon, classified as particle or plasma, could stun, kill, or vaporize a target and became Starfleet's standard by 2256?",
+    "quote" : "Phasers were the most common and standard directed energy weapon in the arsenal of Starfleet and several other powers."
+  },
+  {
+    "article" : "Stardate",
+    "kind" : "object",
+    "text" : "What term refers to a numeric date with a decimal separator used by the United Federation of Planets and other societies?",
+    "quote" : "A stardate was a date in a variety of systems employed by the United Federation of Planets and other societies."
+  },
+  {
+    "article" : "Brad Boimler",
+    "kind" : "character",
+    "text" : "Who is the male Human junior officer born in Modesto, California, who served on the USS Cerritos and was later duplicated on Karzill IV?",
+    "quote" : "He was assigned to the USS Cerritos under Captain Carol Freeman, then to the USS Titan (NCC-80102) under Captain William T. Riker."
+  },
+  {
+    "article" : "Defiant class",
+    "kind" : "ship",
+    "text" : "Which escort vessel, developed in 2366 as a small, heavily armed warship to defend against the Borg and later equipped with a Romulan cloaking device, is described in the article?",
+    "quote" : "The Defiant-class warship, officially an escort vessel, began development in 2366 as a small, highly powered, heavily armed warship intended to defend the against the Borg."
+  },
+  {
+    "article" : "Dominion War",
+    "kind" : "event",
+    "text" : "Which conflict fought from 2373 to 2375 ended with a Federation Alliance victory over the alliance of the Breen and the Founders?",
+    "quote" : "The Dominion War was a major interstellar conflict, fought from 2373 to 2375, though related conflicts began earlier."
+  },
+  {
+    "article" : "Art Asylum",
+    "kind" : "organization",
+    "text" : "Which American toy design house founded in Brooklyn in 1996 was acquired by Diamond Select Toys in 2007?",
+    "quote" : "Art Asylum originated as an American toy design house and was founded by Digger Mesch and Donna Soldano in Brooklyn, New York in 1996."
+  },
+  {
+    "article" : "Dominion",
+    "kind" : "organization",
+    "text" : "Which interstellar oligarchy founded by Changelings, administered by Vorta and Jem'Hadar, became a major threat to the Alpha Quadrant in the last century?",
+    "quote" : "The Dominion was a major imperialist state in the Gamma Quadrant."
+  },
+  {
+    "article" : "Malcolm Reed",
+    "kind" : "character",
+    "text" : "Which 22nd‑century Human lieutenant served as armory officer on the Enterprise under Captain Jonathan Archer and was 36 years old in 2151?",
+    "quote" : "Lieutenant Malcolm Reed was a 22nd century Human Starfleet officer who served as armory officer on board under the command of Captain Jonathan Archer."
+  },
+  {
+    "article" : "Pavel Chekov",
+    "kind" : "character",
+    "text" : "Which Human Starfleet officer, born in Russia in 2245, served as the navigator aboard the USS Enterprise during the latter half of the 23rd century?",
+    "quote" : "Pavel Andreievich Chekov (Russian: Павел Андреевич Чехов) was a Human who served as a Starfleet officer during the latter half of the 23rd century."
+  },
+  {
+    "article" : "Una Chin-Riley",
+    "kind" : "character",
+    "text" : "Which genetically‑engineered Illyrian commander served as executive officer and helmsman of the USS Enterprise (NCC‑1701) in the mid‑23rd century?",
+    "quote" : "Through the 2250s, she served aboard the USS Enterprise (NCC-1701) as Christopher Pike's executive officer and helmsman."
+  },
+  {
+    "article" : "Battle of Sector 001",
+    "kind" : "event",
+    "text" : "Which 2373 confrontation where a single Borg cube attempted to assimilate Earth ended in a decisive Federation victory?",
+    "quote" : "The Battle of Sector 001 was a confrontation between the United Federation of Planets and the Borg Collective in 2373, when a Borg cube attempted to assimilate Earth."
+  },
+  {
+    "article" : "Cardassian history",
+    "kind" : "event",
+    "text" : "Which account describes the brutal past of a species, mentions collaboration with the Dominion and the Bajoran occupation?",
+    "quote" : "Cardassian history was the history of the Cardassian people, probably one of the most brutal histories of the species of the Alpha Quadrant."
+  },
+  {
+    "article" : "Horse",
+    "kind" : "species",
+    "text" : "Which large herbivorous terrestrial mammal native to Earth, used for transportation and able to bear the weight of two adult humanoids at four years old?",
+    "quote" : "The horse (Equus caballus) was a large herbivorous terrestrial mammal native to Earth."
+  },
+  {
+    "article" : "Intrepid class",
+    "kind" : "ship",
+    "text" : "Which Federation starship, entering service in the late 24th century, was less than half the size of a Galaxy ship and could sustain warp 9.975?",
+    "quote" : "The Intrepid-class starship was a Federation design that entered service in the latter half of the 24th century."
+  },
+  {
+    "article" : "Khan Noonien Singh",
+    "kind" : "character",
+    "text" : "Which genetically-engineered Human Augment, who ruled a quarter of Earth’s population in the 1990s and later commanded SS Botany Bay, is the most dangerous adversary the Enterprise ever faced?",
+    "quote" : "He was the most prominent of the genetically-engineered Human Augments of the Eugenics Wars period on Earth."
+  },
+  {
+    "article" : "Lincoln Enterprises",
+    "kind" : "organization",
+    "text" : "Which mail-order catalog company founded in 1967 by Majel Barrett Roddenberry and Betty Jo Trimble specializes in Star Trek memorabilia?",
+    "quote" : "Lincoln Enterprises, Inc. (originally known as \"Star Trek Enterprises\") is a mail-order catalog company started by Majel Barrett Roddenberry and Betty Jo \"Bjo\" Trimble in 1967."
+  },
+  {
+    "article" : "Starfleet ranks",
+    "kind" : "other",
+    "text" : "What system of identifying titles denoted the chain of command for officers and enlisted members and was adapted from earlier Earth naval forces?",
+    "quote" : "Starfleet ranks were identifying titles of rank for the officers and enlisted members of Starfleet denoting the chain of command under both United Earth and the United Federation of Planets."
+  },
+  {
+    "article" : "Aluminum Model Toys",
+    "kind" : "organization",
+    "text" : "Which company, founded in 1948 making car and truck kits, obtained the first Star Trek merchandise license on 1 August 1966 and remains the longest surviving franchise partner?",
+    "quote" : "Aluminum Model Toys (AMT) was the original producer of Star Trek model kits and acquired the license on 1 August 1966, almost two months before the premiere of TOS."
+  },
+  {
+    "article" : "Cinefantastique",
+    "kind" : "organization",
+    "text" : "Which magazine operating out of Forrest Park, Illinois, devoted to horror, fantasy, and science fiction, began as a 1967 fanzine and introduced double issues in 1977?",
+    "quote" : "Cinefantastique was a magazine operating out of Forrest Park, Illinois, devoted to television and film productions in the horror, fantasy, and science fiction genres, including Star Trek."
+  },
+  {
+    "article" : "Federation-Borg conflict",
+    "kind" : "event",
+    "text" : "Which series of engagements from 2365 to 2401 across the Alpha, Beta and Delta Quadrants between the United Planets and the collective ended with a victory and the decimation of the primary collective?",
+    "quote" : "The Federation-Borg conflict was a series of engagements between the United Federation of Planets and the Borg Collective stretching from the mid-2360s to 2401."
+  },
+  {
+    "article" : "First contact",
+    "kind" : "event",
+    "text" : "Which event is described as the initial official encounter between representatives of two races, specifically Humans and Vulcans on April 5, 2063?",
+    "quote" : "The term first contact described the first official encounter between representatives of two races or governments."
+  },
+  {
+    "article" : "Tholian",
+    "kind" : "species",
+    "text" : "Which crystalline non‑humanoid species from the Alpha Quadrant requires temperatures around 480 K to survive?",
+    "quote" : "The Tholians were a crystalline-based non-humanoid species from the Alpha Quadrant."
+  },
+  {
+    "article" : "USS Discovery",
+    "kind" : "ship",
+    "text" : "Which Crossfield‑class starship operated by Starfleet in the 23rd century with registry NCC‑1031 was first commanded by Captain Gabriel Lorca?",
+    "quote" : "The USS Discovery (NCC-1031) was a Crossfield class starship operated by the Federation Starfleet in the 23rd century, initially under the command of Captain Gabriel Lorca and, later, Christopher Pike."
+  },
+  {
+    "article" : "DIS Season 2",
+    "kind" : "event",
+    "text" : "Which series installment premiered on 17 January 2019, consisted of fourteen episodes, and concluded on 18 April 2019?",
+    "quote" : "The second season of premiered on 17 January 2019 on the CBS All Access streaming service, with fourteen episodes that ran through 18 April 2019."
+  },
+  {
+    "article" : "Deep Space 9",
+    "kind" : "place",
+    "text" : "Which station, originally called Terok Nor and built by Bajoran slave labor under Cardassian oversight, later became a vital commercial port and defensive outpost near the Bajoran wormhole?",
+    "quote" : "There, DS9 became a vital commercial port and defensive outpost due to its location near the mouth of the Bajoran wormhole."
+  },
+  {
+    "article" : "Holodeck",
+    "kind" : "object",
+    "text" : "Which holographic simulation room, installed aboard starships, space stations and Starfleet institutions in the mid-24th century for entertainment, training, and investigative purposes?",
+    "quote" : "A holographic environment simulator, re-creation room or holodeck was a holographic simulation room designed and used by the Federation Starfleet which ran holographic programs."
+  },
+  {
+    "article" : "Porthos",
+    "kind" : "character",
+    "text" : "Which beagle, born before mid‑2150 and named after a Dumas musketeer, traveled aboard the Enterprise with Captain Jonathan Archer in 2151?",
+    "quote" : "Porthos was Captain Jonathan Archer's pet Beagle."
+  },
+  {
+    "article" : "Cloaking device",
+    "kind" : "object",
+    "text" : "What technology used selective bending of light to make a starship invisible and was once deemed the Federation's most strategically important Romulan technology?",
+    "quote" : "a form of stealth technology that used selective bending of light (and other forms of energy) to render a starship or other objects completely invisible to the electromagnetic spectrum and most sensors."
+  },
+  {
+    "article" : "Federation-Klingon War",
+    "kind" : "event",
+    "text" : "Which conflict lasted from the 2340s until 2366 after a starship disappeared into a temporal rift while defending an outpost, ending inconclusively and being erased from history?",
+    "quote" : "In an alternate timeline, the Federation-Klingon War was a major conflict between the Klingon Empire and the United Federation of Planets that started in the 2340s and lasted until 2366, following the deterioration of relations between the two powers."
+  },
+  {
+    "article" : "Profanity",
+    "kind" : "other",
+    "text" : "Which term describes slang language like curse words or gestures such as the finger, used to emphasize derision and emotional outbursts?",
+    "quote" : "Profanity was slang language, such as a curse word or swear word, or a physical expression, such as \"the finger\", that was intended to emphasize derision, curses, or other emotional outbursts that may also be otherwise recognized as colorful metaphors."
+  },
+  {
+    "article" : "Ro Laren",
+    "kind" : "character",
+    "text" : "Which female Bajoran commander served on the Enterprise-D in 2368 and later defected to the Maquis?",
+    "quote" : "In 2370, Ro defected to the Maquis, after she started sympathizing with the group's goals during an undercover mission."
+  },
+  {
+    "article" : "Species 8472",
+    "kind" : "species",
+    "text" : "Which non‑humanoid race native to fluidic space was immune to Borg assimilation and called the apex of biological evolution?",
+    "quote" : "Species 8472 was the Borg designation for a non-humanoid species native to a dimension called fluidic space, accessible through quantum singularities."
+  },
+  {
+    "article" : "Travis Mayweather",
+    "kind" : "character",
+    "text" : "Which Human Starfleet officer, born aboard the cargo ship ECS Horizon in 2126, served as the primary watch helmsman with the rank of ensign?",
+    "quote" : "Travis Mayweather was a Human Starfleet officer who served as the primary watch helmsman during the historic voyage of, holding the rank of ensign."
+  },
+  {
+    "article" : "Starfleet uniform",
+    "kind" : "object",
+    "text" : "Which garment worn by service people from the mid‑2250s to the early‑2270s was made of xenylon and featured built‑in temperature controls?",
+    "quote" : "All uniforms of this era were made of an organic, algae-derived fabric called xenylon."
+  },
+  {
+    "article" : "Bajor",
+    "kind" : "place",
+    "text" : "Which planet is the largest in its system, has five moons including Derna and Jeraddo, and is the homeworld of a warp‑capable humanoid species?",
+    "quote" : "Bajor was the largest planet in the system and had five moons, including Derna and Jeraddo."
+  },
+  {
+    "article" : "Communicator",
+    "kind" : "object",
+    "text" : "Which device used by Starfleet landing parties employed a flip-top design and was later integrated into uniform badges as combadges?",
+    "quote" : "Employing a flip-top design, a member of Starfleet spoke directly into the device to give commands and speak with other personnel."
+  },
+  {
+    "article" : "Constitution II class",
+    "kind" : "ship",
+    "text" : "Which Federation heavy cruiser, operated from the late 23rd to mid 24th century, was initially deemed a refit of an earlier design but later recognized as its own type?",
+    "quote" : "The Constitution II class1 was a Federation Starship class heavy cruiser operated by Starfleet from the late 23rd to the middle of the 24th century."
+  },
+  {
+    "article" : "Tribble",
+    "kind" : "species",
+    "text" : "Which rodent-like species from Iota Geminorum IV, known by the scientific names Tribleustes ventricosus and Polygeminus grex, reproduces exponentially?",
+    "quote" : "Tribble was the colloquial name for a rodent-like species with the scientific names Tribleustes ventricosus and Polygeminus grex."
+  },
+  {
+    "article" : "Changeling",
+    "kind" : "species",
+    "text" : "Which shapeshifting lifeforms native to the Gamma Quadrant must revert to a viscous orange liquid every sixteen to eighteen hours to regenerate?",
+    "quote" : "The Changelings were shapeshifting lifeforms (in their natural state a liquid) native to the Gamma Quadrant of the Milky Way Galaxy."
+  },
+  {
+    "article" : "Gwyndala",
+    "kind" : "character",
+    "text" : "Which artificially created daughter of The Diviner was taken hostage in 2383 aboard the USS Protostar?",
+    "quote" : "Gwyn lived on the Tars Lamora prison colony until 2383, when she was taken hostage by Dal R'El aboard the newly-discovered Federation starship USS Protostar."
+  },
+  {
+    "article" : "USS Cerritos",
+    "kind" : "ship",
+    "text" : "Which Federation California class starship, registry NCC-75567, was in service by stardate 57436.2 and later commanded by Captain Carol Freeman?",
+    "quote" : "The USS Cerritos (NCC-75567) was a Federation California class starship operated by Starfleet in the 24th century, under the command of Captain Carol Freeman and later Jack Ransom."
+  },
+  {
+    "article" : "Dal R'El",
+    "kind" : "character",
+    "text" : "Which male Human augment hybrid, created by Dr. Arik Soong's protégés and serving as acting first officer of the USS Prodigy, fits this description?",
+    "quote" : "Dal R'El was a male Human augment hybrid who lived during the late 24th century."
+  },
+  {
+    "article" : "Joseph M'Benga",
+    "kind" : "character",
+    "text" : "Which human Starfleet commander born on December 29, 2223 in Nakuru, Kenya served as chief medical officer on the USS Enterprise?",
+    "quote" : "Doctor Joseph M'Benga was a male Human Starfleet officer and physician who lived during the mid-23rd century."
+  },
+  {
+    "article" : "Kazon",
+    "kind" : "species",
+    "text" : "Which aggressive warrior species from the Delta Quadrant, first encountered by Voyager in 2371 and divided into eighteen sects by 2372?",
+    "quote" : "The Kazon were an aggressive warrior species from the Delta Quadrant, first encountered by the Federation starship USS Voyager in 2371."
+  },
+  {
+    "article" : "Kor",
+    "kind" : "character",
+    "text" : "Which male Klingon military officer and ambassador, son of Rynar, was partly responsible for the Treaty of Organia that ended war with the Federation?",
+    "quote" : "Dahar Master Kor, son of Rynar, was a male Klingon military officer and ambassador in the 23rd and 24th centuries."
+  },
+  {
+    "article" : "Rura Penthe",
+    "kind" : "place",
+    "text" : "Which penal colony on a glacial planetoid in the Beta Quadrant was known as the alien's graveyard where prisoners mined dilithium?",
+    "quote" : "Prisoners at Rura Penthe were forced to conduct mining operations for the purpose of retrieving the vast deposits of dilithium which existed beneath the surface."
+  },
+  {
+    "article" : "Xindi",
+    "kind" : "species",
+    "text" : "Which group of six sentient species evolved on Xindus and launched an infamous attack on Earth in the early 2150s?",
+    "quote" : "The Xindi (pronounced \"ZIN-dee\") were a group of six sentient species who all evolved on Xindus, a planet in the Delphic Expanse."
+  },
+  {
+    "article" : "Battle of Veridian III",
+    "kind" : "event",
+    "text" : "Which 2371 confrontation near a planet where a Galaxy‑class starship fought a D12‑class Klingon Bird‑of‑Prey resulted in a Pyrrhic Federation victory?",
+    "quote" : "The Battle of Veridian III was a confrontation between the Galaxy class USS Enterprise (NCC-1701-D), which was then the Federation flagship, and a renegade D12-class Klingon Bird-of-Prey."
+  },
+  {
+    "article" : "Jake Sisko",
+    "kind" : "character",
+    "text" : "Which character, son of a famous Starfleet captain, declined a Starfleet career to become a writer and befriended Nog on Deep Space 9?",
+    "quote" : "He chose not to join Starfleet, instead becoming a writer."
+  },
+  {
+    "article" : "La'An Noonien-Singh",
+    "kind" : "character",
+    "text" : "Which female Human lieutenant, chief of security on the USS Enterprise and descendant of the infamous Khan, survived a Gorn attack that killed her entire family?",
+    "quote" : "Lieutenant La'An Noonien-Singh was a female Human Starfleet officer who lived during the 23rd century."
+  },
+  {
+    "article" : "Promenade",
+    "kind" : "place",
+    "text" : "What wide, multi-level commercial area at the center of starbase Deep Space 9 served as the hub for civilian activities?",
+    "quote" : "The Promenade was a wide, multi-level commercial and service area at the center of starbase Deep Space 9, serving as the hub for the station's civilian activities."
+  }
+]

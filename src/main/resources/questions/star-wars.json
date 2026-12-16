@@ -1,0 +1,751 @@
+[ {
+  "article" : "Anakin Skywalker",
+  "kind" : "character",
+  "text" : "Which legendary Force‑sensitive human male, born on Tatooine, was the prophesied Chosen One of the Jedi Order?",
+  "quote" : "Anakin Skywalker was a legendary Force-sensitive human male who was a Jedi Knight of the Galactic Republic and the prophesied Chosen One of the Jedi Order, destined to bring balance to the Force."
+}, {
+  "article" : "Qui-Gon Jinn",
+  "kind" : "character",
+  "text" : "Which Jedi Master discovered the slave boy who became the Chosen One and later served as ambassador to the Trade Federation before dying on Naboo in 32 BBY?",
+  "quote" : "It was under the twin suns of Tatooine that Jinn discovered Anakin Skywalker, a young slave boy with great Force potential, who helped the Jedi obtain the money to buy the replacement T-14 hyperdrive generator by risking his life at the Boonta Eve Classic podrace."
+}, {
+  "article" : "Mitth'raw'nuruodo",
+  "kind" : "character",
+  "text" : "Which Chiss male officer, a Grand Admiral in the Imperial Navy, led anti‑piracy operations against the Vagaari resulting in his brother Thrass’s death?",
+  "quote" : "Thrawn went on to lead anti-piracy operations against a group of pirates known as the Vagaari, which saw the tragic death of Thrawn's brother Thrass."
+}, {
+  "article" : "Wedge Antilles",
+  "kind" : "character",
+  "text" : "Who was the only pilot to survive both Death Star runs and later commanded Rogue Squadron in the Battle of Endor?",
+  "quote" : "He flew as Red Leader in the Battle of Endor, striking the blow that destroyed the second Death Star alongside Lando Calrissian and becoming the only pilot to survive both Death Star runs."
+}, {
+  "article" : "Luke Skywalker",
+  "kind" : "character",
+  "text" : "Who destroyed the Empire's planet‑killing superweapon, the Death Star, during the Battle of Yavin?",
+  "quote" : "During the Battle of Yavin, Skywalker saved the Alliance from annihilation by destroying the Empire's planet-killing superweapon, the Death Star."
+}, {
+  "article" : "Palpatine",
+  "kind" : "character",
+  "text" : "Who served as Supreme Chancellor of the Galactic Republic from 32 BBY until 19 BBY and later became Emperor of the Galactic Empire until his death in 4 ABY?",
+  "quote" : "Palpatine (47:8:11 BrS - 46 GrS), known also by his Sith name Darth Sidious or simply as The Emperor, was a Force-sensitive Human male, galactic statesman and politician who served as the ultimate Supreme Chancellor of the Galactic Republic, holding the position from 32 BBY (3:4:15 GrS) until 19 BBY (16:5:23 GrS), and was the Emperor of the Galactic Empire from 19 BBY (16:5:23 GrS) until his first"
+}, {
+  "article" : "Rex",
+  "kind" : "character",
+  "text" : "Which veteran clone trooper captain, designated CT-7567, led the 501st Legion and served under Jedi General Anakin Skywalker?",
+  "quote" : "Rex was a veteran clone trooper captain who led the Grand Army of the Republic's acclaimed 501st Legion during the Clone Wars."
+}, {
+  "article" : "Darth Caedus",
+  "kind" : "character",
+  "text" : "Who, the son of Han Solo and Leia Organa, became a Sith Lord and led the Galactic Alliance into a reign of terror?",
+  "quote" : "Darth Caedus, born Jacen Solo, was a Human male who became a Sith Lord and turned against his family and friends, betraying his former principles and leading the Galactic Alliance he once championed into a reign of terror as he attempted to bring order and stability to a fractured galaxy."
+}, {
+  "article" : "Ahsoka Tano",
+  "kind" : "character",
+  "text" : "Which female Togruta, discovered on Shili by Jedi Master Plo Koon, later helped establish a network of rebel cells against the Galactic Empire?",
+  "quote" : "Tano was discovered on her homeworld of Shili by Jedi Master Plo Koon, who brought her to the Jedi Temple on Coruscant to receive Jedi training."
+}, {
+  "article" : "Democracy",
+  "kind" : "other",
+  "text" : "Which system involved mass political participation, individual freedoms, and was upheld by the Galactic Senate for a thousand years?",
+  "quote" : "Democracy was a form of social organization that involved mass political participation in a state's decision-making processes and individual freedoms."
+}, {
+  "article" : "Lando Calrissian",
+  "kind" : "character",
+  "text" : "Which human male gambler who acquired the Millennium Falcon in a sabacc game later piloted that same ship into the second Death Star's core during the Battle of Endor?",
+  "quote" : "Born on Socorro, he became a gambler and con man early in his life and acquired his own ship, the Millennium Falcon, in a game of sabacc with a man named Cix Trouvee."
+}, {
+  "article" : "Corran Horn",
+  "kind" : "character",
+  "text" : "Which Corellian pilot, former Rogue Squadron ace, later became a Jedi Master after rescuing his kidnapped wife?",
+  "quote" : "Corran Horn was a Force-sensitive Human male Corellian pilot who served as a Corellian Security Force investigator, a Rogue Squadron ace and New Republic hero, and later a Jedi Master of the New Jedi Order."
+}, {
+  "article" : "Wraith Squadron",
+  "kind" : "organization",
+  "text" : "Which hybrid New Republic starfighter‑commando unit, created in 7.5 ABY by Wedge Antilles, first destroyed the Imperial‑class Star Destroyer Implacable?",
+  "quote" : "Wraith Squadron, originally dubbed Gray Squadron, and also known as the Wraiths, was a hybrid New Republic starfighter/commando unit developed in 7.5 ABY by Wedge Antilles."
+}, {
+  "article" : "Obi-Wan Kenobi",
+  "kind" : "character",
+  "text" : "Which Jedi Master who served on the Jedi High Council trained both Anakin Skywalker and Luke Skywalker?",
+  "quote" : "As a mentor, Kenobi was responsible for training two members of the Skywalker family, Anakin and Luke Skywalker, both of whom served in turn as his Padawan in the ways of the Force."
+}, {
+  "article" : "Leia Skywalker Organa Solo",
+  "kind" : "character",
+  "text" : "Which female Jedi, twin brother Luke, adopted into the Alderaanian royal family, married the Corellian smuggler Han, served in the Alliance to Restore the Republic and the New Republic?",
+  "quote" : "She was adopted into the House of Organa—the Alderaanian royal family—and was raised as Princess Leia Organa of Alderaan, a planet in the Core Worlds known for its dedication to pacifism."
+}, {
+  "article" : "Jaina Solo Fel",
+  "kind" : "character",
+  "text" : "Which Jedi Master, twin sister of Jacen and wife of Jagged, was named Sword of the Jedi?",
+  "quote" : "She was the twin sister of Jacen Solo, the older sister of Anakin Solo, and the wife of pilot Jagged Fel."
+}, {
+  "article" : "Darth Sidious",
+  "kind" : "character",
+  "text" : "Which male human Dark Lord of the Sith, who rose from Naboo senator to Emperor and orchestrated the Clone Wars, was killed at the Battle of Endor?",
+  "quote" : "He orchestrated the fall of the Galactic Republic and the Jedi Order through the Clone Wars, and then established his reign over the galaxy which lasted until his death at the Battle of Endor."
+}, {
+  "article" : "Galactic Empire",
+  "kind" : "organization",
+  "text" : "Which totalitarian stratocratic dictatorship that replaced the Republic at the end of the Clone Wars was overthrown by the Alliance to Restore the Republic in the Civil War?",
+  "quote" : "The Galactic Empire, also known as the First Galactic Empire, the Imperial regime, Palpatine's regime, or simply the Empire, and later as the Old Empire, was a totalitarian stratocratic fascist dictatorship that replaced the Galactic Republic at the end of the Clone Wars."
+}, {
+  "article" : "Revan",
+  "kind" : "character",
+  "text" : "Which human was betrayed by his apprentice and captured by the Jedi Knight Bastila Shan?",
+  "quote" : "However, Revan was betrayed by Malak and was captured by the Jedi Knight Bastila Shan, who saved Revan and formed a Force bond with her captive."
+}, {
+  "article" : "Ezra Bridger",
+  "kind" : "character",
+  "text" : "Which human male Jedi Padawan born on Lothal led the Liberation of Lothal with the help of the Purrgil?",
+  "quote" : "Ezra Bridger was a human male Jedi Padawan, a freedom fighter, and a revolutionary leader in the early rebellion against the Galactic Empire."
+}, {
+  "article" : "Ben Solo",
+  "kind" : "character",
+  "text" : "Which son of Han and Leia became Kylo Ren and sacrificed his life on Exegol in 35 ABY?",
+  "quote" : "After the Emperor's destruction during the Battle of Exegol, Solo sacrificed his life to save Rey, ultimately becoming one with the Force like his grandfather, uncle, and mother before him."
+}, {
+  "article" : "Grievous",
+  "kind" : "character",
+  "text" : "Which Kaleesh male warlord became the Supreme Martial Commander of the Separatist Droid Armies during the Clone Wars?",
+  "quote" : "Grievous, born Qymaen jai Sheelal, was a Kaleesh male warlord who served within the military forces of the Confederacy of Independent Systems as a commanding officer during the Clone Wars in the final years of the Republic Era."
+}, {
+  "article" : "Nom Anor",
+  "kind" : "character",
+  "text" : "Which ambitious male Intendant caste member who founded the Peace Brigade and incited war between Osarian and Rhommamool?",
+  "quote" : "In 25 ABY, Anor—ranked as an Executor by this time—sided with the Intendant caste's Praetorite Vong, and aided them in being the initial strike force of the invasion, though they would fail against the forces of the New Republic despite Anor's efforts; at the same time, his destabilization work culminated in starting a full-scale war between the planets of Osarian and Rhommamool."
+}, {
+  "article" : "Executor",
+  "kind" : "ship",
+  "text" : "Which 19,000‑meter flagship of Darth Vader crashed above the Forest Moon of Endor during the Battle of Endor?",
+  "quote" : "The Super Star Destroyer Executor was the personal flagship of the Lord Darth Vader, the premier command ship of the Imperial Navy, and the first of the Executor-class Star Dreadnought line."
+}, {
+  "article" : "Han Solo",
+  "kind" : "character",
+  "text" : "Which human male smuggler became captain of the Millennium Falcon and a hero of the Alliance to Restore the Republic?",
+  "quote" : "Han Solo, known only as Han until being given the surname Solo, was a human male smuggler and hero of the Alliance to Restore the Republic."
+}, {
+  "article" : "Rogue Squadron",
+  "kind" : "organization",
+  "text" : "Which legendary starfighter unit served the Rebel Alliance, New Republic and Galactic Alliance Remnant for over 130 years?",
+  "quote" : "Rogue Squadron was a legendary starfighter squadron that flew for over 130 years."
+}, {
+  "article" : "Sabine Wren",
+  "kind" : "character",
+  "text" : "Which Force-sensitive human female Mandalorian warrior discovered the Darksaber on Dathomir and later became Ahsoka Tano's apprentice?",
+  "quote" : "In 2 BBY, while hunting down the former Sith Lord and deposed ruler of Mandalore Maul, Wren discovered the Darksaber on Dathomir."
+}, {
+  "article" : "Bail Prestor Organa",
+  "kind" : "character",
+  "text" : "Which Alderaanian senator married Queen Breha and later adopted Leia Skywalker?",
+  "quote" : "Born Bail Prestor, the once-adventurous young man forsook his familial legacy to marry Breha Organa, Alderaan's queen."
+}, {
+  "article" : "Hero of Tython",
+  "kind" : "character",
+  "text" : "Which Jedi Knight, trained by Orgus Din and later awarded a ceremonial title by Grand Master Satele Shan after defeating Sith Lord Angral, fits this description?",
+  "quote" : "Grand Master Satele Shan granted the Knight the ceremonial title of \"Hero of Tython.\""
+}, {
+  "article" : "R2-D2",
+  "kind" : "character",
+  "text" : "Which astromech droid, built before 32 BBY, served the Skywalker family and delivered the Death Star plans to Obi-Wan on Tatooine?",
+  "quote" : "In 0 BBY, Leia Organa of the Rebel Alliance entrusted R2-D2 to bring a copy of the Death Star plans to the Jedi Master Obi-Wan Kenobi on Tatooine."
+}, {
+  "article" : "Hera Syndulla",
+  "kind" : "character",
+  "text" : "Which Twi'lek female pilot led the Spectres aboard the Ghost?",
+  "quote" : "Syndulla became an expert pilot and left her homeworld and her father's planetary resistance behind, setting off across the galaxy to build her own resistance movement against the Empire aboard her starship, the Ghost."
+}, {
+  "article" : "Abeloth",
+  "kind" : "character",
+  "text" : "Which ancient Force entity, corrupted by drinking from the Font of Power and bathing in the Pool of Knowledge, was imprisoned by the Son and Daughter using Centerpoint Station?",
+  "quote" : "Her dark side powers and immortality derived from her being corrupted by drinking from the Font of Power and bathing in the Pool of Knowledge."
+}, {
+  "article" : "Sith",
+  "kind" : "organization",
+  "text" : "Which group, originally a species from Korriban and Ziost and later a sect of dark‑side Force‑sensitives, was known for its lust for power and desire to destroy the Jedi Order?",
+  "quote" : "The Sith, also referred to as the Sith Order, was a sect of Force-sensitives who utilized the dark side of the Force."
+}, {
+  "article" : "Clone Wars",
+  "kind" : "event",
+  "text" : "Which galaxy-spanning conflict between the Galactic Republic and the Confederacy of Independent Systems lasted from 22 to 19 BBY?",
+  "quote" : "The Clone Wars (22–19 BBY) were a galaxy-spanning conflict between the Galactic Republic and the Confederacy of Independent Systems, which had seceded from the Republic."
+}, {
+  "article" : "Darth Maul",
+  "kind" : "character",
+  "text" : "Which Dathomirian Zabrak Dark Lord of the Sith, born on Dathomir, was severed in half by Obi-Wan Kenobi?",
+  "quote" : "Maul became a master of lightsaber combat and Teräs Käsi, wielding a red-bladed saberstaff against any adversary."
+}, {
+  "article" : "C-3PO",
+  "kind" : "character",
+  "text" : "Which bipedal humanoid protocol droid, fluent in over six million forms of communication, was rebuilt on Tatooine by a human slave named Anakin Skywalker?",
+  "quote" : "C-3PO, sometimes spelled See-Threepio and often referred to as Threepio, was a bipedal, humanoid protocol droid designed to interact with organics, programmed primarily for etiquette and protocol."
+}, {
+  "article" : "Omega",
+  "kind" : "character",
+  "text" : "Which enhanced human female clone, created from Jango Fett’s genetic template and sibling to Boba Fett, joined Clone Force 99 after the war?",
+  "quote" : "Omega was an enhanced human female clone, created from the genetic template of the Mandalorian bounty hunter Jango Fett, who lived in the years following the Clone Wars."
+}, {
+  "article" : "Galactic Civil War",
+  "kind" : "event",
+  "text" : "Which conflict lasting from 2 BBY to 19 ABY ended with the Alliance defeating the Imperial Military at the Battle of Endor?",
+  "quote" : "The Galactic Civil War (2 BBY–19 ABY), also known as the Imperial–Alliance War, and as the Republic–Empire War by the year 18 ABY during the later phase of the conflict, and later the First Galactic Civil War by 43 ABY, was a major galactic conflict fought primarily between the Galactic Empire and the Alliance to Restore the Republic."
+}, {
+  "article" : "Wilhuff Tarkin",
+  "kind" : "character",
+  "text" : "Which Eriadu-born governor and first Grand Moff, who oversaw the Death Star’s construction, perished when the battle station was destroyed at the Battle of Yavin?",
+  "quote" : "He was confident in wiping out the Rebellion by targeting their headquarters on Yavin 4, but he perished when the Death Star was destroyed by Luke Skywalker at the Battle of Yavin."
+}, {
+  "article" : "Mara Jade Skywalker",
+  "kind" : "character",
+  "text" : "Which former Emperor's Hand who later sat on the Jedi High Council is the mother of Ben?",
+  "quote" : "the disease was only purged from her system after the birth of her son Ben in 26 ABY."
+}, {
+  "article" : "Kanan Jarrus",
+  "kind" : "character",
+  "text" : "Which Jedi who survived Order 66, mentored Ezra Bridger, and died on Lothal rescuing Hera Syndulla?",
+  "quote" : "Jarrus eventually met his death on Lothal in 1 BBY, during the rescue of Hera Syndulla after Governor Arihnda Pryce ordered her walker to fire on the fuel pod they were on, sacrificing himself to allow his fellow rebels to escape."
+}, {
+  "article" : "The Barsen'thor",
+  "kind" : "character",
+  "text" : "Which Jedi, the third ever and first in thousands of years to receive the title after defeating Vivicar?",
+  "quote" : "Defeating Vivicar was the accomplishment that earned the Jedi the title of Barsen'thor."
+}, {
+  "article" : "Asajj Ventress",
+  "kind" : "character",
+  "text" : "Which Dathomirian Nightsister, taken as an infant, was trained by Jedi Master Ky Narec and later by Sith Lord Darth Tyranus, leading Separatist droid forces in the Clone Wars?",
+  "quote" : "She led Separatist droid forces against the Republic's clone army and the Jedi who defended its democracy during the Clone Wars, clashing blades against Jedi Generals Obi-Wan Kenobi and Anakin Skywalker."
+}, {
+  "article" : "Maul",
+  "kind" : "character",
+  "text" : "Which former Sith apprentice, son of Mother Talzin, dealt the fatal blow to Qui‑Gon Jinn before being bisected by Obi‑Wan Kenobi?",
+  "quote" : "Maul dealt a fatal blow to Qui-Gon Jinn, but Kenobi in turn defeated Maul by bisecting him at the waist, with the Dark Lord falling to the abyss and presumed dead."
+}, {
+  "article" : "Alema Rar",
+  "kind" : "character",
+  "text" : "Which female Twi'lek Jedi Knight from Ryloth, who served the New Jedi Order and later turned to the dark side, fits this description?",
+  "quote" : "Alema Rar was a female Rutian Twi'lek Jedi Knight who served the New Jedi Order while her hardships in life and inner darkness eventually resulted in a turn to the dark side of the Force."
+}, {
+  "article" : "Din Djarin",
+  "kind" : "character",
+  "text" : "Which human male Mandalorian warrior, orphan from Aq Vetina raised by the Children of the Watch, travels the Outer Rim in the Razor Crest?",
+  "quote" : "An orphan born on Aq Vetina in the waning years of the Galactic Republic, he was raised on Concordia as a foundling by the Children of the Watch, an orthodox religious sect that had broken off from mainstream Mandalorian society."
+}, {
+  "article" : "Dooku",
+  "kind" : "character",
+  "text" : "Who was the former Jedi Master who became a Dark Lord of the Sith known as Darth Tyranus and led the Separatist movement?",
+  "quote" : "Count Dooku was a Force-sensitive Human male Jedi Master who fell to the dark side of the Force and became a Dark Lord of the Sith, known as Darth Tyranus."
+}, {
+  "article" : "Crimson Dawn",
+  "kind" : "organization",
+  "text" : "Which criminal syndicate, originating as traveling mercenaries and later led by Rintero, Dryden Vos, and Qi'ra, operated during the final years of the Galactic Republic?",
+  "quote" : "Crimson Dawn was a criminal syndicate that rose to prominence during the final years of the Galactic Republic which started out as a band of ruthless traveling mercenaries, bounty hunters, and privateers."
+}, {
+  "article" : "Kerra Holt",
+  "kind" : "character",
+  "text" : "Who is the female Human Jedi Knight, daughter of Aron and Mercia, rescued by Vannar Treece after Aquilaris was invaded?",
+  "quote" : "Kerra Holt was a female Human Jedi Knight during the New Sith Wars."
+}, {
+  "article" : "Tycho Celchu",
+  "kind" : "character",
+  "text" : "Which Alderaanian starfighter who served as Rogue Leader for a decade before becoming a Galactic Alliance general married intelligence agent Winter?",
+  "quote" : "Tycho Celchu 'taɪko 'sɛltʃu was a renowned starfighter pilot for the Rebel Alliance and New Republic, serving as Rogue Leader for approximately a decade, before becoming a general in the Galactic Alliance Defense Force."
+}, {
+  "article" : "Garazeb Orrelios",
+  "kind" : "character",
+  "text" : "Which male Lasat rebel, who survived the devastation of Lasan and helped man the starship the Ghost?",
+  "quote" : "Garazeb Orrelios, commonly known as Zeb, was a male Lasat rebel who helped man the starship the Ghost."
+}, {
+  "article" : "Ben Skywalker",
+  "kind" : "character",
+  "text" : "Which human Jedi, son of Mara Jade and Luke, fought in the Second Galactic Civil War and was taken under Jacen Solo's wing?",
+  "quote" : "Ben Skywalker was a Human male Jedi Knight from Coruscant, active mostly during the Second Galactic Civil War and the period afterward."
+}, {
+  "article" : "Kyp Durron",
+  "kind" : "character",
+  "text" : "Which former Jedi, once incarcerated in Kessel's spice mines, stole the Sun Crusher superweapon and inadvertently killed his brother during the destruction of Carida?",
+  "quote" : "Under Kun's guidance, Durron stole the Sun Crusher superweapon and embarked upon a vendetta, destroying several Imperial targets and unwittingly killing his own brother during the destruction of the planet Carida."
+}, {
+  "article" : "Ar'alani",
+  "kind" : "character",
+  "text" : "Which Chiss female admiral served in the Expansionary Defense Fleet during the Clone Wars and later commanded the ship Steadfast?",
+  "quote" : "Ar'alani, born as Irizi'ar'alani and also known by her core name Ziara, was a Chiss female admiral who served in the Expansionary Defense Fleet of the Chiss Ascendancy nation during the Clone Wars and the reign of the Galactic Empire."
+}, {
+  "article" : "Leia Organa Solo",
+  "kind" : "character",
+  "text" : "Which Force‑sensitive human female, adopted by the Alderaan royal family, married Han and became mother of Jaina, Jacen and Anakin?",
+  "quote" : "Later she married Han Solo, and became the mother of their three children: Jaina, Jacen, and Anakin Solo."
+}, {
+  "article" : "Mandalorian",
+  "kind" : "organization",
+  "text" : "Which nomadic, clan‑based group of multiple species bound by a common culture is known for wearing distinctive helmets with T‑shaped visors?",
+  "quote" : "The Mandalorians—known in Mando'a as the Mando'ade, or \"Children of Mandalore\"—were a nomadic group of clan-based people consisting of members from multiple species, all bound by a common culture."
+}, {
+  "article" : "Chelli Lona Aphra",
+  "kind" : "character",
+  "text" : "Which human female archaeologist, born in 24 BBY as Korin's daughter, was recruited by Darth Vader after the Battle of Yavin?",
+  "quote" : "Chelli Lona Aphra, also known as \"Smallfry,\" was a human female archaeologist."
+}, {
+  "article" : "Gilad Pellaeon",
+  "kind" : "character",
+  "text" : "Which human naval officer who commanded the Star Destroyer Chimaera at Endor and later became supreme commander of the Imperial Remnant?",
+  "quote" : "At the Battle of Endor, the Chimaera fell under Pellaeon's command, and he issued the retreat order."
+}, {
+  "article" : "Lumiya",
+  "kind" : "character",
+  "text" : "Which former Imperial agent who became Dark Lady of the Sith trained under Darth Vader and crafted a lightwhip on Ziost?",
+  "quote" : "She embarked on a pilgrimage to the world of Ziost, during which she crafted her own lightwhip."
+}, {
+  "article" : "Rey Skywalker",
+  "kind" : "character",
+  "text" : "Which human Jedi, born on Hyperkarn in 15 ABY, later took her master's surname to honor his sacrifice?",
+  "quote" : "Rey assumed the name \"Skywalker\" to honor their memory and in recognition of her chosen family."
+}, {
+  "article" : "Boba Fett",
+  "kind" : "character",
+  "text" : "Which unaltered clone of Jango became a famed Mandalorian bounty hunter who later fell into the Great Pit of Carkoon?",
+  "quote" : "He tried to prevent Solo's rescue by the Alliance to Restore the Republic, only to fall into the Great Pit of Carkoon when Solo accidentally slammed a pole into Fett's jetpack, causing it to malfunction."
+}, {
+  "article" : "Satine Kryze",
+  "kind" : "character",
+  "text" : "Which human female Mandalorian was Duchess of Kalevala and led the New Mandalorians as a pacifist ruler during the Clone Wars?",
+  "quote" : "Satine Kryze, a human female Mandalorian, was the Duchess of Kalevala and the pacifistic ruler of the New Mandalorians and the planet Mandalore during the final decades of the Galactic Republic Era."
+}, {
+  "article" : "Yoda",
+  "kind" : "character",
+  "text" : "Which legendary Jedi Grand Master, small in stature, who died on Dagobah in 4 ABY, is described?",
+  "quote" : "Yoda was a legendary Jedi Grand Master who led the Jedi Order through the time of the High Republic, in the years leading up to its destruction by the Sith, and during the transformation of the Galactic Republic into the Galactic Empire."
+}, {
+  "article" : "Cad Bane",
+  "kind" : "character",
+  "text" : "Which Duros bounty hunter became the galaxy's most feared mercenary after Jango Fett's death and stole a Jedi holocron for Darth Sidious?",
+  "quote" : "Bane employed a variety of weapons and allies to ensure that he always got his pay, and he became the leader in his line of work after fellow bounty hunter Jango Fett perished in the opening battle of the war."
+}, {
+  "article" : "Ki-Adi-Mundi",
+  "kind" : "character",
+  "text" : "Which male Cerean Jedi Master who served on the High Council died on Mygeeto in 19 BBY?",
+  "quote" : "Mundi was a Force-sensitive male Cerean Jedi Master of the Jedi Order who served on the High Council in the twilight years of the Galactic Republic and played a major role in several battles during the Clone Wars."
+}, {
+  "article" : "Reath Silas",
+  "kind" : "character",
+  "text" : "Which human male Jedi Knight, apprentice of Jora Malli who preferred the Jedi Archives over frontier missions, was later knighted by Kantam Sy?",
+  "quote" : "Silas was subsequently assigned to the station with his master, a move that did not please him since he preferred spending his time in the Jedi Archives instead of partaking in adventures away from Coruscant."
+}, {
+  "article" : "Jagged Fel",
+  "kind" : "character",
+  "text" : "Which male Human ace pilot later became the elected Head of State of the Imperial Remnant and married Jaina Solo?",
+  "quote" : "Jagged Fel, known as Jag to his friends, was a male Human ace pilot who, much like his father, General Baron Soontir Fel, was dedicated to a life of military service and later became the elected Head of State of the Imperial Remnant and therefore the leader of the Empire of the Hand."
+}, {
+  "article" : "Starfighter combat",
+  "kind" : "event",
+  "text" : "Which ancient form of warfare, fought by pilots in space or a planet's atmosphere and counted as one of three major war disciplines by 0 BBY, is described in the article?",
+  "quote" : "Starfighter combat, also known as dogfighting, referred to engagements fought by starfighters in space or a planet's atmosphere."
+}, {
+  "article" : "Echo",
+  "kind" : "character",
+  "text" : "Which genetically defective human male clone trooper, former ARC trooper of the 501st Legion, survived a shuttle explosion and was later rescued on Skako Minor?",
+  "quote" : "Echo, formerly designated CT-1409 and known as the Hero of Anaxes, was a genetically defective human male clone trooper, veteran Clone Corporal, and former Advanced Recon Commando of the elite 501st Legion."
+}, {
+  "article" : "Galen Marek",
+  "kind" : "character",
+  "text" : "Who was the Force‑sensitive human born on Kashyyyk, son of Jedi Kento and Mallie, trained in secret by Darth Vader and killed aboard the Death Star?",
+  "quote" : "Marek was the son of two Jedi Knights, Kento and Mallie Marek, born on the Wookiee homeworld of Kashyyyk in the aftermath of the Clone Wars."
+}, {
+  "article" : "Padmé Amidala Naberrie",
+  "kind" : "character",
+  "text" : "Which human female politician born on Naboo in 46 BBY, elected queen in 32 BBY and secretly married Jedi Anakin Skywalker, represented Naboo in the Galactic Senate?",
+  "quote" : "Padmé Amidala Naberrie, also simply known as Padmé Amidala, was a human female politician who represented the people of Naboo during the final years of the Galactic Republic."
+}, {
+  "article" : "Jedi Order",
+  "kind" : "organization",
+  "text" : "Which monastic, nontheistic religious group founded on Ahch-To that served as mediators, warriors, and teachers in the Galactic Republic?",
+  "quote" : "The Jedi Order, also known as the Order of the Jedi, and the New Jedi Order under Jedi Master Luke Skywalker, was a noble monastic and nontheistic religious order united in their devotion to the light side of the Force."
+}, {
+  "article" : "Gavin Darklighter",
+  "kind" : "character",
+  "text" : "Which Tatooine farm boy became a decorated Rogue Squadron pilot, later commanding admiral of a battle fleet, and was the younger cousin of a Rebellion hero?",
+  "quote" : "He's just a Tatooine farm boy who thinks the ability to shoot womp rats from a speeder can make him a hero."
+}, {
+  "article" : "Tsavong Lah",
+  "kind" : "character",
+  "text" : "Which fanatical Warmaster of the Yuuzhan Vong, who succeeded his father and was killed on Ebaq 9 in 28 ABY, led the encirclement of Coruscant?",
+  "quote" : "Tsavong Lah was the fanatical Warmaster of the Yuuzhan Vong during the Yuuzhan Vong War."
+}, {
+  "article" : "Jaden Korr",
+  "kind" : "character",
+  "text" : "Which Human male Jedi, trained at Luke Skywalker's Praxeum on Yavin 4 in 14 ABY, later defeated Tavion Axmis on Korriban?",
+  "quote" : "Korr defeated the leader of the cult, Tavion Axmis, on the Sith world of Korriban, stopping the Disciples of Ragnos."
+}, {
+  "article" : "Mon Mothma",
+  "kind" : "character",
+  "text" : "Who was the human Chandrilan politician who was a founding member of the Alliance to Restore the Republic and became the first Chancellor of the New Republic?",
+  "quote" : "Mon Mothma, also known affectionately as Double-M, was a human female Chandrilan politician and revolutionary leader who was one of the Alliance to Restore the Republic's founding members and its civilian leader."
+}, {
+  "article" : "Padmé Amidala",
+  "kind" : "character",
+  "text" : "Which human female was democratically elected Queen of Naboo from 33 BBY to 25 BBY and later served as Senator for the Chommell sector?",
+  "quote" : "Padmé Naberrie of Naboo, publicly known by her regnal name, Padmé Amidala, was a Human female who served as the democratically elected Queen of Naboo from 33 BBY to 25 BBY and later served as Senator for the Chommell sector in the Galactic Republic from the end of her reign until her death in 19 BBY."
+}, {
+  "article" : "Wicket Wystri Warrick",
+  "kind" : "character",
+  "text" : "Which male Ewok scout who later became chief of Bright Tree Village helped the Rebel Alliance defeat the Galactic Empire?",
+  "quote" : "Wicket Wystri Warrick was a male Ewok scout, warrior and later chief of Bright Tree Village on the forest moon of Endor."
+}, {
+  "article" : "Saw Gerrera",
+  "kind" : "character",
+  "text" : "Which human male Onderonian resistance fighter, who led the Onderon rebels against the Confederacy during the Clone Wars and later adopted Jyn Erso, fits this description?",
+  "quote" : "Saw Gerrera was a human male Onderonian resistance fighter who, as a leading member of the Onderon rebels, fought against the Confederacy of Independent Systems on Onderon during the Clone Wars."
+}, {
+  "article" : "Torture",
+  "kind" : "other",
+  "text" : "What practice, described as inflicting severe pain or suffering on a being, was used to obtain information, punish, intimidate, or as revenge?",
+  "quote" : "Throughout the galaxy, any practice by which severe pain and/or suffering was inflicted on a being, whether physical or mental, was considered torture."
+}, {
+  "article" : "Mustafar",
+  "kind" : "place",
+  "text" : "Which volcanic planet in the Outer Rim, once a garden world nourished by the Bright Star artifact, became a Sith temple site and later an Imperial stronghold?",
+  "quote" : "Once a garden world nourished by the Bright Star artifact, its orbit was shifted when Lady Corvax unleashed the energies of the Bright Star in an attempt to return her husband to life."
+}, {
+  "article" : "Skywalker family",
+  "kind" : "organization",
+  "text" : "Which legendary human lineage, originating with a girl captured by pirates and later producing Luke, Leia, and Ben Solo, played prominent roles from the Republic's fall to the Resistance?",
+  "quote" : "The Skywalker family, also known as the Skywalker clan or the Skywalker dynasty, was a legendary human family that played a prominent role in galactic history, with several generations achieving fame as generals, senators, and Jedi from the fall of the Republic and the rise of the Empire, to the conflict between the First Order and the Resistance."
+}, {
+  "article" : "Mace Windu",
+  "kind" : "character",
+  "text" : "Which human Jedi Master, member of the Jedi High Council and Jedi General in the Clone Wars, used the pseudonym Solver on a mission to Metagos?",
+  "quote" : "During a mission to Metagos, Windu went by the pseudonym Solver."
+}, {
+  "article" : "0-0-0",
+  "kind" : "character",
+  "text" : "Which protocol droid, specialized in etiquette, customs, translation and torture, was awoken by Doctor Aphra and Darth Vader and later became an interrogation specialist aboard the Executor?",
+  "quote" : "I'm a protocol droid, specialized in etiquette, customs, translation and torture, ma'am."
+}, {
+  "article" : "Mission to Korriban",
+  "kind" : "event",
+  "text" : "What 23 BBY Jedi strike team expedition to the Sith tombworld resulted in Padawan Darra Thel‑Tanis’s death, Omega’s defeat by Obi‑Wan, and the escape of Jenna Zan Arbor and Darth Tyranus?",
+  "quote" : "A mission to Korriban occurred in 23 BBY when a Jedi strike team consisting of Obi-Wan Kenobi, Siri Tachi, Soara Antana, Ry-Gaul, and their respective Padawans were sent to the Sith tombworld to track down Void in the Force Granta Omega and his partner in crime, mad scientist Jenna Zan Arbor, both of whom were longtime enemies of the Jedi Order and the Galactic Republic."
+}, {
+  "article" : "Dash Rendar",
+  "kind" : "character",
+  "text" : "Which Corellian human smuggler and former Imperial Navy officer piloted the YT‑2400 light freighter Outrider and agreed to protect holostar Javul Charn in 0 BBY?",
+  "quote" : "In 0 BBY, Rendar and Vrill agreed to protect holostar Javul Charn during her tour to pay for repairs to the Outrider after it sustained damage fleeing an Imperial patrol near the Maw."
+}, {
+  "article" : "Great Sith War",
+  "kind" : "event",
+  "text" : "Which galaxy‑wide conflict in 3996 BBY ended with the defeat of dark lords at Ossus and the retreat of their leader to Yavin 4?",
+  "quote" : "The Great Sith War, also known as the Sith War, the First Sith War, the Exar Kun War and the Great Shadow Crusade to the Mandalorians, was a galaxy-wide conflict which took place in 3996 BBY."
+}, {
+  "article" : "Darth Bane",
+  "kind" : "character",
+  "text" : "Which Sith Lord, born on Apatros in 1026 BBY, created the Rule of Two after destroying the Brotherhood of Darkness?",
+  "quote" : "Darth Bane, born Dessel, and known to his proxies as Lord Eddels, was the Sith'ari and the Dark Lord of the Sith responsible for creating the Rule of Two."
+}, {
+  "article" : "Chewbacca",
+  "kind" : "character",
+  "text" : "Which Wookiee male warrior born on Kashyyyk became Han Solo's co‑pilot on the Millennium Falcon and fought in the Clone Wars and the Galactic Civil War?",
+  "quote" : "Chewbacca, known affectionately to his friends as Chewie, was a Wookiee male warrior, smuggler, mechanic, pilot, and resistance fighter who fought in the Clone Wars, the Galactic Civil War, the Cold War, and the subsequent First Order-Resistance War."
+}, {
+  "article" : "Imperial Navy",
+  "kind" : "organization",
+  "text" : "What space warfare branch of the Galactic Empire, created in 19 BBY from the Republic's fleet, fielded millions of warships and was known as the Empire's long arm?",
+  "quote" : "The Imperial Navy, also known as the Imperial Starfleet, Imperial Fleet, Imperial Battlefleet, Imperial Space Navy, or Imperial Space Service, and informally referred to as \"the Empire's long arm,\" was the space warfare branch of the Imperial Military of the Galactic Empire."
+}, {
+  "article" : "Tenebrae",
+  "kind" : "character",
+  "text" : "Which illegitimate Sith son of Lord Dramath, who by age ten had massacred thousands on Medriaas and later severed his father's power, is described?",
+  "quote" : "Born in 5113 BBY as the illegitimate Sith son of Lord Dramath in the Old Sith Empire, Tenebrae carved a path of destruction across the planet Medriaas, torturing and massacring thousands by the age of ten."
+}, {
+  "article" : "Zayne Carrick",
+  "kind" : "character",
+  "text" : "Which male Human Jedi Padawan, barely accepted into the Order with marginal Force sensitivity and assigned to Master Lucien Draay, later cleared his name after being accused of Padawan murders?",
+  "quote" : "Zayne Carrick was a male Human who was a Jedi Padawan during the Mandalorian Wars. Born to a banker and a gardener, Carrick was barely accepted into the Jedi Order, with his level of Force sensitivity described as \"marginal,\" and spent his Youngling days at the Jedi Enclave on Dantooine."
+}, {
+  "article" : "Porter Engle",
+  "kind" : "character",
+  "text" : "Which Ikkrukkian Jedi Master, famed as the Blade of Bardotta, negotiated a ceasefire on Gansevor and later became a cook at the Jedi Outpost on Elphrona?",
+  "quote" : "Porter Engle, known as the Blade of Bardotta, was a male Ikkrukkian Jedi Master and cook who lived during the High Republic Era."
+}, {
+  "article" : "Derek Klivian",
+  "kind" : "character",
+  "text" : "Which native of Ralltiir served as a longtime officer in Rogue Squadron and later retired from the New Republic after twenty years of service?",
+  "quote" : "Derek \"Hobbie\" Klivian, native to Ralltiir, was a longtime officer in Rogue Squadron and a well-respected pilot."
+}, {
+  "article" : "First Order",
+  "kind" : "organization",
+  "text" : "Which fascist neo‑Imperialist polity in the Unknown Regions, existing from 21 ABY to 35 ABY, was ruled by a Supreme Leader from a mobile headquarters?",
+  "quote" : "The First Order (21 ABY-35 ABY), or simply the Order, was a fascist neo-Imperialist polity in the Unknown Regions of the galaxy."
+}, {
+  "article" : "Kyle Katarn",
+  "kind" : "character",
+  "text" : "Which former Imperial officer turned Rebel operative, partner of Jan Ors, later became a Jedi of the New Jedi Order?",
+  "quote" : "Kyle Katarn was a famous Force-sensitive Human male Rebel operative from Sulon and later a Jedi of the New Jedi Order."
+}, {
+  "article" : "Darth Plagueis",
+  "kind" : "character",
+  "text" : "Which Dark Lord of the Sith could manipulate midi‑chlorians to create life and was killed by his apprentice in 32 BBY?",
+  "quote" : "Plagueis was unexpectedly betrayed and killed by his apprentice in 32 BBY while the Muun slept."
+}, {
+  "article" : "Far Orbit",
+  "kind" : "ship",
+  "text" : "Which EF76 Nebulon‑B escort frigate mutinied and later became a privateering vessel for the Alliance after its crew overthrew its Imperial captain?",
+  "quote" : "The Far Orbit was an EF76 Nebulon-B escort frigate that served in the Galactic Empire's navy until, after a mutiny among its crew, it became one of the first privateering vessels for the Alliance to Restore the Republic."
+}, {
+  "article" : "Galactic Republic",
+  "kind" : "organization",
+  "text" : "Which democratic federal union, governed by a Senate seated on the city-covered planet Coruscant, united countless worlds across light-years of space?",
+  "quote" : "The Galactic Republic, also known as the Grand Republic or simply as the Republic, was a democratic federal union spread across light-years of space."
+}, {
+  "article" : "Ulic Qel-Droma",
+  "kind" : "character",
+  "text" : "Which Alderaan-born human male was a Jedi Knight, later a warlord in the Empress Teta system, and became a Dark Lord of the Sith?",
+  "quote" : "Ulic Qel-Droma was, during different parts of his life, a Jedi Knight of the Old Republic, a warlord in the Empress Teta star system, and a Dark Lord of the Sith."
+}, {
+  "article" : "Dark Acolyte",
+  "kind" : "other",
+  "text" : "Which title was granted to former Jedi who joined Count Dooku’s Confederacy during the Clone Wars and acted as its enforcers?",
+  "quote" : "A Dark Acolyte, also known as a dark side apprentice, was a title granted to any Dark Jedi that joined the Confederacy of Independent Systems during the Clone Wars and directly came to serve its Head of State, Count Dooku, secretly the Dark Lord of the Sith Darth Tyranus."
+}, {
+  "article" : "Tech",
+  "kind" : "character",
+  "text" : "Which clone commando, a member of the Bad Batch who later deserted the Galactic Empire and ultimately sacrificed himself on Eriadu, is described?",
+  "quote" : "Tech, formerly designated CT-9902, was a clone commando who served in the Grand Army of the Republic during the Clone Wars as a member of Clone Force 99, also known as the \"Bad Batch,\" and who later deserted the Galactic Empire."
+}, {
+  "article" : "Vestara Khai",
+  "kind" : "character",
+  "text" : "Which female Human born on Kesh, daughter of Gavar and Lahka, became a Sith Saber before later turning to the Jedi?",
+  "quote" : "Vestara Khai was a Force-sensitive female Human born to Sith Saber Gavar Khai and his wife, Lahka, on the remote planet Kesh in 27.5 ABY."
+}, {
+  "article" : "Indara",
+  "kind" : "character",
+  "text" : "Which human female Jedi, trapped in the mines of Seswenna and later fought a Sith assassin on Ueda, fits this description?",
+  "quote" : "Indara was a human female who joined the Jedi Order as a youngling during the High Republic Era."
+}, {
+  "article" : "Marchion Ro",
+  "kind" : "character",
+  "text" : "Which male Evereni, raised on the Gaze Electric family ship, succeeded his murdered father as the Eye of the Nihil?",
+  "quote" : "While he was still a teenager, Ro's father was betrayed and murdered by one of the Nihil's leaders, and Ro succeeded him as the Eye of the Nihil."
+}, {
+  "article" : "Landonis Balthazar Calrissian",
+  "kind" : "character",
+  "text" : "Which human smuggler born on Socorro owned the Millennium Falcon before losing it to Han Solo?",
+  "quote" : "Born on Socorro, he was the owner of the Millennium Falcon'' before losing it to Han Solo in a game of sabacc on Numidian Prime."
+}, {
+  "article" : "Quarra Thayn",
+  "kind" : "character",
+  "text" : "Which Force‑sensitive Keshiri female who served as a wardmaster in the Alanciari military, was married to Brue and was captured by High Lord Edell Vrai during a Sith reconnaissance mission?",
+  "quote" : "Quarra Thayn was a Force-sensitive Keshiri female from Uhrar on the continent of Alanciar on the planet Kesh."
+}, {
+  "article" : "Satele Shan",
+  "kind" : "character",
+  "text" : "Which Jedi Grand Master, daughter of Tasiele, was born on Brentaal IV in 3699 BBY?",
+  "quote" : "Satele Shan was a Force-sensitive Human female who served as the Jedi Order's Grand Master during the Cold War and the Galactic War between the Galactic Republic and the Sith Empire."
+}, {
+  "article" : "Cassian Jeron Andor",
+  "kind" : "character",
+  "text" : "Which rebel operative, originally a Kenari boy named Kassa rescued by Clem and Maarva, sacrificed himself at the Battle of Scarif to secure the Death Star plans?",
+  "quote" : "Cassian Jeron Andor was a human male operative of the Alliance to Restore the Republic who was remembered as a hero after his sacrifice to secure the Galactic Empire's Death Star plans at the Battle of Scarif."
+}, {
+  "article" : "Zare Leonis",
+  "kind" : "character",
+  "text" : "Which male human Imperial cadet born on Uquine worked as a spy for rebels searching for his vanished sister?",
+  "quote" : "Leonis joined the planet's Imperial Academy to discover the truth about what happened to his sister, Dhara, who had vanished from the Academy."
+}, {
+  "article" : "Edell Vrai",
+  "kind" : "character",
+  "text" : "Which human male chief engineer of the Golden Destiny invented hydrogen airships for the Tribe’s Ebon Fleet?",
+  "quote" : "He invented hydrogen-based airships pulled by uvaks, and the Sith built more than sixty such vessels to form the Ebon Fleet."
+}, {
+  "article" : "Talon Karrde",
+  "kind" : "character",
+  "text" : "Who was the smuggler and info broker who took over Car'das's organization after its leader vanished and later rescued Luke Skywalker from deep space?",
+  "quote" : "In 9 ABY, Karrde was drawn into the Galactic Civil War, in which he had previously avoided taking sides, when he rescued Luke Skywalker from being stranded in deep space and helped Skywalker avoid capture by Imperial leader Grand Admiral Thrawn, though only after his hand was forced."
+}, {
+  "article" : "Lourna Dee",
+  "kind" : "character",
+  "text" : "Which Twi'lek female from Aaloth served as a Tempest Runner in the Nihil?",
+  "quote" : "Lourna Dee, born Lourna'dee and known by the code Unit 4978/7179 and the pseudonyms Inun and Sal Krost, was a Twi'lek female from the planet Aaloth who held the rank of Tempest Runner in the marauder organization known as the Nihil."
+}, {
+  "article" : "Cal Kestis",
+  "kind" : "character",
+  "text" : "Which Force-sensitive human male who survived the Jedi purge lived on Bracca before joining the Stinger Mantis crew?",
+  "quote" : "Cal Kestis was a Force-sensitive human male who became a Jedi Knight during the reign of the Galactic Empire."
+}, {
+  "article" : "Darth Krayt",
+  "kind" : "character",
+  "text" : "Which long-lived Force‑sensitive human male served as a Jedi Master during the Republic and later founded the One Sith as Dark Lord of the Sith?",
+  "quote" : "He eventually became friends with the young Anakin Skywalker and helped Anakin come to terms with the destruction which had been brought by the galaxy-wide war."
+}, {
+  "article" : "Lana Beniko",
+  "kind" : "character",
+  "text" : "Which human female Sith Lord who served as an advisor to Dark Council member Darth Arkous later became the head of the reformed Sith Intelligence?",
+  "quote" : "Darth Marr appointed Beniko as the new head of the reformed Sith Intelligence."
+}, {
+  "article" : "Vernestra Rwoh",
+  "kind" : "character",
+  "text" : "Which Mirialan female Jedi Master, promoted to Knight at fifteen and wielding a purple lightsaber that could become a lightwhip, is described in the article?",
+  "quote" : "Rwoh was a Mirialan female Jedi Master who lived during the High Republic Era."
+}, {
+  "article" : "Jarael",
+  "kind" : "character",
+  "text" : "Which female Arkanian Offshoot, born Edessa, partnered with Zayne Carrick and rescued him from Jedi sentencing?",
+  "quote" : "Jarael rescued Zayne, touched by his sacrifice."
+}, {
+  "article" : "Mission to Romin",
+  "kind" : "event",
+  "text" : "Which 24 BBY Jedi operation was denied Senate permission to land on the planet ruled by Roy Teda in order to arrest Zan Arbor?",
+  "quote" : "The Mission to Romin took place in 24 BBY."
+}, {
+  "article" : "Theron Shan",
+  "kind" : "character",
+  "text" : "Which son of a Jedi Grand Master and a Supreme Commander, trained as a Jedi but later a Republic SIS field agent, killed Darth Karrid at the Battle of Duro?",
+  "quote" : "Theron Shan was a Human male of the Shan family, the secret son of Jedi Grand Master Satele Shan and Supreme Commander Jace Malcom of the Republic Military."
+}, {
+  "article" : "Viqi Shesh",
+  "kind" : "character",
+  "text" : "Which female Human politician from Kuat collaborated with the Yuuzhan Vong and was executed by Warmaster Tsavong Lah?",
+  "quote" : "Openly known as a traitor to the New Republic, Shesh was of no further use to Tsavong Lah and was sentenced to execution by the warmaster."
+}, {
+  "article" : "Battle of Endor",
+  "kind" : "event",
+  "text" : "Which engagement in 4 ABY resulted in the deaths of Emperor Palpatine and Darth Vader and the destruction of the Death Star II?",
+  "quote" : "The Battle of Endor, also known as the Battle of the Second Death Star, fought between the Rebel Alliance and the Galactic Empire in 4 ABY, was one of the largest and most important engagements of the Galactic Civil War."
+}, {
+  "article" : "Gial Ackbar",
+  "kind" : "character",
+  "text" : "Which male Mon Calamari veteran soldier who fought in the Battle of Mon Cala and later died on the Raddus when attacked by First Order fighters?",
+  "quote" : "Ackbar was later present on the bridge of the Resistance's flagship the Raddus when the Resistance evacuated from D'Qar, but he was killed when two First Order TIE/sf space superiority fighters, as well as Kylo Ren’s TIE silencer attacked the ship after it exited hyperspace."
+}, {
+  "article" : "Ferus Olin",
+  "kind" : "character",
+  "text" : "Which Human Jedi Padawan, master of Siri Tachi, resigned after the death of fellow Padawan Darra Thel‑Tanis on Korriban?",
+  "quote" : "Ferus Olin was the Human Jedi Padawan of Jedi Master Siri Tachi."
+}, {
+  "article" : "Rae Sloane",
+  "kind" : "character",
+  "text" : "Which human female Imperial officer, who as a cadet foiled a plot to assassinate Emperor Palpatine and Darth Vader and later commanded the Star Destroyer Ultimatum by age thirty?",
+  "quote" : "While an Imperial cadet at the Defiance Flight Training Institute, she foiled a plot by Commandant Pell Baylo to assassinate Emperor Palpatine and Darth Vader."
+}, {
+  "article" : "Clone trooper",
+  "kind" : "character",
+  "text" : "Which highly trained soldiers, grown on Kamino from Jango Fett’s template and debuted on Geonosis, served the Republic’s Grand Army?",
+  "quote" : "Clone troopers, also known as Clone soldiers, Republic troopers, Republic troops, Republic soldiers, Regs, and nicknamed the \"Boys in White,\" were highly trained soldiers in the Grand Army of the Republic."
+}, {
+  "article" : "Merrin",
+  "kind" : "character",
+  "text" : "Which survivor of General Grievous' massacre of the Nightsisters later joined Cal Kestis aboard the Stinger Mantis?",
+  "quote" : "Merrin was a Force-sensetive Dathomirian Nightsister who lived on her homeworld of Dathomir during the Imperial Era."
+}, {
+  "article" : "Beilert Valance",
+  "kind" : "character",
+  "text" : "Which human male bounty hunter, born into slavery on Chorin and later served alongside Han Solo as a cadet at Carida Academy?",
+  "quote" : "Beilert Valance, also known as Valance the Hunter, was a human male bounty hunter."
+}, {
+  "article" : "Finn",
+  "kind" : "character",
+  "text" : "Who is the former stormtrooper designated FN-2187 who deserted after refusing to kill civilians at Tuanul and was nicknamed by Poe Dameron?",
+  "quote" : "In the waning days of the Cold War, he hesitated to kill civilians during his first mission and consequently decided to desert after witnessing the massacre of Tuanul."
+}, {
+  "article" : "Lost Tribe of Sith emergence",
+  "kind" : "event",
+  "text" : "Which occurrence involved descendants of ancient warriors from Kesh whose ship crashed in 5000 BBY and a meditation sphere arriving in 41 ABY to take them offworld?",
+  "quote" : "In 5000 BBY, the dreadnaught Omen crashed on Kesh, and the survivors of the accident formed the Lost Tribe."
+}, {
+  "article" : "New Republic",
+  "kind" : "organization",
+  "text" : "Which government, founded after Emperor Palpatine's death, had its Senate first convene on Chandrila and was later destroyed on Hosnian Prime?",
+  "quote" : "But these efforts were in vain with the First Order destroying the New Republic seat of government on Hosnian Prime, causing the New Republic to virtually cease to exist or function, leading to open galactic war."
+}, {
+  "article" : "Rahm Kota",
+  "kind" : "character",
+  "text" : "Which Jedi Master and former Clone Wars general survived Order 66 because he commanded only volunteer militia, not clone troopers?",
+  "quote" : "Kota survived the slaughter of his fellow Jedi since there were no clone troopers serving with him."
+}, {
+  "article" : "Snoke",
+  "kind" : "character",
+  "text" : "Which artificial humanoid created on Exegol by Darth Sidious ruled the First Order and was killed by his apprentice?",
+  "quote" : "Snoke was a Force-sensitive humanoid male who ruled the First Order as Supreme Leader during the New Republic Era and was considered to be a enigmatic seeker of arcane lore who possessed a dark nature from the Unknown Regions."
+}, {
+  "article" : "Soontir Fel",
+  "kind" : "character",
+  "text" : "Which character, born on Corellia, was once the Empire's top pilot and later became a senior officer in the Chiss Expansionary Defense Fleet?",
+  "quote" : "Fel joining the Chiss Ascendancy and becoming a senior officer in the Chiss Expansionary Defense Fleet."
+}, {
+  "article" : "Varner Hilts",
+  "kind" : "character",
+  "text" : "Which human male caretaker of Sith lore united the Lost Tribe after discovering their slave origins and married Iliana Merko?",
+  "quote" : "Varner Hilts was a Human male who served as the mild-mannered caretaker of Sith lore for the Lost Tribe of Sith in 3000 BBY."
+}, {
+  "article" : "Kneesaa a Jari Kintaka",
+  "kind" : "character",
+  "text" : "Which female Ewok, daughter of Chief Chirpa and Ra‑Lee and later Chieftainess of Bright Tree Village, fits this description?",
+  "quote" : "Kneesaa a Jari Kintaka was a female Ewok who served as Princess of Bright Tree Village, daughter of Chief Chirpa and Ra-Lee, and younger sister to Asha."
+}, {
+  "article" : "Marn Hierogryph",
+  "kind" : "character",
+  "text" : "Which male Snivvian confidence trickster who evaded Padawan Zayne Carrick and later became a restaurant host on Coruscant is described?",
+  "quote" : "Marn \"Gryph\" Hierogryph, also known as Baron Hieromarn, Remulus Horne, Professor Gryphomarn, Junior Saber-Twirler, and Bulgryph Mandrake, was a confidence trickster, black marketeer, entrepreneur, and restaurant host who rose to prominence during the Mandalorian Wars."
+}, {
+  "article" : "Nas Choka",
+  "kind" : "character",
+  "text" : "Who was the Yuuzhan Vong warmaster who, after the Jamaane coup, commanded the vanguard against Fondor Shipyards and lost half his force to Centerpoint Station?",
+  "quote" : "Choka took command of the vanguard and managed, by manipulating an alliance with the Hutts, to mount a major offensive against the New Republic's vital Fondor Shipyards."
+}, {
+  "article" : "Alexsandr Kallus",
+  "kind" : "character",
+  "text" : "Which former Imperial Security Bureau captain, who later became a rebel spy under the codename Fulcrum, was trapped on the frozen moon Bahryn with Lasat warrior Garazeb Orrelios?",
+  "quote" : "Alexsandr Kallus was a human male revolutionary who served as a rebel spy in the formative days of the Alliance to Restore the Republic and into the early phase of the Galactic Civil War."
+}, {
+  "article" : "Chiss",
+  "kind" : "species",
+  "text" : "Which tall blue-skinned near‑Human civilization from the planet Csilla, known for a famous Grand Admiral, remained isolationist in the Unknown Regions?",
+  "quote" : "The Chiss were a tall, blue-skinned Near-Human civilization from the planet Csilla in the Unknown Regions, best known to most Humans as the people to which Grand Admiral Thrawn belonged."
+}, {
+  "article" : "Coruscant",
+  "kind" : "place",
+  "text" : "Which planet, located at coordinates (0,0,0) in the Core Worlds, served as capital of the Republic, Empire and New Republic and had 5,127 levels of city by the Clone Wars?",
+  "quote" : "Over the centuries, Coruscant had developed into an ecumenopolis, with a total of 5,127 levels of city built up from the crust by the time of the Clone Wars."
+}, {
+  "article" : "Gara Petothel",
+  "kind" : "character",
+  "text" : "Which Imperial Intelligence spy who defected to the New Republic and served as a pilot with Wraith Squadron?",
+  "quote" : "Gara Petothel, also known as Lara Notsil and Kirney Slane, was an Imperial Intelligence spy who defected to the New Republic during a covert mission as a pilot with Wraith Squadron."
+}, {
+  "article" : "Ysanne Isard",
+  "kind" : "character",
+  "text" : "Which human female served as Director of Imperial Intelligence, ruled the Galactic Empire after the Emperor's death, and was nicknamed \"Iceheart\"?",
+  "quote" : "Ysanne Isard was a female Human who served as the Director of Imperial Intelligence for several years during the Galactic Civil War, and ruled the Galactic Empire herself for a time after the Emperor's death in 4 ABY."
+}, {
+  "article" : "Greez Dritus",
+  "kind" : "character",
+  "text" : "Which captain of the luxury yacht Stinger Mantis, hired as pilot by former Jedi Cere Junda, had a bad gambling habit that got him into trouble with the Haxion Brood?",
+  "quote" : "Greez Dritus was a Latero male who lived during the end of the Galactic Republic and into the Imperial Era."
+}, {
+  "article" : "Inquisitorius",
+  "kind" : "organization",
+  "text" : "Which organization of Force-sensitive operatives under the Galactic Empire was tasked with hunting Jedi and retrieving Force-sensitive children?",
+  "quote" : "The Inquisitorius, also known as the Inquisitorius Program, the Order of Inquisitors, the Inquisitor corps, the Imperial Inquisition, or simply Inquisition, was an organization of Force-sensitive operatives under the Galactic Empire."
+}, {
+  "article" : "Hondo Ohnaka",
+  "kind" : "character",
+  "text" : "Which male Weequay pirate and crime lord captured Dooku, Obi-Wan Kenobi and Anakin Skywalker during the Clone Wars?",
+  "quote" : "He first gained galactic fame during the Clone Wars, a war between the Republic and the Confederacy of Independent Systems, when he dreamed of the big score that would make him an underworld kingpin and managed to capture Confederate Head of State Dooku and Republic Jedi Generals Obi-Wan Kenobi and Anakin Skywalker."
+}, {
+  "article" : "Lightsaber combat",
+  "kind" : "other",
+  "text" : "Which discipline, described as several schools of martial arts specialized in fighting with a weight‑hilted omni‑directional blade, includes the seven Jedi forms and the Sith‑developed Dun Möch technique?",
+  "quote" : "Lightsaber combat, also known as Jedi combat, referred to several schools of martial arts specialized in, though not limited to, fighting with a lightsaber."
+}, {
+  "article" : "Pre Vizsla",
+  "kind" : "character",
+  "text" : "Which human male Mandalorian warrior led Death Watch and briefly ruled as Mand'alor before his death?",
+  "quote" : "Pre Vizsla was a human male Mandalorian warrior who, during the final years of the Galactic Republic Era, led the terrorist organization known as the Death Watch and briefly ruled as the Mand'alor before his death."
+}, {
+  "article" : "Carlist Rieekan",
+  "kind" : "character",
+  "text" : "Which Alderaanian general served the Galactic Republic, the Alliance to Restore the Republic, and later commanded the Alliance's Echo Base on Hoth?",
+  "quote" : "Carlist Rieekan was an Alderaanian general who, throughout his life, served the Galactic Republic, the Alliance to Restore the Republic, the Alliance of Free Planets, the New Republic, and the Galactic Federation of Free Alliances."
+}, {
+  "article" : "Cere Junda",
+  "kind" : "character",
+  "text" : "Which Jedi Master, a human female who trained Cal Kestis and died fighting Darth Vader on Jedha in 9 BBY?",
+  "quote" : "Junda died fighting off Darth Vader during the subsequent assault on the archive."
+} ]

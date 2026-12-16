@@ -1,0 +1,751 @@
+[ {
+  "article" : "Oliver Queen",
+  "kind" : "character",
+  "text" : "Which billionaire former playboy turned archer superhero of Star City, son of Robert and Moira, died as the savior of the multiverse?",
+  "quote" : "Oliver Jonas \"Ollie\" Queen (May 16, 1985 – December 10, 2019; December 10, 2019 – the dawn of time; briefly resurrected 2023 and 2049) was a billionaire and former playboy, turned archer superhero of Star City, and the leader of Team Arrow, who later died as savior of the multiverse."
+}, {
+  "article" : "Barry Allen",
+  "kind" : "character",
+  "text" : "Which forensic scientist, son of Henry and Nora, became the Scarlet Speedster after being struck by lightning from a particle‑accelerator thundercloud in Central City?",
+  "quote" : "Bartholomew Henry \"Barry\" Allen (March 14, 1989 - March 14, 2023; resurrected March 14, 2023) is a scientist in the Criminal and Forensic Science Division of the Central City Police Department."
+}, {
+  "article" : "Sara Lance",
+  "kind" : "character",
+  "text" : "Who is the daughter of Quentin and Dinah, leader of the Legends and captain of the Waverider?",
+  "quote" : "Sara Lance (December 25, 1987 – October 8, 2014; October 21, 2015 - 2021; resurrected in a clone body 2021) is the daughter of Quentin and Dinah Lance, the younger sister of the late Earth-1 Laurel Lance, the wife of Ava Sharpe, and the future mother of her daughter."
+}, {
+  "article" : "Lena Luthor",
+  "kind" : "character",
+  "text" : "Who is the billionaire businesswoman who is Lex's half-sibling and best friend of Kara Danvers?",
+  "quote" : "Lena Kieran Luthor (born October 24, 1993) is a billionaire businesswoman, philanthropist, and the former owner of CatCo Worldwide Media."
+}, {
+  "article" : "Ray Palmer",
+  "kind" : "character",
+  "text" : "Which former CEO who designed a powerful exosuit, married Nora Darhk, and was knighted by Queen Guinevere in 507?",
+  "quote" : "He is later knighted Sir Raymond of the Palms, Defender of Camelot by Queen Guinevere in 507."
+}, {
+  "article" : "Caitlin Snow",
+  "kind" : "character",
+  "text" : "Which bio‑engineer at S.T.A.R. Labs, daughter of Thomas, is a secret member of Team Flash?",
+  "quote" : "Dr. Caitlin \"Cait\" Snow M.D. (February 1989 - 2022; resurrected late 2023) is a bio-engineer at S.T.A.R. Labs, a former scientist at Mercury Labs, and a member of Team Flash."
+}, {
+  "article" : "Nate Heywood",
+  "kind" : "character",
+  "text" : "Which historian, son of Hank and Dorothy, became a member of the Legends and gained the Steel alter ego?",
+  "quote" : "Dr. Nathaniel \"Nate\" Heywood (died c. Summer 2019; resurrected) is a historian, specializing in deductive historical reconstruction (self-described, simply as \"a time detective\"). He is the son of the late Hank Heywood and Dorothy Heywood, the grandson of the late Henry Heywood and Bettie Heywood, the best friend of Ray Palmer, the ex-boyfriend of Amaya Jiwe, and the boyfriend of Zari Tomaz."
+}, {
+  "article" : "Malcolm Merlyn",
+  "kind" : "character",
+  "text" : "Which former CEO and philanthropist, father of Thea Queen, sacrificed himself on an island land mine after the Undertaking?",
+  "quote" : "Malcolm took Thea's place on an island land mine and sacrificed himself by setting it off to take out Digger Harkness."
+}, {
+  "article" : "Dinah Drake",
+  "kind" : "character",
+  "text" : "Which former police captain and owner of The Fish Net, a meta‑human with a sonic scream, was taken to the year 2040 and retired from vigilantism?",
+  "quote" : "Dinah Drake, formerly known undercover as Tina Boland, is a meta-human superheroine."
+}, {
+  "article" : "Laurel Lance",
+  "kind" : "character",
+  "text" : "Which former assistant district attorney of Star City, later known as the Black Canary, was fatally stabbed by Damien Darhk during his prison escape?",
+  "quote" : "Laurel was fatally stabbed by Damien Darhk during his prison escape and passed away surrounded by the team just moments before her father arrived."
+}, {
+  "article" : "John Constantine",
+  "kind" : "character",
+  "text" : "Which exorcist and former leader of the Newcastle Crew is a descendant of Konstentyn?",
+  "quote" : "John became a figure of respect among the dabblers of magic and began leading the Newcastle Crew."
+}, {
+  "article" : "Kate Kane",
+  "kind" : "character",
+  "text" : "Which wealthy vigilante, daughter of Jacob and twin sister of Beth, formerly operated as Batwoman in the Arrowverse?",
+  "quote" : "She is the daughter of Jacob Kane and the late Gabi Kane, the twin sister of Beth Kane, the step-daughter of the late Catherine Hamilton-Kane, the step-sister of Mary Hamilton, the maternal cousin of Bruce Wayne, the ex-girlfriend of Sophie Moore, Julia Pennyworth, and Reagan, a close friend of Luke Fox and Kara Danvers, and a former member of The League."
+}, {
+  "article" : "Secret identities",
+  "kind" : "other",
+  "text" : "What term describes the practice of using suits, masks, and glasses to conceal a hero's true self?",
+  "quote" : "As a part of having an alter-ego, individuals try to keep secret identities, often telling as few people as possible about their alternate identity."
+}, {
+  "article" : "John Diggle",
+  "kind" : "character",
+  "text" : "Who is the former high-ranking A.R.G.U.S. agent, husband of Lyla Michaels, and founding member of Team Arrow?",
+  "quote" : "John Thomas \"Dig\" Diggle, Sr. (born c. 1977) is a former high-ranking agent of A.R.G.U.S., a former bodyguard, a master sergeant in the United States Army and a founding member of Team Arrow."
+}, {
+  "article" : "Harry Wells",
+  "kind" : "character",
+  "text" : "Which Earth-2 scientist, founder of S.T.A.R. Labs, who later joined Team Flash and was vaporized when antimatter destroyed Earth-2, is described?",
+  "quote" : "Dr. Harrison \"Harry\" Wells (died October 15, 2019), was the founder of S.T.A.R. Labs on Earth-2, the widower of a late unnamed woman, the father of the late Jesse Wells, a former member of the Team Flash and a close friend of Barry Allen, Caitlin Snow and Cisco Ramon."
+}, {
+  "article" : "Cisco Ramon",
+  "kind" : "character",
+  "text" : "Which former S.T.A.R. Labs mechanical engineering genius, born circa 1991, is a founding member of Team Flash?",
+  "quote" : "Francisco Baracus \"Cisco\" Ramon (born c. 1991), nicknamed Vibe by Barry Allen, and Mecha Vibe by Philippe (Earth-1), is a former meta-human and former mechanical engineering genius at S.T.A.R. Labs, also formerly serving as the prison guard to their makeshift prison."
+}, {
+  "article" : "Hunter Zolomon",
+  "kind" : "character",
+  "text" : "Which meta‑human speedster from Earth‑2 became the villain Zoom after gaining powers from a particle‑accelerator explosion?",
+  "quote" : "Hunter Zolomon (died May 23, 2017) was a meta-human speedster from Earth-2."
+}, {
+  "article" : "Mick Rory",
+  "kind" : "character",
+  "text" : "Which former criminal partner of Leonard Snart, a pyromaniac who was once an adversary of the Flash before becoming his ally?",
+  "quote" : "Mick Rory, (born 1971), nicknamed Heat Wave by Cisco Ramon, is a pyromaniac, formerly a sci-fi romance novelist under the pen name Rebecca Silver, the Recluse of Romance, and the former criminal partner/best friend of the late Leonard Snart/Captain Cold; both were adversaries of the Flash, who later became his ally."
+}, {
+  "article" : "Lex Luthor",
+  "kind" : "character",
+  "text" : "Which billionaire industrialist and arch‑enemy of Superman is a human currently imprisoned in the Phantom Zone?",
+  "quote" : "Human Alive (imprisoned in the Phantom Zone)"
+}, {
+  "article" : "Damien Darhk",
+  "kind" : "character",
+  "text" : "Which former leader of H.I.V.E. who was killed by Oliver and later became mayor of Star City in an altered reality?",
+  "quote" : "Shortly after this, he was killed by Oliver in revenge for killing Laurel."
+}, {
+  "article" : "Clark Kent",
+  "kind" : "character",
+  "text" : "Which Kryptonian who worked as a Daily Planet reporter and married Lois Lane is known as the world's greatest protector?",
+  "quote" : "Clark Joseph Kent (born Kal-El) (February 29, 1986 - June 22, 2024; resurrected June 30, 2024 - July 12th 2056) is the son of the late Jor-El and the late Lara Lor-Van, the husband of Lois Lane, the father of Jordan Kent and Jonathan Kent, and the last child on Krypton before its destruction."
+}, {
+  "article" : "Frost",
+  "kind" : "character",
+  "text" : "Which former criminal who later joined Team Flash became Hellfrost and absorbed Deathstorm?",
+  "quote" : "Eventually, Frost became Hellfrost and confronted Deathstorm with her newly upgraded powers."
+}, {
+  "article" : "Ricardo Diaz",
+  "kind" : "character",
+  "text" : "Which former crime lord and leader of a criminal organization, also known as the Dragon, was killed by Emiko Adachi in Slabside Maximum Security Prison?",
+  "quote" : "Ricardo Diaz (before 1986 – March 4, 2019), also known as the Dragon, was a ruthless drug kingpin and criminal mastermind."
+}, {
+  "article" : "Ryan Wilder",
+  "kind" : "character",
+  "text" : "Which homeless Gotham resident discovered a crashed plane’s Batsuit after Kate Kane vanished and later assumed the mantle of Batwoman?",
+  "quote" : "Once a homeless resident of Gotham City, Ryan found the Batsuit in the wreckage of a plane crash where Kate Kane went missing."
+}, {
+  "article" : "Martin Stein",
+  "kind" : "character",
+  "text" : "Which Jewish physicist who led the F.I.R.E.S.T.O.R.M. project became one half of Firestorm after a particle accelerator explosion?",
+  "quote" : "Professor Martin \"Marty\" Stein (March 16, 1950 - November 28, 2017) was a Jewish physicist who was known for leading the F.I.R.E.S.T.O.R.M. project."
+}, {
+  "article" : "J'onn J'onzz",
+  "kind" : "character",
+  "text" : "Which Green Martian, born on Mars and later posing as the D.E.O. director, is known as the Martian Manhunter?",
+  "quote" : "J'onn J'onzz (born between 1425 and 1640), commonly referred to as the Martian Manhunter, is one of the last Green Martians."
+}, {
+  "article" : "Legends",
+  "kind" : "organization",
+  "text" : "Which group of outcasts and misfits was recruited by Rip Hunter to protect the timeline after the Time Masters' destruction?",
+  "quote" : "The Legends of Tomorrow, usually simply referred to as the Legends, are a group of \"outcasts and misfits\" who operate to protect the timeline after the destruction of the Time Masters."
+}, {
+  "article" : "Slade Wilson",
+  "kind" : "character",
+  "text" : "Which former member of an elite Australian Secret Intelligence Service division, who secretly led the Church of Blood, is also known as Deathstroke?",
+  "quote" : "Slade Joseph Wilson (born c. 1968), also known as Deathstroke and the Terminator, is a former member of an elite division of the Australian Secret Intelligence Service, the secret mastermind behind the Church of Blood, which he used to recruit individuals for his army, and the mentor-turned-enemy and later again ally of Oliver Queen."
+}, {
+  "article" : "Earth",
+  "kind" : "place",
+  "text" : "Which third planet orbiting the solar system's yellow sun, home to humans and orbited by a moon, is described in the article?",
+  "quote" : "Earth-1 is also currently orbited by a moon."
+}, {
+  "article" : "Jefferson Pierce",
+  "kind" : "character",
+  "text" : "Who is the Garfield High School principal who secretly fights crime as Black Lightning?",
+  "quote" : "Jefferson \"Jeff\" Pierce (born September 12, 1974) is the principal of Garfield High School and a very well-respected and influential figure in the community of Freeland, thus leading to him being nicknamed \"Black Jesus\". In his youth, he was given a vaccine which granted him electricity-based powers, which he used in secret as the vigilante Black Lightning, nicknamed the Neon Negro by his father's"
+}, {
+  "article" : "Zari Tarazi",
+  "kind" : "character",
+  "text" : "Which socialite and former Legends member was famous as \"Dragon Girl\" for taming the dragon Wickstable at Heyworld?",
+  "quote" : "At a young age, Zari became famous all over social media and was known as \"Dragon Girl\" for taming the dragon Wickstable at Heyworld."
+}, {
+  "article" : "Anti-Monitor Crisis",
+  "kind" : "event",
+  "text" : "What massive cosmic event destroyed every universe in the original multiverse, leaving only the Paragons, Jennifer Pierce, and a single bottled Earth as survivors?",
+  "quote" : "The Anti-Monitor Crisis, also known as the World Wide Crisis, the Crisis of Infinite Worlds, or simply the Crisis, was a massive, cosmic, and apocalyptic event that encompassed the cataclysmic destruction of every single universe within the original multiverse by the Anti-Monitor's wave of antimatter, leaving only the chosen Paragons, Jennifer Pierce in her safe place, a group of various people (i"
+}, {
+  "article" : "Quentin Lance",
+  "kind" : "character",
+  "text" : "Which character is the mayor of Star City, ex-husband of Dinah, and father of Sara?",
+  "quote" : "Quentin Larry Lance (born June 15, 1960) is the mayor of Star City."
+}, {
+  "article" : "Iris West-Allen",
+  "kind" : "character",
+  "text" : "Who is the co-leader of Team Flash and owner/editor-in-chief of The Central City Citizen?",
+  "quote" : "Iris Ann West-Allen (née West; born June 24, 1989) is the co-leader of Team Flash, a former journalist of Central City Picture News, a former waitress at CC Jitters, and the owner/editor-in-chief of The Central City Citizen."
+}, {
+  "article" : "Ralph Dibny",
+  "kind" : "character",
+  "text" : "Which former Central City police detective turned private investigator survived the particle accelerator explosion by gaining dark‑matter‑based stretching powers on Bus 405 and later joined Team Flash?",
+  "quote" : "He reappeared alive in the post-Flashpoint timeline, gaining his powers due to exposure to dark matter from the Speed Force while riding Central City Bus 405."
+}, {
+  "article" : "Roy Harper",
+  "kind" : "character",
+  "text" : "Which former small‑time criminal from the Glades became Oliver Queen’s sidekick and took the codename Arsenal?",
+  "quote" : "Joining Team Arrow, Roy became Oliver's sidekick and vigilante partner using the codename Arsenal, also known as Speedy or the Red Arrow up until the point where Roy masqueraded as the Arrow and faked his death."
+}, {
+  "article" : "Ava Sharpe",
+  "kind" : "character",
+  "text" : "Who is the twelfth genetically‑engineered clone who became director of the Time Bureau and later married Sara Lance?",
+  "quote" : "Ava Sharpe (manufactured 2213) is the twelfth genetically-engineered Advanced Variant Automation clone that Rip Hunter recruited to work for the Time Bureau."
+}, {
+  "article" : "Vandal Savage",
+  "kind" : "character",
+  "text" : "Which ancient Egyptian priest gained immortality from a meteor shower and killed his enemies' reincarnations 206 times?",
+  "quote" : "At some point, Hath-Set assumed the name \"Vandal Savage\" and began his lifelong quest to kill each of his enemies' incarnations in each lifetime, managing to do so 206 times over the next 4000 years to maintain his own immortality."
+}, {
+  "article" : "Rene Ramirez",
+  "kind" : "character",
+  "text" : "Who is the Star City vigilante, widower of Laura and father of Zoe, nicknamed Wild Dog?",
+  "quote" : "Rene Ramirez, nicknamed Wild Dog by Felicity Smoak and Curtis Holt, is a vigilante operating in Star City and an alumnus of Star City High School."
+}, {
+  "article" : "Curtis Holt",
+  "kind" : "character",
+  "text" : "Who is the former Palmer Technologies employee, a bronze medal Olympic athlete who later married Nick Anastas?",
+  "quote" : "Dr. Curtis Holt is the husband of Nick Anastas, the ex-husband of Paul Holt, a bronze medal Olympic athlete and a former employee of Palmer Technologies who worked alongside then-CEO Felicity Smoak in the Design Innovations department."
+}, {
+  "article" : "Leonard Snart",
+  "kind" : "character",
+  "text" : "Which former Rogues member, older brother of Lisa, sacrificed himself at the Vanishing Point to save the Legends?",
+  "quote" : "Snart sacrificed himself to save his friends and destroy the Time Masters, ending their corruption."
+}, {
+  "article" : "Multiverse",
+  "kind" : "place",
+  "text" : "Which concept refers to infinite universes each called a different Earth that vibrate at different frequencies and cannot normally interact?",
+  "quote" : "The multiverse, briefly referred to as the manyverse by Ralph Dibny, is a concept that refers to the existence of infinite universes that comprise everything that exists."
+}, {
+  "article" : "Adrian Chase",
+  "kind" : "character",
+  "text" : "Which former district attorney of Star City, who was secretly a serial killer known as Prometheus and died by suicide on Lian Yu?",
+  "quote" : "Simon Morrison (April 21, 1986– May 17, 2017), known under the alias Adrian Chase, was the former district attorney of Star City on Earth-1 and a former close collaborator/friend of Oliver Queen as mayor, helping him in cleaning up the streets through the legal system."
+}, {
+  "article" : "Mar Novu",
+  "kind" : "character",
+  "text" : "Which Maltusian scientist, widower of Xneen, tested worlds and chose Earth‑1 to battle the Anti‑Monitor’s multiversal apocalypse?",
+  "quote" : "Mar Novu (born before 7980 B.C. - December 10, 2019), better known as the Monitor, was the husband/widower of the late Xneen and a Maltusian time traveler who had acquired cosmic powers after losing his whole family and universe."
+}, {
+  "article" : "Rip Hunter",
+  "kind" : "character",
+  "text" : "Which former 22nd‑century Time Master, widower of Miranda Coburn and father of Jonas, formed the Legends to stop Vandal Savage?",
+  "quote" : "Michael (died 1992), known under the alias Rip Hunter, was a former Time Master from the 22nd century, the former leader of the Legends, a foster son of Mary Xavier, the widower of the late \"Miranda Coburn\", and the father of the late Jonas."
+}, {
+  "article" : "Jefferson Jackson",
+  "kind" : "character",
+  "text" : "Which former Legends mechanic became one half of Firestorm after Ronnie Raymond's death and later took the mantle of Captain Cold?",
+  "quote" : "After the death of Ronnie Raymond, he took his place as one half of the transmuted and conjoined meta-human called Firestorm alongside Martin Stein."
+}, {
+  "article" : "Amaya Jiwe",
+  "kind" : "character",
+  "text" : "Who is the former Legends and Justice Society member who is the grandmother of Mari, the present Vixen?",
+  "quote" : "Amaya Jiwe is a former member of the Legends and the Justice Society of America known as Vixen."
+}, {
+  "article" : "Jonathan Kent",
+  "kind" : "character",
+  "text" : "Which son of a famous Kryptonian hero and his reporter wife, twin of Jordan, becomes a Smallville High student and former fire department intern?",
+  "quote" : "Jonathan \"Jon\" Kent (born 2006) is the son of Clark Kent and Lois Lane, the twin brother of Jordan Kent, a student of Smallville High School and a former intern of the Smallville Fire Department."
+}, {
+  "article" : "The Siege",
+  "kind" : "event",
+  "text" : "Which terrorist attack in Starling City was led by Slade Wilson using Mirakuru‑enhanced soldiers and opposed by Team Arrow?",
+  "quote" : "The Starling City siege, simply known as the Siege, was a terrorist attack that took place in Starling City led by Slade Wilson to take away everything Oliver Queen loved."
+}, {
+  "article" : "Mon-El",
+  "kind" : "character",
+  "text" : "Who is the prince of Daxam who crash‑landed on Earth, was forced to leave because of lead‑filled atmosphere, and was cured of his allergy after arriving in the 31st century?",
+  "quote" : "Mon-El is the former prince of Daxam, who crash-landed on Earth after escaping the ravaging of his home planet which was destroyed."
+}, {
+  "article" : "Savitar",
+  "kind" : "character",
+  "text" : "Who is the time remnant of Barry Allen, shunned after Iris West's death, who built a mechanical suit and proclaimed himself the God of Speed?",
+  "quote" : "Bartholomew Henry \"Barry\" Allen (March 14, 1989 - May 23, 2017) was a time remnant of the original Barry Allen from an erased potential future who became a powerful armored speedster known as Savitar."
+}, {
+  "article" : "Zari Tomaz",
+  "kind" : "character",
+  "text" : "Who is the anti-government hacker who fought A.R.G.U.S. in 2042 alongside her brother Behrad and later joined the Legends?",
+  "quote" : "Zari was an anti-government hacker who fought against the organization A.R.G.U.S. in the year 2042 alongside her brother, Behrad, until he was killed."
+}, {
+  "article" : "Nia Nal",
+  "kind" : "character",
+  "text" : "Which Human‑Naltorian hybrid reporter at CatCo Worldwide Media becomes the superheroine Dreamer to aid Supergirl?",
+  "quote" : "Nia Nal (born c. 1997) is a Human-Naltorian hybrid, a reporter of CatCo Worldwide Media, and former political speechwriter."
+}, {
+  "article" : "Meta-humans",
+  "kind" : "species",
+  "text" : "Which group of mutated individuals with powers includes about 2,600 who gained abilities after the Earth‑1 particle accelerator explosion and 880 on Earth‑2?",
+  "quote" : "On Earth-1, most obtained their powers after surviving an explosion caused by a malfunction of the S.T.A.R. Labs particle accelerator on December 11, 2013, releasing a wave of dark matter throughout Central City and other surrounding areas."
+}, {
+  "article" : "Jacob Kane",
+  "kind" : "character",
+  "text" : "Who is the former head of Crows Security who is also Bruce Wayne's maternal uncle?",
+  "quote" : "Jacob Kane is Bruce Wayne's uncle."
+}, {
+  "article" : "Orlin Dwyer",
+  "kind" : "character",
+  "text" : "Which former employee of Szrek Chemicals became the vigilante Cicada and was killed by his niece Grace?",
+  "quote" : "Orlin Dwyer (died March 19, 2019; pre Crisis timeline), also known as Cicada, was a vigilante and mass murderer whose goal was to kill all meta-humans after various conflicts involving these beings tore apart his family."
+}, {
+  "article" : "Sophie Moore",
+  "kind" : "character",
+  "text" : "Who is the former second-in-command of Crows Security and a member of the Bat Team?",
+  "quote" : "Sophie Moore (born c. 1991/1992) is the former second-in-command of Crows Security and a member of the Bat Team."
+}, {
+  "article" : "Clifford DeVoe",
+  "kind" : "character",
+  "text" : "Which former history professor at Central City University, nicknamed The Thinker, died when his hoverchair’s power source was removed?",
+  "quote" : "Professor Clifford DeVoe (May 8, 1975–May 22, 2018), nicknamed The Thinker by Cisco Ramon, was a former history professor at Central City University, and a criminal mastermind who was also an extremely knowledgeable enemy of Barry Allen/The Flash."
+}, {
+  "article" : "Eddie Thawne",
+  "kind" : "character",
+  "text" : "Which former Keystone and Central City police detective, Iris West's fiancé and ancestor of the Reverse‑Flash, sacrificed himself to erase his descendant?",
+  "quote" : "He was the partner of Joe West, the fiancé of Iris West, a good friend of Barry Allen/The Flash, and an ancestor of Eobard Thawne/Reverse-Flash."
+}, {
+  "article" : "Enlightenment",
+  "kind" : "event",
+  "text" : "Which plan devised by Clifford and Marlize DeVoe to diminish everyone's intelligence on Earth‑1 and was stopped by Team Flash?",
+  "quote" : "The Enlightenment was a plan concocted by Clifford and Marlize DeVoe to diminish the intelligence of everyone on Earth (Earth-1) and revert them back to a period without technology."
+}, {
+  "article" : "Eve Teschmacher",
+  "kind" : "character",
+  "text" : "Which former Leviathan assassin and Lex Luthor henchwoman sabotaged Obsidian Platinum and murdered Jeremiah Danvers?",
+  "quote" : "Following Lex's manipulations, Eve sabotaged Obsidian Platinum from the inside and murdered Jeremiah Danvers."
+}, {
+  "article" : "Querl Dox",
+  "kind" : "character",
+  "text" : "Which Coluan former Legion member, who uses the alias Barney Fife among humans, became a DEO director on Earth‑Prime?",
+  "quote" : "Querl Dox, also known as Brainiac 5, is a Coluan and a former member of the Legion."
+}, {
+  "article" : "Harrison Nash Wells",
+  "kind" : "character",
+  "text" : "Which character, a geologist and former Team Flash member who sacrificed himself in May 2020 to power the artificial Speed Force, was Maya’s adoptive father?",
+  "quote" : "Dr. Harrison Nash Wells (died May 2020) was a geologist and a myth-buster, a member of the Team Flash and a version of Harrison Wells from an unidentified Earth."
+}, {
+  "article" : "Jordan Kent",
+  "kind" : "character",
+  "text" : "Which son of a famous reporter and a superhero, twin brother of a socially confident athlete, became Superboy after attending his father's funeral?",
+  "quote" : "Jordan Kent (born 2006) is the son of Clark Kent and Lois Lane, the twin brother of Jonathan Kent, the ex-boyfriend of Sarah Cortez, and a student of Smallville High School."
+}, {
+  "article" : "The Outbreak",
+  "kind" : "event",
+  "text" : "Which terrorist attack on Starling City was led by Ra's al Ghul and stopped by Team Arrow, Malcolm Merlyn, and Palmer Technologies?",
+  "quote" : "The Outbreak was a terrorist attack on Starling City by the League of Assassins led by Ra's al Ghul in his quest to make Oliver Queen his heir."
+}, {
+  "article" : "Cat Grant",
+  "kind" : "character",
+  "text" : "Which former Daily Planet gossip columnist and Perry White's assistant founded CatCo Worldwide Media and later named the hero Supergirl?",
+  "quote" : "Upon the discovery of \"another hero\" on Earth in National City, Cat named the superheroine \"Supergirl\" and helped her become the hero she is today."
+}, {
+  "article" : "Joe West",
+  "kind" : "character",
+  "text" : "Which former Central City Police Department captain, father of daughter Iris and widower of Francine, serves secretly on Team Flash?",
+  "quote" : "Joseph \"Joe\" West (born September 9, 1968) is the former police captain of the Central City Police Department, badge number 5936."
+}, {
+  "article" : "Mia Queen",
+  "kind" : "character",
+  "text" : "Which character, daughter of Oliver and Felicity, was an undefeated cage fighter called Blackstar before becoming the new Green Arrow in 2040?",
+  "quote" : "In an erased future in the original multiverse, she was an undefeated cage fighter in Star City known as \"Blackstar\"."
+}, {
+  "article" : "World War II",
+  "kind" : "event",
+  "text" : "Which conflict on Earth-1 lasted from 1939 to 1945, pitting Nazi Germany, Fascist Italy and Imperial Japan against the United States, Soviet Union and China?",
+  "quote" : "World War II was a war that occurred on Earth-1 in the 1940s, from 1939-1945."
+}, {
+  "article" : "Team Flash",
+  "kind" : "organization",
+  "text" : "Which organization based at S.T.A.R. Labs, led by Barry Allen, aims to protect Central City and stop rogue meta‑humans?",
+  "quote" : "Team Flash, also known as Team S.T.A.R. Labs and nicknamed Super Friends, was a vigilante team dedicated to fighting meta-human criminals, who were affected by the S.T.A.R. Labs particle accelerator explosion, which was triggered by Eobard Thawne disguised as Harrison Wells."
+}, {
+  "article" : "Zed Martin",
+  "kind" : "character",
+  "text" : "Which artist with psychic visions of John Constantine, who escaped the Resurrection Crusade cult and joined his exorcist team, is referred to by a nickname?",
+  "quote" : "Mary \"Zed\" Martin is an artist who had visions of John Constantine."
+}, {
+  "article" : "Bruce Wayne",
+  "kind" : "character",
+  "text" : "Which billionaire playboy, son of Thomas and Martha, who became Gotham's vigilante known as Batman, left the city in 2015 after killing the Joker?",
+  "quote" : "Bruce Wayne (born February 19) is a well-known billionaire playboy, philanthropist, and the former owner of Wayne Enterprises."
+}, {
+  "article" : "Earth-38",
+  "kind" : "place",
+  "text" : "Which universe was the home of Superman and Supergirl and was largely destroyed by an antimatter wave in 2019, with three billion residents evacuated?",
+  "quote" : "It was the home universe of Superman and Supergirl."
+}, {
+  "article" : "Nyssa al Ghul",
+  "kind" : "character",
+  "text" : "Who was the former leader of the League of Assassins who destroyed the Lazarus Pit to prevent its use?",
+  "quote" : "Shortly after Sara Lance’s resurrection, she destroyed the Lazarus Pit to prevent it from being used ever again."
+}, {
+  "article" : "Reign",
+  "kind" : "character",
+  "text" : "Which Kryptonian Worldkiller, created by the Children of Juru and hosted in Samantha Arias, was born in 1979 and died on June 18, 2018?",
+  "quote" : "Reign (1979 – June 18, 2018) was a Kryptonian Worldkiller and until she was physically split into her own entity, thanks to the Harun-El, the alternate personality of Samantha Arias."
+}, {
+  "article" : "World War I",
+  "kind" : "event",
+  "text" : "Which major global conflict on Earth‑2, fought from 1914 to 1918 across European, African and Asia‑Pacific theatres?",
+  "quote" : "World War I was a major global conflict on the Earth of Earth-2, fought in both the European, African, and Asia-Pacific theatres during 1914-18."
+}, {
+  "article" : "Godspeed war",
+  "kind" : "event",
+  "text" : "Which 2021 Central City conflict involved two factions of clones seeking the real August Heart, one aiming to empower him and the other to kill him?",
+  "quote" : "One faction wanted Heart to become faster while the other knew that this would mean that the clones would die and thus wanted to kill Heart."
+}, {
+  "article" : "Ra's al Ghul",
+  "kind" : "character",
+  "text" : "Which former leader of the League of Assassins, who inherited his title after unleashing cholera on Alexandria in 1609, was killed by Oliver Queen in 2015?",
+  "quote" : "The title of Ra's al Ghul was passed to the leader of the League of Assassins after he unleashed cholera on Alexandria, Egypt in 1609."
+}, {
+  "article" : "Team Arrow",
+  "kind" : "organization",
+  "text" : "Which vigilante organization founded by Oliver Queen, later becoming an SCPD special ops unit, is described as being nicknamed \"Justice League\" and operating from bases such as The Bunker under his former mayoral campaign office?",
+  "quote" : "Team Arrow, coined by Roy Harper and Felicity Smoak, and nicknamed \"Justice League\" by Alena Whitlock, was a vigilante team and later SCPD special ops unit and superhero team operating in Star City."
+}, {
+  "article" : "Time travel",
+  "kind" : "other",
+  "text" : "Which concept involves physical and temporal teleportation within Earth's history, creates altered timelines, and is protected by the Legends?",
+  "quote" : "Time travel is a concept in the multiverse that involves physical and temporal teleportation within an Earth's history without directly affecting other universes."
+}, {
+  "article" : "Cecile Horton",
+  "kind" : "character",
+  "text" : "Which former Central City district attorney, secret member of Team Flash, and mother of Joanie and Jenna West is known as Virtue?",
+  "quote" : "Cecile Horton, also known as Virtue, is the former district attorney of Central City and a member of Team Flash."
+}, {
+  "article" : "Civil War",
+  "kind" : "event",
+  "text" : "Which mid‑19th‑century conflict in the United States involved the Union and the Confederacy and lasted from 1861 to 1865?",
+  "quote" : "The American Civil War, or simply the Civil War, was a war that took place in the mid-19th century from 1861-65 in the United States of America, then divided into the Union and the Confederacy."
+}, {
+  "article" : "Daxamite invasion",
+  "kind" : "event",
+  "text" : "Which 2017 hostile attack in National City by an alien race aiming to conquer Earth was stopped when Lena Luthor spread lead into the atmosphere?",
+  "quote" : "The Daxamite Invasion was the hostile attack in National City by the alien race known as the Daxamites who had the goal of conquering the planet Earth and making it the new home for the Daxamites as well as sating Rhea's vengeance against Supergirl for turning her son against her."
+}, {
+  "article" : "Doomworld",
+  "kind" : "place",
+  "text" : "Which alternate reality, created by the Legion of Doom with the Spear of Destiny and later erased by the Legends, was nicknamed by Sara Lance?",
+  "quote" : "An alternate reality, nicknamed \"Doomworld\" by Sara Lance, was created by the Legion of Doom when they obtained the Spear of Destiny and used it to rewrite reality."
+}, {
+  "article" : "Astra Logue",
+  "kind" : "character",
+  "text" : "Which character, daughter of Alex and the late Natalie, stole eighteen evil souls during Neron's takeover of Hell?",
+  "quote" : "During the chaos of Neron taking control of Hell from the Triumvirate, Astra stole eighteen evils souls and released them, allowing them to resurrect on the new Earth-Prime."
+}, {
+  "article" : "Behrad Tarazi",
+  "kind" : "character",
+  "text" : "Who is the Legends member who serves as the Waverider's technician, wields the Air Totem, and is Astra Logue's boyfriend?",
+  "quote" : "Behrad Tarazi (born January 14, 2020), previously named Behrad Tomaz in an erased timeline and known as B to his family and friends, is the technician of the Waverider, a member of the Legends, and the wielder of the Air Totem."
+}, {
+  "article" : "Kelly Olsen",
+  "kind" : "character",
+  "text" : "Who is the trauma psychologist, former U.S. Army soldier, sister of James and wife of Alex Danvers?",
+  "quote" : "Dr. Kelly Olsen (born 1983) is a brilliant psychologist specializing in trauma and a former soldier of the U.S. Army."
+}, {
+  "article" : "Legion of Doom",
+  "kind" : "organization",
+  "text" : "Which time‑traveling syndicate, led by Eobard Thawne, operated from Vanishing Point to locate the Spear of Destiny and rewrite reality?",
+  "quote" : "Eobard Thawne founded and led a time-traveling syndicate, which consisted of Damien Darhk, Malcolm Merlyn, Leonard Snart, formerly Mick Rory, and formerly Rip Hunter under mind alteration."
+}, {
+  "article" : "Thanagarian invasion",
+  "kind" : "event",
+  "text" : "Which event in 2175 involved a hostile alien attack on Star City aiming to conquer Earth-1 but was stopped by the destruction of the Oculus at the Vanishing Point?",
+  "quote" : "The Thanagarian Invasion was the hostile attack in Star City (Earth-1) by the alien race known as the Thanagarians; who had the goal of conquering the planet Earth (Earth-1), in an act of aggression against the universe of Earth-1 itself."
+}, {
+  "article" : "Alien Amnesty Act",
+  "kind" : "object",
+  "text" : "Which legal document, initiated by Olivia Marsdin on October 24, 2016, was repealed in March 2019 and reinstated in May 2019?",
+  "quote" : "The Alien Amnesty Act was initiated by Olivia Marsdin, the then-president of the United States on October 24, 2016."
+}, {
+  "article" : "Cold War",
+  "kind" : "event",
+  "text" : "Which 20th‑century Earth‑1 conflict peaked in 1986 and involved the United States opposing the Soviet Union?",
+  "quote" : "The Cold War was a conflict in the 20th century of Earth-1 timeline."
+}, {
+  "article" : "Elseworlds",
+  "kind" : "event",
+  "text" : "Which multiversal phenomenon created by the Monitor using the Book of Destiny tested heroes by swapping Barry Allen and Oliver Queen’s destinies?",
+  "quote" : "The Elseworlds are a multiversal phenomenon masterminded by Mar Novu, better known as the Monitor, to test denizens of various Earths."
+}, {
+  "article" : "England Zombie Apocalypse",
+  "kind" : "event",
+  "text" : "Which event in May 2020 set in London involved the Legends battling the British Military and hordes of the dead?",
+  "quote" : "The England Zombie Apocalypse was an event that took place in the United Kingdom in Great Britain, centered around the invasion of zombies caused by the Fate, Atropos to kill the Legends."
+}, {
+  "article" : "Evacuation of Earth-38",
+  "kind" : "event",
+  "text" : "What event on December 10, 2019 involved a quantum tower failing to stop an antimatter wave, leading to three billion citizens being rescued to another universe?",
+  "quote" : "Earth-38 was evacuated after the quantum tower failed to stop the antimatter wave, but while it could hold it off."
+}, {
+  "article" : "Genesis",
+  "kind" : "event",
+  "text" : "Which partially successful project by Damien Darhk's H.I.V.E. that destroyed Havenrock and aimed to rid Earth of humanity is described as the day the nuclear missile destroyed Havenrock?",
+  "quote" : "Genesis was a partially successful project laid down by Damien Darhk and the other members H.I.V.E. to rid the Earth of humanity, allowing the organization and its few chosen people, hidden in the \"Ark\" of Tevat Noah, to start life anew after the apocalypse."
+}, {
+  "article" : "Jennifer Pierce",
+  "kind" : "character",
+  "text" : "Which meta‑human daughter of Jefferson and Lynn, younger sister of Anissa, joins Black Lightning's team as Lightning?",
+  "quote" : "Jennifer is also the daughter of Jefferson Pierce and Lynn Stewart, the younger sister of Anissa Pierce, and the ex-girlfriend of Khalil Payne."
+}, {
+  "article" : "Loomworld",
+  "kind" : "place",
+  "text" : "What alternate reality created by the Fates where people have no free will, eat only mush, and can watch only four TV shows?",
+  "quote" : "Loomworld is an alternate reality created by the Fates after they finally re-obtained the Loom of Fate and used it to rewrite reality."
+}, {
+  "article" : "Reverse-Flashpoint",
+  "kind" : "event",
+  "text" : "Which alternate timeline created by Eobard Thawne, involving him killing Barry as a child and being undone with Damien Darhk's help?",
+  "quote" : "Reverse-Flashpoint was an alternate timeline that was created by Eobard Thawne, when he had traveled back to several different points in time so that he could usurp Barry Allen's role as the Flash."
+}, {
+  "article" : "Rising Darkness",
+  "kind" : "event",
+  "text" : "Which event orchestrated by the rogue angel Manny to bring about the end of mankind, linked to incidents in Atlanta and Chicago, is described in the article?",
+  "quote" : "The Rising Darkness is an event orchestrated by the rogue angel, Manny to bring about the end of mankind."
+}, {
+  "article" : "Worldwide Unity Festival",
+  "kind" : "event",
+  "text" : "What global event on May 11, 2020, organized by Andrea Rojas and attended by over two billion people in virtual reality?",
+  "quote" : "The Obsidian Worldwide Unity Festival, or simply the Worldwide Unity Festival, was a global event."
+}, {
+  "article" : "Allegra Garcia",
+  "kind" : "character",
+  "text" : "Which reformed criminal meta‑human who can manipulate electromagnetic energy became a writer for The Central City Citizen and joined Team Flash?",
+  "quote" : "Allegra Garcia (born February 23, 1999), self-stylized as Wavelength, is a meta-human with the ability to manipulate electromagnetic energy."
+}, {
+  "article" : "Flash Day",
+  "kind" : "event",
+  "text" : "Which celebration in Central City on October 8, 2015 honored the hero who received the key to the city after a misattributed sacrifice?",
+  "quote" : "Flash Day was an event celebrated in Central City as tribute to its hero, the Flash to commemorate his heroic acts."
+}, {
+  "article" : "Hanukkah",
+  "kind" : "event",
+  "text" : "Which holiday celebrated over eight days in early to mid December by Jews involves lighting a special candelabrum?",
+  "quote" : "Hanukkah is a holiday celebrated over eight days, usually in early to mid December."
+}, {
+  "article" : "Interdimensional extrapolator",
+  "kind" : "object",
+  "text" : "Which device created by Cisco Ramon lets its user open breaches to travel between universes and also enables time travel due to differing Earth timelines?",
+  "quote" : "An interdimensional extrapolator, sometimes referred to simply as a breach device, is an instrument that allows the user to open breaches; either to move between different universes, or at least to allow instant transportation between different locations within the same universe."
+}, {
+  "article" : "Myriad",
+  "kind" : "object",
+  "text" : "Which technological program created by Astra to force everyone to her way of thinking, capable of broadcasting neural signals across an entire city and connecting to Lena Luthor's Q‑wave generator?",
+  "quote" : "Myriad was a technological program created by Astra to \"force everyone to her way of thinking\", turning them into mindless and obedient drones that could be directly piloted by the user or given verbal commands."
+}, {
+  "article" : "Ramsey Rosso",
+  "kind" : "character",
+  "text" : "Who is the former doctor who turned himself into a meta‑human by injecting dark matter to cure his HLH, later calling himself Bloodwork?",
+  "quote" : "I don't want violence. I simply wish to save the world."
+}, {
+  "article" : "Tommy Merlyn",
+  "kind" : "character",
+  "text" : "Who is the son of Malcolm and Rebecca who was Oliver Queen's best friend and died saving Laurel Lance during the Undertaking?",
+  "quote" : "Tommy was fatally wounded while saving Laurel's life during the Undertaking, but made amends with Oliver before dying."
+}, {
+  "article" : "War for Freeland",
+  "kind" : "event",
+  "text" : "What 2020 conflict was an attempted Markovian military invasion of a U.S. city that was repelled by Black Lightning's team, the A.S.A., and the local police?",
+  "quote" : "The War for Freeland was an attempted invasion on Freeland by the Markovian military."
+}, {
+  "article" : "Winn Schott",
+  "kind" : "character",
+  "text" : "Who is the former CatCo programmer who married Ayla, has a daughter Mary, and joined the Legion in the 31st century?",
+  "quote" : "Winn Schott, after transitioning from 2018 to the 31st century, married Ayla."
+}, {
+  "article" : "Woodstock",
+  "kind" : "event",
+  "text" : "Which 1969 New York outskirts festival attended by 400,000 hippies became the site of a unicorn‑induced massacre?",
+  "quote" : "Woodstock was a festival in 1969 held in the outskirts of the state of New York."
+}, {
+  "article" : "Battle on Earth-Prime",
+  "kind" : "event",
+  "text" : "Which event dated January 15, 2020 involved the Paragons, Team Arrow, Team Flash, Superfriends and Legends defeating the Anti-Monitor and his shadow demons?",
+  "quote" : "The Anti-Monitor then makes himself grow to an unprecedented height, and he yells out that the Age of Heroes ends now."
+}, {
+  "article" : "Earth-2",
+  "kind" : "place",
+  "text" : "Which parallel universe, named by Martin Stein, was destroyed by an antimatter wave in 2019 leaving only Shay Lamden, Linda Park and Laurel Lance alive?",
+  "quote" : "Earth-2 was a universe that was parallel to Earth-1 and many other Earths in the original multiverse."
+}, {
+  "article" : "Gotham City  Movie in the Park",
+  "kind" : "event",
+  "text" : "Which community event reinstated on a Friday night in 2018 at Robinson, where local residents watched a classic 1920 film and a Bat vigilante was seen gliding after fighting Alice?",
+  "quote" : "On a Friday night in 2018, Movie in the Park was reinstated and the first viewing was held in Robinson Park, where a film was projected for maximum viewing."
+}, {
+  "article" : "Halloween",
+  "kind" : "event",
+  "text" : "Which celebration observed on Earth-1 and Earth-Prime on October 31 features supernatural themes?",
+  "quote" : "Halloween is a known celebration observed on Earth-1 and Earth-Prime on October 31 with themes of the supernatural."
+}, {
+  "article" : "John Henry Irons",
+  "kind" : "character",
+  "text" : "Which Earth‑TUD22 soldier, who married Lois Lane and held a vendetta against Superman, later became the hero Steel?",
+  "quote" : "John Henry Irons is the brother of Darlene Irons, the father of Natalie Lane Irons, the widower of the late Lois Lane, and the husband of Lana Lang."
+}, {
+  "article" : "Man of Tomorrow Prize",
+  "kind" : "event",
+  "text" : "Which annual Metropolis event awarding the world's greatest humanitarian, held from 2015 to 2020 and won by Lex Luthor twice, fits this description?",
+  "quote" : "The Man of Tomorrow Prize is an event usually celebrated in Metropolis to award the world's greatest humanitarian."
+}, {
+  "article" : "Moira Queen",
+  "kind" : "character",
+  "text" : "Which former mayoral candidate, widow of Robert, mother of Oliver, was murdered by Slade Wilson?",
+  "quote" : "During Moira's campaign as Mayor for Starling City, she was murdered by Slade Wilson in his mission of vengeance against Oliver."
+}, {
+  "article" : "The Singularity",
+  "kind" : "event",
+  "text" : "What event in Central City was caused by the reopening of an unstable wormhole due to Eobard Thawne's future power source and was stopped by Firestorm's sacrifice?",
+  "quote" : "The Singularity was an event in Central City caused by the reopening of an unstable wormhole due to Eobard Thawne's future power source, resulting in a destructive black hole that was ultimately stopped by Firestorm's sacrifice with help from the Flash."
+}, {
+  "article" : "2015 California wildfire season",
+  "kind" : "event",
+  "text" : "What event that year involved 8,745 fires burning over 893,000 acres in a U.S. state, causing thousands displaced and prompting the governor and the president to appear together?",
+  "quote" : "By the end of 2015 a total of 8,745 fires were recorded, burning 893,362 acres (3,615 km^2) across the state."
+}, {
+  "article" : "2023 California wildfire season",
+  "kind" : "event",
+  "text" : "Which event involved a large April blaze that burned Sequoia National Park and saw Superman and Jordan Kent using ice breaths to help contain it?",
+  "quote" : "The 2023 California wildfire season was a series of significant wildfires that burned through the Sequoia National Park, in the U.S. state of California during the month of April."
+}, {
+  "article" : "Anatoly Knyazev",
+  "kind" : "character",
+  "text" : "Which former KGB agent and ex‑Pakhan of the Solntsevskaya Bratva was captured by Anthony Ivo on the Amazo in 2007 and later became an A.R.G.U.S. informant?",
+  "quote" : "Anatoly Knyazev (born March 3, 1973), also known as \"KGBeast\" in USSR secret service, is the former Pakhan (godfather) of the Solntsevskaya Bratva (previously a captain) and a former KGB agent who, in 2007, was held captive by the late Anthony Ivo on the Amazo."
+}, {
+  "article" : "Chas Chandler",
+  "kind" : "character",
+  "text" : "Which human taxi driver who partners with John Constantine is bound with 47 souls?",
+  "quote" : "Chas Chandler is bound with 47 souls."
+}, {
+  "article" : "Dominator invasion",
+  "kind" : "event",
+  "text" : "Which event in December 2016 involved an alien race attacking Earth-1 to exterminate meta‑humans and was stopped by Team Arrow, Team Flash and Supergirl?",
+  "quote" : "The Dominator invasion was the hostile attack on Earth (Earth-1) by the alien race known as the Dominators who had the goal of wiping out the planet's meta-human populace along with the rest of all life on the planet."
+}, {
+  "article" : "Grodd",
+  "kind" : "character",
+  "text" : "Which silverback gorilla, experimented on by S.T.A.R. Labs and later becoming a near‑unstoppable enemy of the Flash, fits this description?",
+  "quote" : "Grodd, also known as Gorilla Grodd, is a silverback gorilla that was experimented on; by S.T.A.R. Labs."
+}, {
+  "article" : "James Olsen",
+  "kind" : "character",
+  "text" : "Which character, best friend of Clark Kent, former Daily Planet photojournalist and later CEO of CatCo, adopted the Guardian vigilante persona?",
+  "quote" : "Always longing for his own brand of justice, James, with the help of Winn, adopted the guise of Guardian, a vigilante operating in the city."
+}, {
+  "article" : "Julian Albert",
+  "kind" : "character",
+  "text" : "Which historian and former Central City meta‑human CSI, who discovered the Philosopher’s Stone in the Indus Valley and was later possessed as Alchemy, is described here?",
+  "quote" : "Dr. Julian Albert Desmond, known simply as Julian Albert, is a historian and a former crime scene investigator at the Central City Police Department, specializing in meta-humans."
+}, {
+  "article" : "Khalil Payne",
+  "kind" : "character",
+  "text" : "Which former Garfield High student, born March 25, 2001 in Freeland, son of Kito and Nichelle, became the A.S.A.–resurrected enforcer known as Painkiller?",
+  "quote" : "Khalil Payne (born March 25, 2001), also known as Painkiller, is a former student at Garfield High School who briefly joined The 100 as an enforcer before being killed and resurrected by the A.S.A. to be used as a living weapon."
+}, {
+  "article" : "Nazi invasion",
+  "kind" : "event",
+  "text" : "What hostile attack on Central City on November 28, 2017 interrupted Barry Allen and Iris West's wedding?",
+  "quote" : "The Nazi invasion was a hostile attack on the Earth of Earth-Prime by time-traveling Nazis' clones, presumably including Overgirl and Metallo, that interrupted the wedding of Iris West and Barry Allen in 2017."
+}, {
+  "article" : "Thanksgiving",
+  "kind" : "event",
+  "text" : "Which holiday celebrated on Earth‑1, Earth‑19, Earth‑38 and Earth‑Prime involves a feast with turkey, stuffing, cranberry jello and pie?",
+  "quote" : "Thanksgiving is a holiday celebrated on Earth-1, Earth-19, Earth-38, and Earth-Prime by Americans."
+}, {
+  "article" : "2020 Peace Prize Award Ceremony",
+  "kind" : "event",
+  "text" : "What event in National City in January where Lex Luthor was honored with a Nobel distinction before Nia Nal and Kara Danvers watched?",
+  "quote" : "Lex Luthor won the Nobel peace prize."
+}, {
+  "article" : "2023 Chicken Plague",
+  "kind" : "event",
+  "text" : "Which event on Earth‑1, described as an erased‑future pandemic that devastated the avian species, is mentioned in Nora West‑Allen's 2018 message?",
+  "quote" : "The 2023 Chicken Plague was an event that would've happen in 2023 in an erased future."
+}, {
+  "article" : "Bloodwork Crisis",
+  "kind" : "event",
+  "text" : "Which event in Central City, Missouri, where Ramsey spiked everyone's drink at Barry's birthday, led to the new multiverse being infected?",
+  "quote" : "Ramsey spiked everyone's drink during Barry's birthday."
+}, {
+  "article" : "Dawn of time",
+  "kind" : "event",
+  "text" : "Which moment, described as when the multiverse and the netherverse were first created, was traveled to by Oliver Queen to stop the Anti-Monitor?",
+  "quote" : "The dawn of time was when the multiverse and the netherverse were first created."
+}, {
+  "article" : "Earth-TUD5",
+  "kind" : "place",
+  "text" : "Which universe was home to Black Lightning and was destroyed by a wave of antimatter from the Anti-Monitor's weapon?",
+  "quote" : "It was destroyed, along with the rest of the original multiverse during the Anti-Monitor Crisis by a wave of antimatter from the Anti-Monitor's weapon."
+}, {
+  "article" : "Gotham's annual Humanitarian Ball",
+  "kind" : "event",
+  "text" : "Which event held each year at the Orpheum Theatre awarded its greatest philanthropist and ended after Catherine Hamilton‑Kane was poisoned in 2019?",
+  "quote" : "Gotham's annual Humanitarian Ball is an event celebrated in Gotham City to award its greatest philanthropist."
+}, {
+  "article" : "Kal-El",
+  "kind" : "character",
+  "text" : "Who was the Kryptonian husband of Lois Lane and brother of Tal-Rho?",
+  "quote" : "Kal-El (died 2021; resurrected from 2022-2024), also known as \"Bizarro\" on Earth-TUD25,, was the son of a late unnamed woman, the brother of the late Tal-Rho, the husband of Lois Lane, and the father of Jonathan and Jordan-El."
+}, {
+  "article" : "Olympics",
+  "kind" : "event",
+  "text" : "What recurring set of sporting events took place on Earth‑Prime, with a known occurrence in Tokyo in 2021?",
+  "quote" : "The Olympics are a recurring set of sporting events that took place on the Earth of Earth-Prime, with one known such event having taken place in Tokyo in 2021."
+}, {
+  "article" : "Project Non Nocere",
+  "kind" : "object",
+  "text" : "Which program created by Lena Luthor aimed to reprogram everyone's minds to be peaceful and truthful, using Myriad at the Mount Norquay Bunker?",
+  "quote" : "Project Non Nocere was a technological program created by Lena Luthor to reprogram everyone's minds, making them peaceful and truthful."
+}, {
+  "article" : "Sabotage of Flight 237",
+  "kind" : "event",
+  "text" : "Which 2015 incident involved Vartox planting a bomb on a plane to kill D.E.O. agents, but was thwarted by Kara Danvers in her first heroic act?",
+  "quote" : "The Sabotage of Flight 237 is the attempted murder of several D.E.O. agents by the Fort Rozz escapee Vartox, under orders of Astra."
+}, {
+  "article" : "Anissa Pierce",
+  "kind" : "character",
+  "text" : "Which meta‑human daughter of Jefferson, who later becomes the wife of Grace Choi and adopts the vigilante identity Thunder?",
+  "quote" : "Anissa Pierce (born June 28, 1994) is the oldest daughter of Jefferson Pierce and Lynn Stewart, the older sister of Jennifer Pierce and the wife of Grace Choi."
+}, {
+  "article" : "August Heart",
+  "kind" : "character",
+  "text" : "Who is the meta‑human criminal speedster who became the archenemy of Bart West‑Allen after murdering Jay Garrick and died in 2052?",
+  "quote" : "In the current timeline, August became the archenemy of Bart West-Allen/Impulse and Nora West-Allen/XS after murdering Jay Garrick."
+}, {
+  "article" : "Jay Garrick",
+  "kind" : "character",
+  "text" : "Which Earth-3 veteran speedster, a vigilante known as the Flash, was imprisoned by Zoom on Earth-2 and forced to wear an iron mask that dampened his powers?",
+  "quote" : "Jay was found by Hunter Zolomon/Zoom, an evil meta-human speedster from Earth-2, and held as a prisoner in Hunter's lair on Earth-2, forced to wear an iron mask that dampened his powers."
+}, {
+  "article" : "Grace Choi",
+  "kind" : "character",
+  "text" : "Which meta‑human who worked as a bartender at the Ruby Red Lipstick Bar later became an active member of Black Lightning's team?",
+  "quote" : "Grace also began assisting Anissa in her vigilante activities as both Thunder and Blackbird, to the point of becoming an active member of Black Lightning's team herself."
+}, {
+  "article" : "Lois Lane",
+  "kind" : "character",
+  "text" : "Which human reporter, formerly of the Daily Planet and later the Smallville Gazette, who married Clark Kent and is mother of Jonathan and Jordan?",
+  "quote" : "Lois Lane (April 2, 1981 - May 7, 2053) is a former reporter at the Daily Planet, and Smallville Gazette, the daughter of the late Sam Lane and Ella, the late older sister of Lucy Lane, the late wife of Clark Kent, the late mother of Jonathan and Jordan Kent, and the co-worker/best friend of Chrissy Beppo."
+}, {
+  "article" : "Waverider",
+  "kind" : "ship",
+  "text" : "Which timeship, designated WR-2059, served as the Legends' mobile base and was originally invented by the Time Masters?",
+  "quote" : "The Waverider, designated WR-2059, is a timeship used as a mobile base of operations by the Legends, and originally invented by the Time Masters."
+}, {
+  "article" : "William Clayton",
+  "kind" : "character",
+  "text" : "Which character is the son of Oliver Queen and was kidnapped by Damien Darhk?",
+  "quote" : "After William's kidnapping at the hands of Damien Darhk, he and his mother were relocated to an undisclosed location where he adopted the name Matthew."
+}, {
+  "article" : "Chester P",
+  "kind" : "character",
+  "text" : "Which former scientist turned online streamer and meta‑human became Team Flash’s main tech support after Cisco left?",
+  "quote" : "Chester Phineas \"Chuck\" Runk (born July 5, 1991 - 2021; resurrected 2021) is a former scientist turned online streamer and meta-human in Central City."
+}, {
+  "article" : "Eva McCulloch",
+  "kind" : "character",
+  "text" : "Which former CEO, created as a mirror duplicate after a particle accelerator explosion and trapped in the Mirrorverse for six years, later became known as the Mirror Monarch?",
+  "quote" : "On the night of the S.T.A.R. Labs particle accelerator explosion, mirror Eva was created but remained trapped in the Mirrorverse for six years."
+}, {
+  "article" : "Jonathan Cartwright",
+  "kind" : "character",
+  "text" : "Which severely disfigured second‑in‑command of the Wonderland gang could impersonate anyone’s voice and was poisoned by Alice?",
+  "quote" : "Jonathan \"Johnny\" Cartwright (died May 17, 2020), also known as Mouse, was a member of the Wonderland gang who was severely disfigured on the left side of his face after an accident involving fire, but possesses the innate ability to impersonate anyone by mimicking their voice and using skin grafts-made masks."
+}, {
+  "article" : "Lillian Luthor",
+  "kind" : "character",
+  "text" : "Which former physician and terrorist, who led Project Cadmus and was killed protecting her son Lex?",
+  "quote" : "Dr. Lillian Luthor (died 2021) was a known terrorist, a former physician, and the former leader of Project Cadmus."
+} ]

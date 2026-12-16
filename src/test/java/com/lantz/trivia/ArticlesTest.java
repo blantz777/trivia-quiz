@@ -1,0 +1,64 @@
+package com.lantz.trivia;
+
+import static org.assertj.core.api.Assertions.assertThat;
+import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.verify;
+import static org.mockito.Mockito.when;
+
+import com.lantz.appcommons.Library;
+import com.lantz.trivia.Articles.Article;
+import java.util.List;
+import org.junit.jupiter.api.Test;
+
+class ArticlesTest {
+
+  private final Library library = mock(Library.class);
+
+  @Test
+  void aTopicsArticlesAreItsBiggestByNameOncePerName() throws Exception {
+    when(library.biggestArticles("memory-alpha", 50))
+        .thenReturn(
+            List.of(
+                "memory-alpha/Spock.md",
+                "memory-alpha/Caretaker (episode).md",
+                "memory-alpha/Rick Berman.md",
+                "memory-alpha/TREKKIE.md",
+                "memory-alpha/Old Trekkie.md",
+                "memory-alpha/Trekkies.md",
+                "memory-alpha/Worf.md",
+                "memory-alpha/spock (mirror).md",
+                "memory-alpha/Deep Space 9.md"));
+    final List<String> named =
+        List.of(
+            "memory-alpha/Spock.md",
+            "memory-alpha/Rick Berman.md",
+            "memory-alpha/Trekkies.md",
+            "memory-alpha/Worf.md",
+            "memory-alpha/Deep Space 9.md");
+    // The library leaves out the one about a real person.
+    when(library.without(named, List.of("birthday:")))
+        .thenReturn(
+            List.of(
+                "memory-alpha/Spock.md",
+                "memory-alpha/Trekkies.md",
+                "memory-alpha/Worf.md",
+                "memory-alpha/Deep Space 9.md"));
+
+    assertThat(new Articles(library, Fixtures.props()).of(Fixtures.TREK))
+        .containsExactly(
+            new Article("memory-alpha/Spock.md", "Spock"),
+            new Article("memory-alpha/Trekkies.md", "Trekkies"),
+            new Article("memory-alpha/Worf.md", "Worf"),
+            new Article("memory-alpha/Deep Space 9.md", "Deep Space 9"));
+    // No episode, no skipped name or name ending in one, no second article of the same name is
+    // asked about.
+    verify(library).without(named, List.of("birthday:"));
+  }
+
+  @Test
+  void aTopicWithoutArticlesHasNone() throws Exception {
+    when(library.biggestArticles("wookieepedia", 50)).thenReturn(List.of());
+    when(library.without(List.of(), List.of("birthday:"))).thenReturn(List.of());
+    assertThat(new Articles(library, Fixtures.props()).of(Fixtures.WARS)).isEmpty();
+  }
+}

@@ -1,0 +1,751 @@
+[ {
+  "article" : "Reed Richards",
+  "kind" : "character",
+  "text" : "Which founding member of the Fantastic Four, married to Susan Storm and able to stretch his body, is known as Mister Fantastic?",
+  "quote" : "Dr. Reed Richards was an extremely curious explorer, scientist and inventor, better known as Mister Fantastic, leader of the Fantastic Four, and considered the smartest man in the universe."
+}, {
+  "article" : "Peter Parker",
+  "kind" : "character",
+  "text" : "Which publicly known New York vigilante, a human mutated by a spider exposed to the OZ Compound, was killed by Norman Osborn?",
+  "quote" : "Peter grew trying to learn more about his father through his incomplete science projects."
+}, {
+  "article" : "James Howlett",
+  "kind" : "character",
+  "text" : "Which character's legal name appears in the template as the name field, while his current alias is Wolverine?",
+  "quote" : "Name = James Howlett"
+}, {
+  "article" : "Bruce Banner",
+  "kind" : "character",
+  "text" : "Which male character, born in Dayton, Ohio, is a human gamma mutate?",
+  "quote" : "Origin: Human Gamma Mutate Formerly: cyborg and enhanced by cosmic radiation"
+}, {
+  "article" : "X-Men",
+  "kind" : "organization",
+  "text" : "Which team, also known as Children of the Atom, is led by Cyclops in Alaska and Rogue in Louisiana?",
+  "quote" : "Leaders: Cyclops (Alaska Team); Rogue (Louisiana Team)"
+}, {
+  "article" : "Steven Rogers",
+  "kind" : "character",
+  "text" : "Which Marvel hero, born in Manhattan and enhanced to peak human perfection by a Super‑Soldier Serum, is currently known as Captain America?",
+  "quote" : "Origin: Human enhanced to the peak of human perfection by a Super-Soldier Serum"
+}, {
+  "article" : "Avengers",
+  "kind" : "organization",
+  "text" : "Which organization, also called Earth's Mightiest Heroes, currently includes Black Panther, Captain Marvel (Danvers) and Vision among its members?",
+  "quote" : "CurrentMembers: Black Panther; Captain America (Wilson); Captain Marvel (Danvers); Impossible City; Iron Man (Stark); Scarlet Witch; Storm; Vision"
+}, {
+  "article" : "Namor McKenzie",
+  "kind" : "character",
+  "text" : "Which hybrid mutant ruler of Atlantis, formerly host of the Phoenix Force, is also known as the Sub‑Mariner?",
+  "quote" : "King Namor McKenzie, a.k.a. the Sub-Mariner, is the ruler of Atlantis."
+}, {
+  "article" : "Thor Odinson",
+  "kind" : "character",
+  "text" : "Which god, son of Odin, leader of the Asgardians and founding member of the Avengers?",
+  "quote" : "Odin Borson (father / maternal 1st cousin once removed, deceased)"
+}, {
+  "article" : "Anthony Stark",
+  "kind" : "character",
+  "text" : "Which founding member and former leader of the Avengers, born in Sofia, Bulgaria, is also known as the Iron Man?",
+  "quote" : "PlaceOfBirth: Sofia, Bulgaria"
+}, {
+  "article" : "Jean Grey",
+  "kind" : "character",
+  "text" : "Which founding member and co-leader of the X-Men, married to Scott Summers and host of the Phoenix Force, fits this description?",
+  "quote" : "Affiliation: Formerly:; X-Men (founding member, co-leader);"
+}, {
+  "article" : "Henry McCoy",
+  "kind" : "character",
+  "text" : "Which blue‑furred mutant, a founding member of the first class of X‑Men and later a founding member of X‑Factor, is known as Beast?",
+  "quote" : "As a member of the first class of X-Men, he has fought for the peaceful coexistence between mutants and humans for most of his life, under the tutelage of Professor Xavier."
+}, {
+  "article" : "Charles Xavier",
+  "kind" : "character",
+  "text" : "Who is the mutant telepath who founded the X-Men and turned his family’s ancestral home into a school for gifted youngsters?",
+  "quote" : "Professor Charles Xavier is a mutant gifted with complex telepathic powers, a specialist in mutant biology and sociology, and the founder of the uncanny X-Men as Professor X."
+}, {
+  "article" : "Scott Summers",
+  "kind" : "character",
+  "text" : "Which character, whose affiliation lists him as a founding member and leader of the X‑Men, has the current alias Cyclops?",
+  "quote" : "Affiliation: X-Men (founding member, leader, Alaska Team)"
+}, {
+  "article" : "Carol Danvers",
+  "kind" : "character",
+  "text" : "Which Human‑Kree hybrid who leads the Avengers uses the alias Captain Marvel?",
+  "quote" : "CurrentAlias: Captain Marvel"
+}, {
+  "article" : "Wanda Maximoff",
+  "kind" : "character",
+  "text" : "Which Romani sorceress, twin of Quicksilver and former wife of Vision, channels chaos magic as Earth‑616’s nexus being?",
+  "quote" : "Wanda Maximoff, traditionally known as the Scarlet Witch, is an immensely powerful Romani sorceress who channels chaos magic to shift probabilities and warp reality through hexes, existing as the nexus being of Earth-616."
+}, {
+  "article" : "House of Agon",
+  "kind" : "organization",
+  "text" : "Which royal family governing the Inhuman race, based in Attilan and named after a deceased ruler, is known by the title that references that ruler?",
+  "quote" : "The House of Agon is the name of a group of Inhumans who have a familial relation to the late Agon, former ruler of the Inhumans."
+}, {
+  "article" : "Ororo Munroe",
+  "kind" : "character",
+  "text" : "Which mutant, orphaned by a plane crash, became a street thief in Cairo and was later worshipped as a goddess in the Serengeti for ending droughts?",
+  "quote" : "Having been orphaned after a plane crashed on and destroyed her home, the young Ororo became a sneak thief on the streets of Cairo. As a teenager, she travelled through Africa, eventually reaching the Serengeti plains, where she was venerated by the locals as a goddess for using her abilities to ease the droughts in the arid desert."
+}, {
+  "article" : "Stephen Strange",
+  "kind" : "character",
+  "text" : "Which former neurosurgeon, whose hands were crippled in a car accident, traveled to Kamar‑Taj to train with the Ancient One and became Earth‑616’s Sorcerer Supreme?",
+  "quote" : "Dr. Stephen Strange, Doctor of Medicine M.D., a.k.a. Doctor Strange, was the Sorcerer Supreme for Earth-616."
+}, {
+  "article" : "Matthew Murdock",
+  "kind" : "character",
+  "text" : "Which blind New York lawyer and vigilante, son of a boxer named Jack, fights crime in Hell's Kitchen as Daredevil?",
+  "quote" : "Matthew Michael \"Matt\" Murdock is a lawyer and vigilante from New York City; Hell's Kitchen known as Daredevil."
+}, {
+  "article" : "Victor von Doom",
+  "kind" : "character",
+  "text" : "Which human born in a Romani camp outside Hassenstadt, Latveria, later became ruler of Hell?",
+  "quote" : "PlaceOfBirth: A Romani camp outside of Hassenstadt, Latveria"
+}, {
+  "article" : "Crystalia Amaquelin",
+  "kind" : "character",
+  "text" : "Which Inhuman royal, sister of Medusa who married Quicksilver and later Ronan, can manipulate air, water, fire and earth?",
+  "quote" : "The exquisite Crystal is an Inhuman Royal who, through Terrigenesis, has gained the power to manipulate the four elements, namely air, water, fire, and earth."
+}, {
+  "article" : "James Buchanan Barnes",
+  "kind" : "character",
+  "text" : "Which American soldier, born in Shelbyville, Indiana, later became a Soviet spy known as the Winter Soldier and eventually assumed the mantle of Captain America?",
+  "quote" : "James Buchanan \"Bucky\" Barnes was an American Soldier turned Soviet spy and assassin."
+}, {
+  "article" : "National Socialist German Workers Party",
+  "kind" : "organization",
+  "text" : "Which defunct far‑right political organization, created by Adolf Hitler to rule his country and allied with Imperial Japan and Fascist Italy?",
+  "quote" : "The Nazi Party was a far-right political party of fanatical Germans who attempted to take over the world during World War II, led by a man named Adolf Hitler."
+}, {
+  "article" : "Rom",
+  "kind" : "character",
+  "text" : "Which Galadorian sacrificed his humanity to become the first Spaceknight, earned the title Greatest of the Spaceknights, and later vanished after an assassination attempt by Dire Wraiths?",
+  "quote" : "Rom (alternatively capitalized as ROM) was the first member of the Galadorian race to sacrifice his humanity to become a Spaceknight in order to defend his homeworld, Galador, from an impending Dire Wraith invasion."
+}, {
+  "article" : "Venom",
+  "kind" : "character",
+  "text" : "Which entity, originally a black costume obtained during Secret Wars, can grant its host an elongated jaw, fangs, claws, tentacles, and a prehensile tongue?",
+  "quote" : "The symbiote can grant its host an elongated jaw, fangs, claws, tentacles, and a prehensile tongue which are really part of its body."
+}, {
+  "article" : "Carnage",
+  "kind" : "character",
+  "text" : "Which red-and-black symbiote, first offspring of Venom and bonded to a serial killer, became a recurring enemy of Spider-Man and Venom?",
+  "quote" : "The symbiote known as Carnage is the first spawn of the Venom symbiote and is most often bonded to the sociopathic serial-killer Cletus Kasady."
+}, {
+  "article" : "Elizabeth Braddock",
+  "kind" : "character",
+  "text" : "Which British mutant telepath, twin of the original Captain Britain, served in S.T.R.I.K.E. Psi Division and later became Captain Britain?",
+  "quote" : "Betsy Braddock is a British mutant telepath who has acted both alongside the X-Men as Psylocke, and as a champion for Otherworld as Captain Britain."
+}, {
+  "article" : "Kurt Wagner",
+  "kind" : "character",
+  "text" : "Which blue‑furred mutant born in a Bavarian castle, member of the X‑Men and known for teleportation, is called Nightcrawler?",
+  "quote" : "Kurt Wagner is a demonic-looking mutant with teleportation abilities, kno"
+}, {
+  "article" : "Jim Hammond",
+  "kind" : "character",
+  "text" : "Which android created in 1939 by Professor Phineas T. Horton became the original Human Torch?",
+  "quote" : "Jim Hammond is the original Human Torch, an android, or more accurately a synthezoid, created in 1939 by Professor Phineas T. Horton who became one of the world's first super heroes."
+}, {
+  "article" : "Akihiro",
+  "kind" : "character",
+  "text" : "Which mutant, born in Japan and resurrected by the demon Bagra‑ghul, is the son of Wolverine?",
+  "quote" : "I never knew my father."
+}, {
+  "article" : "Conan",
+  "kind" : "character",
+  "text" : "Which Cimmerian who became king of Aquilonia is also known as the Emperor of the Aquilonian Empire?",
+  "quote" : "King of Aquilonia and Emperor of the Aquilonian Empire"
+}, {
+  "article" : "Max Eisenhardt",
+  "kind" : "character",
+  "text" : "Which mutant, also known as Magneto, was born in Nuremberg, Germany and led the Brotherhood of Evil Mutants?",
+  "quote" : "CurrentAlias: Magneto"
+}, {
+  "article" : "Miles Morales",
+  "kind" : "character",
+  "text" : "Which Brooklyn teenager, bitten by a genetically altered spider, became Earth‑1610’s Spider‑Man after the presumed death of that reality’s Peter Parker?",
+  "quote" : "Miles Morales is a teenager from Brooklyn who was bitten by a Genetically Altered Spider and became Earth-1610's Spider-Man following the supposed death of that reality's Peter Parker."
+}, {
+  "article" : "Fantastic Four",
+  "kind" : "organization",
+  "text" : "Which team of a quartet of friends mutated by cosmic radiation banded together to battle evil and explore the universe?",
+  "quote" : "Four friends mutated by cosmic radiation banded together to battle evil and explore the universe."
+}, {
+  "article" : "Nathaniel Richards",
+  "kind" : "character",
+  "text" : "Which human time‑traveler born in the 30th century of Earth‑6311 becomes known as Kang the Conqueror?",
+  "quote" : "Nathaniel Richards was born in the 30th century of Earth-6311, a reality where humanity never went into the dark ages."
+}, {
+  "article" : "Benjamin Grimm",
+  "kind" : "character",
+  "text" : "Which founding member of the Fantastic Four, an astronaut turned into an orange, rock‑like being with no hair, is known as The Thing?",
+  "quote" : "Ben Grimm, a.k.a. The Thing, was an astronaut and former USAF test pilot."
+}, {
+  "article" : "Jonathan Storm",
+  "kind" : "character",
+  "text" : "Which founding member of the Fantastic Four, mutated by cosmic rays and brother-in-law of Reed Richards, is known as the Human Torch?",
+  "quote" : "Johnny Storm a.k.a. the Human Torch is an American superpowered adventurer."
+}, {
+  "article" : "Robert Reynolds",
+  "kind" : "character",
+  "text" : "Which human mutated by the Golden Sentry Serum, who serves as the host of the Void and partners with Scout?",
+  "quote" : "With the help of Mister Fantastic and Doctor Strange, Bob erased the memory of the Sentry's existence from the entire world—even himself—to prevent the Void from resurfacing."
+}, {
+  "article" : "Kamala Khan",
+  "kind" : "character",
+  "text" : "Which young polymorph hero, whose latent Inhuman lineage was activated by the Terrigen Bomb, protects Jersey City as the magnificent Ms. Marvel?",
+  "quote" : "Kamala Khan is a young and inspirational polymorph hero who protects Jersey City as the magnificent Ms. Marvel."
+}, {
+  "article" : "Susan Storm",
+  "kind" : "character",
+  "text" : "Which founder and leader of the Fantastic Four, married to Reed Richards and mother of Franklin and Valeria?",
+  "quote" : "From her marriage to Reed Richards, she bore the children Franklin and Valeria."
+}, {
+  "article" : "Thaddeus Ross",
+  "kind" : "character",
+  "text" : "Which former three‑star U.S. Air Force general, known for relentless campaigns against the Hulk, later transformed into the Red Hulk?",
+  "quote" : "In time, Ross' obsession consumed him, leading to his participation in covert operations that transformed him into the Red Hulk."
+}, {
+  "article" : "Otto Octavius",
+  "kind" : "character",
+  "text" : "Which scientist, founder and leader of the Sinister Six, swapped brains with his nemesis to become a hero?",
+  "quote" : "During an atomic research project, Octavius' body was fused to four mechanical, tentacle-like arms, also causing him severe brain damage that turned him into a criminal."
+}, {
+  "article" : "Janet Van Dyne",
+  "kind" : "character",
+  "text" : "Which fashion designer and socialite, a founding member of the Avengers who grows wings when she shrinks, is known as the Wasp?",
+  "quote" : "Janet Van Dyne is a fashion designer and socialite who acts as the winsome super-heroine known as the Wasp."
+}, {
+  "article" : "Samuel Wilson",
+  "kind" : "character",
+  "text" : "Which Harlem-born social worker and avian‑connected hero, altered by the Cosmic Cube, later assumed the mantle of Captain America?",
+  "quote" : "Sam Wilson combats violence and inequality in Harlem not only as a prestigious social worker, but also as the soaring super hero Captain America."
+}, {
+  "article" : "Zheng Shang-Chi",
+  "kind" : "character",
+  "text" : "Which son of the ancient sorcerer Fu Manchu became the wielder of the Ten Rings and later Supreme Commander of the Five Weapons Society?",
+  "quote" : "Shang-Chi is the Master of Kung Fu and the wielder of the Ten Rings."
+}, {
+  "article" : "Laura Kinney",
+  "kind" : "character",
+  "text" : "Which mutant, artificially created by the Facility using Wolverine's DNA and whose surrogate mother mixed her own genetics with his, is known as X-23?",
+  "quote" : "Laura Kinney is a mutant artificially created by the Facility using Wolverine's DNA to serve as their private assassin."
+}, {
+  "article" : "Norrin Radd",
+  "kind" : "character",
+  "text" : "Which Zenn-Lavian, transformed by Galactus into his Herald and who rides a cosmic surfboard, is better known as the Silver Surfer?",
+  "quote" : "Norrin Radd, better known as the Silver Surfer, is an honorable Zenn-Lavian who became the Herald of Galactus to spare his home planet Zenn-La and his beloved Shalla-Bal from Galactus' hunger."
+}, {
+  "article" : "Thanos",
+  "kind" : "character",
+  "text" : "Which Eternal born on Titan who murdered his mother as a child and later wielded the Infinity Gauntlet?",
+  "quote" : "Thanos was the scourge of the universe."
+}, {
+  "article" : "Earth-199999",
+  "kind" : "place",
+  "text" : "Which universe is identified by the title Marvel Cinematic Universe and aliases such as MCU and Sacred Timeline?",
+  "quote" : "Title: Marvel Cinematic Universe"
+}, {
+  "article" : "Cletus Kasady",
+  "kind" : "character",
+  "text" : "Who is the deranged serial killer who bonded with an alien symbiote to become the super‑villain Carnage?",
+  "quote" : "Cletus Kasady is a deranged and sociopathic serial killer and mass murderer who has bonded with an alien symbiote to become the notorious super-villain Carnage."
+}, {
+  "article" : "Emma Frost",
+  "kind" : "character",
+  "text" : "Which powerful mutant telepath and former White Queen of the Hellfire Club became co‑headmistress of Xavier's School for Gifted Youngsters?",
+  "quote" : "Emma Frost is a powerful and influential mutant telepath and a prominent member of the X-Men."
+}, {
+  "article" : "Rachel Summers",
+  "kind" : "character",
+  "text" : "Which mutant daughter of Cyclops and Jean Grey from a dystopian alternate future became a founding member of Excalibur and formerly hosted the Phoenix Force?",
+  "quote" : "Rachel Summers is the daughter of the mutant heroes Cyclops and Jean Grey from a dystopian alternative future."
+}, {
+  "article" : "Alison Blaire",
+  "kind" : "character",
+  "text" : "Who is the world‑famous singer and mutant activist who became the superhero Dazzler, was born in Gardendale, Long Island, and later married Longshot?",
+  "quote" : "Alison Blaire is a world-famous singer, mutant activist, and super hero known as Dazzler, possessing the ability to transform sound into light."
+}, {
+  "article" : "Karnak Mander-Azur",
+  "kind" : "character",
+  "text" : "Which Inhuman second son of an ocean‑biologist mother and a priest father, noted for an unnaturally large cranium, died by falling from Lineage's body?",
+  "quote" : "Karnak has an unnaturally large cranium in proportion to his body size."
+}, {
+  "article" : "Mary Jane Watson",
+  "kind" : "character",
+  "text" : "Which character was Peter Parker's main love interest who married him and was later kidnapped and killed by his archenemy Norman Osborn?",
+  "quote" : "Sadly, as soon as the baby was born, she was kidnapped and killed by Peter's archenemy, Norman Osborn."
+}, {
+  "article" : "Norman Osborn",
+  "kind" : "character",
+  "text" : "Which human mutate, exposed to a strength‑enhancing chemical, became the Green Goblin and later served as Oscorp’s president and father of Harry?",
+  "quote" : "Brilliant but deranged industrialist Norman Osborn donned the mask of the maniacal Green Goblin becoming rapidly the sworn and most dangerous enemy of Spider-Man."
+}, {
+  "article" : "T'Challa",
+  "kind" : "character",
+  "text" : "Who is the Wakandan king enhanced by the Heart-Shaped Herb?",
+  "quote" : "Origin: Human enhanced by the Heart-Shaped Herb"
+}, {
+  "article" : "Thunderbolts",
+  "kind" : "organization",
+  "text" : "Which group was formed by Baron Zemo as a new Masters of Evil, originally villains adopting heroic identities for public resources and later chose to reform?",
+  "quote" : "Formed by Baron Zemo as a new Masters of Evil, the Thunderbolts were originally villains adopting heroic identities for access to public resources."
+}, {
+  "article" : "En Sabah Nur",
+  "kind" : "character",
+  "text" : "Which ancient Egyptian mutant, the first of the second generation of mutantkind and founder of the Externals, is known as the ruthless Apocalypse?",
+  "quote" : "En Sabah Nur, translated as \"The Seven Lights,\" is an ancient mutant warrior known as the ruthless Apocalypse."
+}, {
+  "article" : "Harvey Elder",
+  "kind" : "character",
+  "text" : "Which short, overweight, extremely nearsighted former nuclear engineer rules Subterranea?",
+  "quote" : "The Mole Man is short in stature, overweight, and extremely nearsighted."
+}, {
+  "article" : "Daniel Rand",
+  "kind" : "character",
+  "text" : "Which orphan heir of a financial empire, whose father died searching K'un-Lun, trained for a decade in martial arts and earned the mantle of the immortal Iron Fist?",
+  "quote" : "Born as the heir of the financial business empire of Rand Corporation, he became an orphan as a young child when his father obsessively searched for the lost city of magic K'un-Lun in the Himalayas."
+}, {
+  "article" : "New Mutants",
+  "kind" : "organization",
+  "text" : "Which group of former Xavier's School students was later reassembled by Magik to aid her secret objectives?",
+  "quote" : "The New Mutants are a group of mutant friends who frequently associate themselves to help each other and share a past as former students of Xavier's School for Gifted Youngsters."
+}, {
+  "article" : "Matthew Masters",
+  "kind" : "character",
+  "text" : "Which American doctor‑vigilante who operated in Leadville, Texas during the 1870s became known as the Black Rider?",
+  "quote" : "When he returned to town, he quickly changed into the Black Rider and fought the outlaws after they accidentally shot Marie's little nephew, Bobby."
+}, {
+  "article" : "René Rodin",
+  "kind" : "character",
+  "text" : "Which American criminal mastermind and inventor created the Awesome Android after infiltrating the Fantastic Four's headquarters?",
+  "quote" : "Using Mr. Fantastic's notes on androids, he constructed the Awesome Android."
+}, {
+  "article" : "Bentley Wittman",
+  "kind" : "character",
+  "text" : "Which genius criminal who founded the Frightful Four and once impersonated the Human Torch is known as the Wizard?",
+  "quote" : "Bentley Wittman is the Wizard, one of the Fantastic Four's oldest foes."
+}, {
+  "article" : "Jessica Jones",
+  "kind" : "character",
+  "text" : "Which superpowered former teen heroine, now a private investigator married to Luke Cage, once used the codename Jewel?",
+  "quote" : "A traumatized yet resilient private investigator, Jessica Jones is a superpowered former teen heroine who reinvented herself as a hard drinking \"super hero PI\" operating out of Alias Investigations rather than the traditional costumed community."
+}, {
+  "article" : "Mephisto",
+  "kind" : "character",
+  "text" : "Which extra‑dimensional demon rules a fiery pocket dimension called “Hell” and is described as resembling the traditional visual conception of the devil?",
+  "quote" : "Mephisto is an extra-dimensional demon who rules a fiery pocket dimension that he calls \"Hell\" or \"Hades\" although it is neither the Hell of the Christian religion nor the Hades ruled by Hades, the Olympian god of the dead."
+}, {
+  "article" : "Nathaniel Essex",
+  "kind" : "character",
+  "text" : "Which British geneticist, born in London and transformed by Apocalypse, founded the Hellions and later became known as Mister Sinister?",
+  "quote" : "The original Nathaniel Essex had been transformed by the mutant known as Apocalypse, and the Mister Sinister clone spent most of his life scheming ways to break free from Apocalypse's grasp."
+}, {
+  "article" : "Piotr Rasputin",
+  "kind" : "character",
+  "text" : "Which Russian mutant who can transform his body into steel joined Professor Xavier's X‑Men and is the brother of Mikhail and sister of Illyana?",
+  "quote" : "Born to a simple farm life in Russia, Piotr Rasputin is a mutant with the ability to transform his body into steel, which grants him phenomenal strength as Colossus."
+}, {
+  "article" : "Maximus Boltagon",
+  "kind" : "character",
+  "text" : "Which Inhuman, second son of Attilan's top geneticists and cousin to Medusa, Crystal, Gorgon, Karnak and Triton, has bionic hands replacing those Black Bolt destroyed?",
+  "quote" : "Maximus was cousins to Medusa and her younger sister Crystal as well as Gorgon, Karnak and Triton."
+}, {
+  "article" : "Raven Darkhölme",
+  "kind" : "character",
+  "text" : "Which shapeshifting mutant with a true form of red hair, yellow eyes and dark blue skin, born in Salzburg, Austria, is also known as Mystique?",
+  "quote" : "As Mystique is a shapeshifter, she most often has no distinguishing features, although her true form is that of a young woman with red hair, yellow eyes, and dark blue skin."
+}, {
+  "article" : "Ultron",
+  "kind" : "character",
+  "text" : "Which silver‑skinned robot created by Hank Pym using his own brain patterns in Cresskill, New Jersey is known as the Great Devil?",
+  "quote" : "Origin: Robot built by Hank Pym using his own brain patterns"
+}, {
+  "article" : "Hercules Panhellenios",
+  "kind" : "character",
+  "text" : "Which demigod, born in Thebes to Zeus and breastfed by Hera, is a Human‑Olympian hybrid?",
+  "quote" : "Origin: Human - Olympian hybrid (demigod) breastfed by his stepmother, Hera which further enhanced his powers to godlike levels"
+}, {
+  "article" : "Jennifer Walters",
+  "kind" : "character",
+  "text" : "Which public American who works as a private attorney became a human gamma mutate via a blood transfusion?",
+  "quote" : "Origin: Human Gamma mutate via blood transfusion"
+}, {
+  "article" : "Mjolnir",
+  "kind" : "object",
+  "text" : "Which enchanted Uru hammer forged in a dying star can only be wielded by those deemed worthy and is wielded by Thor?",
+  "quote" : "Mjolnir (literally, \"grinder\" as in \"grindstone\", cf. \"meal\" to \"Mjöl\") is the enchanted hammer wielded by the Asgardian Thor, the Norse God of Thunder."
+}, {
+  "article" : "Richard Rider",
+  "kind" : "character",
+  "text" : "Which former Earth teenager became the human rocket Nova after inheriting the Nova Helmet from a dying Xandarian centurion and later led the United Front to defeat Annihilus?",
+  "quote" : "An ordinary Earthling teenager Richard Rider became the human rocket Nova when dying Xandarian Centurion Rhomann Dey of the Nova Corps selected him to inherit the Nova Helmet after the fall of Xandar, becoming Centurion: 11249-44396."
+}, {
+  "article" : "Galan",
+  "kind" : "character",
+  "text" : "Which mortal Taa‑an, survivor of the Sixth Cosmos, was born on the paradise world Taa?",
+  "quote" : "In the prior multiversal cycle, the Sixth Cosmos, he was a mortal Taa-an named Galan of the planet Taa."
+}, {
+  "article" : "Marc Spector",
+  "kind" : "character",
+  "text" : "Which former mercenary left for dead in an Egyptian desert, revived by Khonshu and later develops dissociative identity disorder with alters Steven Grant and Jake Lockley?",
+  "quote" : "Marc Spector, better known as the vigilante Moon Knight, was once a mercenary left for dead in the desert, where he was revived by the Moon god Khonshu."
+}, {
+  "article" : "Remy LeBeau",
+  "kind" : "character",
+  "text" : "Which mutant thief who leads the International Thieves Guild is married to Rogue?",
+  "quote" : "After getting married to Rogue, Gambit has accompanied her in many adventures."
+}, {
+  "article" : "Vision",
+  "kind" : "character",
+  "text" : "Which synthezoid created by Ultron later became a dedicated member of the Avengers?",
+  "quote" : "The Vision is a synthezoid, a highly advanced artificial man, constructed by the evil robot Ultron to be used as an instrument of revenge against his adversaries."
+}, {
+  "article" : "Benjamin Reilly",
+  "kind" : "character",
+  "text" : "Which genetic clone of Peter Parker, created by Miles Warren, later became the Scarlet Spider?",
+  "quote" : "Ben Reilly is a genetic clone of Peter Parker, the super hero Spider-Man, who went on to establish his own identity as the Scarlet Spider."
+}, {
+  "article" : "Eugene Thompson",
+  "kind" : "character",
+  "text" : "Which former high school bully of Peter Parker later became Agent Anti-Venom?",
+  "quote" : "Flash Thompson is a bully-turned-selfless-soldier better known as Agent Anti-Venom."
+}, {
+  "article" : "Spider-Man's Suit",
+  "kind" : "object",
+  "text" : "Which outfit, originally made and designed by its wearer as a wrestling costume and featuring a mask that muffles the voice to conceal identity, is described?",
+  "quote" : "Origin: Originally made and designed by Peter Parker to be his wrestling costume"
+}, {
+  "article" : "John Kelly",
+  "kind" : "character",
+  "text" : "Which former US Marine and NYPD officer, who died at the Cybertek Weapons Development Testing Facility in Paterson, New Jersey, is known as Siege?",
+  "quote" : "John Kelly devoted his life to serving his country as a soldier or in other similar capacities, to the point of becoming one the best officers of his time."
+}, {
+  "article" : "Nathaniel Grey",
+  "kind" : "character",
+  "text" : "Which powerful mutant, genetically engineered by Mister Sinister from Cyclops and Jean's DNA on an alternate Earth and later transported to Earth‑616 with a shard of the M'kraan Crystal?",
+  "quote" : "Nate Grey, a.k.a. X-Man, is a powerful mutant genetically engineered by Mister Sinister using the DNA of Cyclops and Jean Grey to be used as a weapon against Apocalypse in the Age of Apocalypse timeline."
+}, {
+  "article" : "Johnathon Blaze",
+  "kind" : "character",
+  "text" : "Which American stunt performer, son of Barton, became bound to the Spirit of Vengeance after a deal with Mephisto to save Crash Simpson?",
+  "quote" : "He became bound to Zarathos the Spirit of Vengeance after making a deal with the Hell-Lord Mephisto to spare the life of his surrogate father, Crash Simpson."
+}, {
+  "article" : "Vampires",
+  "kind" : "species",
+  "text" : "Which magically resurrected humans that cannot live in sunlight feed on the blood of the living?",
+  "quote" : "Vampires cannot live in the sunlight"
+}, {
+  "article" : "Earth-616",
+  "kind" : "place",
+  "text" : "Which universe was the first to be re-created in the Eighth Cosmos and is considered the Prime Universe?",
+  "quote" : "Earth-616 was the first universe to be re-created in the Eighth Cosmos, so the Maker considered it the \"Prime Universe.\""
+}, {
+  "article" : "Infinity Stones",
+  "kind" : "object",
+  "text" : "What set of powerful artifacts originated from the remnant of the First Firmament and were later gathered by Thanos?",
+  "quote" : "The Infinity Stones (formerly known as the Infinity Gems and the Soul Gems) are powerful artifacts that originated from the remnant of the First Firmament, the original universe, found below the Quarry of Creation and inhabited by Celestials, known as the First Celestials."
+}, {
+  "article" : "Phoenix Force",
+  "kind" : "object",
+  "text" : "Which immortal, indestructible cosmic entity that bonds with hosts such as Jean Grey and dwells in the White Hot Room is described?",
+  "quote" : "The Phoenix Force, an ancient and primordial cosmic entity, is an immortal, indestructible, and mutable manifestation of the prime universal force of life and the the nexus of all psionic energy which does, has, and ever will exist in all realities of the Multiverse."
+}, {
+  "article" : "Vlad Dracula",
+  "kind" : "character",
+  "text" : "Which centuries‑old Transylvanian nobleman, originally the Impaler, rules from a namesake fortress and leads the Vampire Nation?",
+  "quote" : "Count Dracula is a centuries-old vampire, sorcerer and Transylvanian nobleman who rules from his namesake fortress known as Castle Dracula."
+}, {
+  "article" : "David Haller",
+  "kind" : "character",
+  "text" : "Which mutant, son of Professor Charles Xavier and Gabrielle, was born in Israel and is known by the alias Legion?",
+  "quote" : "My name is Legion, for we are many!"
+}, {
+  "article" : "Johann Shmidt",
+  "kind" : "character",
+  "text" : "Which German-born super‑soldier, whose regular face looks like a red skull and who created the Scourge of the Underworld, died in Latveria?",
+  "quote" : "His regular face looks like a red skull. He often wears masks that make his eyes appear red."
+}, {
+  "article" : "Eric Brooks",
+  "kind" : "character",
+  "text" : "Who was born in Soho, London, became a half‑vampire avenging his mother killed by Deacon Frost?",
+  "quote" : "Origin: Born a half-vampire or dhampir, with all of the strengths of vampires but none of their weaknesses, Blade became a vampire hunter to avenge his mother who was killed by Deacon Frost, the vampire that made him what he is."
+}, {
+  "article" : "Inhuman History",
+  "kind" : "other",
+  "text" : "What article details Romnar's forbidden substance that absorbed mass and includes sections such as Prehistory and Modern Age?",
+  "quote" : "ROMNAR: Centuries ago, the ancient chemist Romnar created a forbidden substance that absorbed mass into itself and drew power which was accidentally unleashed."
+}, {
+  "article" : "Exiles",
+  "kind" : "organization",
+  "text" : "Which team of heroes from various realities, based in the mobile Panoptichron, is sent to solve problems across the Multiverse to prevent its collapse?",
+  "quote" : "The Exiles are a team of heroes from various realities, sent out to solve problems within the Multiverse and keep it from collapsing."
+}, {
+  "article" : "Time Variance Authority",
+  "kind" : "organization",
+  "text" : "Which organization, tasked with monitoring realities throughout the Multiverse and keeping interference to a minimum, operates from the zone outside reality?",
+  "quote" : "An agency tasked with monitoring realities throughout the Multiverse and keeping temporal interference to a minimum"
+}, {
+  "article" : "Wakanda",
+  "kind" : "place",
+  "text" : "Which small North East African nation, whose capital is Birnin Zana, is considered the planet's most technologically advanced?",
+  "quote" : "Wakanda, officially known as the Kingdom of Wakanda, is a small nation in North East Africa."
+}, {
+  "article" : "Counter-Earth",
+  "kind" : "place",
+  "text" : "Which reality was instantly created by Franklin Richards as a pocket universe where the sacrificed heroes were reborn into new lives?",
+  "quote" : "Franklin Richards would subconsciously create a pocket universe where those who sacrificed themselves were placed and \"reborn\" into new lives that mirrored their past lives."
+}, {
+  "article" : "Miguel O'Hara",
+  "kind" : "character",
+  "text" : "Which genetically‑engineered New York 2099 hero, a former Alchemax scientist who discovered Tyler Stone was his father, gained spider powers after a gene‑splicing accident?",
+  "quote" : "Brilliant geneticist Miguel O'Hara is the Spider-Man of the year 2099, a reluctant hero who rose against the corporate domination of Nueva York by Alchemax."
+}, {
+  "article" : "Jonathan Walker",
+  "kind" : "character",
+  "text" : "Which U.S. Army veteran born in Custer's Grove, Georgia, later took the mantle of Captain America and then became U.S.Agent?",
+  "quote" : "John Walker was a U.S. Army veteran who went through the Power Broker process to enhance his strength and become a hero in hopes of honoring his fallen brother."
+}, {
+  "article" : "Morgan Le Fay",
+  "kind" : "character",
+  "text" : "Which half‑faerie daughter of Igraine, half‑sister of King Arthur, who led the Darkholders and was killed when the Sentry tore her head off?",
+  "quote" : "Ancient and immensely powerful sorceress Morgan Le Fay is the half-faerie daughter of Igraine and half-sister of King Arthur."
+}, {
+  "article" : "Power Pack",
+  "kind" : "organization",
+  "text" : "Which secretive New York‑based team of four sibling heroes continually kept their adventures hidden from their parents?",
+  "quote" : "After successfully stopping the Zn'rx, they continued to work together as a superhero team while always making sure to keep their superhero adventures secret from their parents."
+}, {
+  "article" : "Illuminati",
+  "kind" : "organization",
+  "text" : "Which secret think-tank formed in Wakanda after the Kree‑Skrull War to prevent such events, composed of leaders like Iron Man, Doctor Strange and Black Bolt?",
+  "quote" : "The Illuminati were a covert think-tank originally consisting of Earth's most influential heroes, each representing a different political or superhuman community."
+}, {
+  "article" : "Illyana Rasputina",
+  "kind" : "character",
+  "text" : "Which mutant sorceress, the younger sister of Colossus, was abducted to Limbo by Belasco and later became known as Magik?",
+  "quote" : "Illyana Rasputina is a mutant sorceress linked to the demonic realm of Limbo, known in Earth's super hero community as Magik."
+}, {
+  "article" : "Pietro Maximoff",
+  "kind" : "character",
+  "text" : "Which Serbian-born Romani speedster, twin of the Scarlet Witch, once joined Magneto's Brotherhood before defecting to the Avengers?",
+  "quote" : "Pietro Maximoff is a phenomenal but also arrogant Romani speedster who is better known as Quicksilver, having the capacity to move, react and think at tremendous speed."
+}, {
+  "article" : "Delaware",
+  "kind" : "place",
+  "text" : "Which state has Dover as its capital and borders Maryland, Pennsylvania, New Jersey and the Atlantic Ocean?",
+  "quote" : "Delaware is one of the States in the United States of America; its capital city is Dover. It borders Maryland to its south and west, Pennsylvania to its north, New Jersey to its northeast, and the Atlantic Ocean to its east."
+}, {
+  "article" : "Guardians of the Galaxy",
+  "kind" : "organization",
+  "text" : "Which pro‑active team, formed on Hala to protect the universe from threats like the Annihilation Wave and the Phalanx conquest, is led by Star‑Lord?",
+  "quote" : "Origin: A pro-active force attempting to protect the universe from various cosmic and intergalactic threats before they get out of hand."
+}, {
+  "article" : "Kaine Parker",
+  "kind" : "character",
+  "text" : "Which scarred clone of Spider-Man, originally malformed and later becoming the Scarlet Spider, was created by the Jackal?",
+  "quote" : "Kaine is the surly and solitary first clone of Spider-Man, who heeds the sense of responsibility he inherited from his genetic template to become the Scarlet Spider."
+}, {
+  "article" : "Knull",
+  "kind" : "character",
+  "text" : "Who is the elder god of darkness who created the symbiotes and was vaporized by Eddie Brock using the Uni‑Power?",
+  "quote" : "Knull is an elder god of darkness and the creator of the symbiotes."
+}, {
+  "article" : "Lucas Cage",
+  "kind" : "character",
+  "text" : "Which former Harlem convict with unbreakable skin became the Mayor of New York City?",
+  "quote" : "Lucas \"Luke\" Cage is a former convict from Harlem who was unfairly incarcerated, having been illegally tested on in a prison experiment that gave him unbreakable skin and superhuman strength."
+}, {
+  "article" : "Michael Berengetti",
+  "kind" : "character",
+  "text" : "Which Las Vegas casino owner hired Joe Fixit as an enforcer and was later murdered by rival businessman Sam Striker?",
+  "quote" : "He hired Joe Fixit (the Incredible Hulk) as an enforcer for his casino and became a father figure for him."
+}, {
+  "article" : "Natalia Romanova",
+  "kind" : "character",
+  "text" : "Which Russian-born super‑soldier spy, born in Stalingrad, sacrificed herself to save Spider‑Man from the Hydra Supreme?",
+  "quote" : "Sacrificed herself to save Spider-Man from the Hydra Supreme (Cloned by the Black Widow Ops Program)"
+}, {
+  "article" : "Brian Braddock",
+  "kind" : "character",
+  "text" : "Which half-Otherworlder twin brother, who chose the Amulet of Right to become Captain Britain and later served as Captain Avalon?",
+  "quote" : "I am Captain Avalon, Lady Saturnyne. Humble servant to my family's kingdom."
+}, {
+  "article" : "Cain Marko",
+  "kind" : "character",
+  "text" : "Which human, empowered by the Crimson Gem of Cyttorak and stepbrother of Charles Xavier, became the avatar of Cyttorak known as the Juggernaut?",
+  "quote" : "While serving in the US army, Cain accidentally found the Temple of Cyttorak and obtained the Crimson Gem."
+}, {
+  "article" : "Hope Summers",
+  "kind" : "character",
+  "text" : "Which individual was the first mutant born after M-Day, whose birth caused Cerebra to explode?",
+  "quote" : "Hope was the first mutant born after M-Day."
+}, {
+  "article" : "Howard Duckson",
+  "kind" : "character",
+  "text" : "Who is the Duckworldian private investigator born in New Stork City who was killed by Chipp?",
+  "quote" : "He was the son of Ronald and Henrietta, a working class Roman Catholic couple living in New Stork."
+}, {
+  "article" : "Brotherhood of Evil Mutants",
+  "kind" : "organization",
+  "text" : "Which extremist terrorist organization, led by a shapeshifting operative, is based in the Hellfire Club building in Manhattan?",
+  "quote" : "The deceitful shapeshifter Mystique, usually oriented by the future visions of Destiny, has been a constant leader and reviver of the Brotherhood of Evil Mutants."
+}, {
+  "article" : "Lorna Dane",
+  "kind" : "character",
+  "text" : "Which mutant daughter of Magneto, who uses the alias Polaris and has led X‑Factor Investigations?",
+  "quote" : "Dr. Lorna Dane is the daughter of the infamous Magneto."
+}, {
+  "article" : "Odin Borson",
+  "kind" : "character",
+  "text" : "Which Asgardian deity, son of Bor and Bestla and husband of Freyja, is known as the All-Father?",
+  "quote" : "He is the son of Bor and Bestla; brother of Vili, Ve, Cul; and husband of Freyja."
+}, {
+  "article" : "Alexander Summers",
+  "kind" : "character",
+  "text" : "Which mutant, son of a U.S. Air Force test pilot and older brother of Scott, uses optic blasts and is known as Havok?",
+  "quote" : "Alexander Summers was the son of Major Christopher Summers, a test pilot for the U.S. Air Force, and his wife Katherine Ann Summers."
+}, {
+  "article" : "Brood",
+  "kind" : "species",
+  "text" : "Which insectoid alien race travels through space to infest hosts by having queens implant eggs that consume the host?",
+  "quote" : "The Brood are an utterly savage, insectoid alien race driven primarily by hunger and procreation."
+}, {
+  "article" : "Excalibur",
+  "kind" : "organization",
+  "text" : "Which government‑sponsored team of extraordinary individuals based in the United Kingdom was founded by Captain Britain, Meggan, Nightcrawler, Shadowcat and Rachel Summers?",
+  "quote" : "The sword, Excalibur, represented hope."
+}, {
+  "article" : "Imperial Japan",
+  "kind" : "organization",
+  "text" : "Which defunct absolute constitutional monarchy formed in 1868 that later became a major world power through heavy militarization in the 1920s and '30s?",
+  "quote" : "The Empire of Japan was formed in 1868, an absolute constitutional monarchy that saw Japan become a major world power due to its heavy militarization of the 1920s and '30s."
+}, {
+  "article" : "Secret Invasion",
+  "kind" : "event",
+  "text" : "Which event features Skrulls infiltrating Earth after the Illuminati were captured on the Skrull throneworld?",
+  "quote" : "After the Kree-Skrull War, the Illuminati took it upon themselves to travel to the Skrull throneworld to inform them not to involve Earth in their struggles again."
+}, {
+  "article" : "Theodore Altman",
+  "kind" : "character",
+  "text" : "Which Kree/Skrull hybrid, born on Tarnax IV and married to Billy Kaplan, is better known as Hulkling?",
+  "quote" : "Born during the Kree-Skrull War from a fling between the Skrulls' Princess Anelle and the Kree champion Captain Mar-Vell, the infant Dorrek VIII was sent to Earth for safekeeping, where he was raised an Earthling, unaware of his extraterrestrial origins until his powers began to manifest."
+}, {
+  "article" : "West Coast Avengers",
+  "kind" : "organization",
+  "text" : "Which superhero organization was founded as a western branch, operates out of Los Angeles, and was led by Hawkeye?",
+  "quote" : "Founded as a western branch of the Avengers"
+}, {
+  "article" : "Angelica Jones",
+  "kind" : "character",
+  "text" : "Which mutant, also known as Firestar, was ripped in half by Ikaris and later resurrected by The Five?",
+  "quote" : "The fiery heroine Angelica Jones better known as Firestar, is a mutant that channels microwave energy into flames, first manifesting her powers as a teenager."
+}, {
+  "article" : "Great Old Ones",
+  "kind" : "species",
+  "text" : "Which ancient eldritch beings predate Earth and even the universe itself, and were led by Shuma-Gorath and Yog‑Sothoth?",
+  "quote" : "The Great Old Ones are ancient eldritch beings predating Earth and even, for some of them, the universe itself."
+}, {
+  "article" : "Shiro Yoshida",
+  "kind" : "character",
+  "text" : "Which Japanese mutant, born in Agarashima, later became Apocalypse's Horseman known as Famine?",
+  "quote" : "Shiro Yoshida was born into the influential Clan Yashida, who operates in Agarashima, Japan."
+}, {
+  "article" : "Hela",
+  "kind" : "character",
+  "text" : "Which Asgardian Goddess of Death and ruler of Hel was killed by Odin?",
+  "quote" : "Hela is the Asgardian Goddess of Death and ruler of Hel in the realm of Niffleheim."
+}, {
+  "article" : "Thomas Halloway",
+  "kind" : "character",
+  "text" : "Which American doctor who saved a prisoner from electrocution and later received a pair of six shooters and a mask from the Two‑Gun Kid became the vigilante known as the Angel?",
+  "quote" : "When Thomas discovered that one of the prisoners was about to be electrocuted he saved him."
+}, {
+  "article" : "New Avengers",
+  "kind" : "organization",
+  "text" : "Which team formed after a prison breakout at the Raft, became outlaws during the Superhuman Civil War, and ceased operations when Luke Cage and Jessica Jones retired?",
+  "quote" : "A group of New Avengers assembled by fate during a prison breakout in the maximum security installation for supervillains known as the Raft."
+}, {
+  "article" : "Samuel Sterns",
+  "kind" : "character",
+  "text" : "Which former American chemical plant laborer, mutated by gamma radiation into a green-skinned genius, became the Hulk's self‑proclaimed archenemy?",
+  "quote" : "Samuel Sterns, a.k.a. the Leader, was a simple-minded American laborer in a chemical plant in a menial capacity until an accident working with radioactive material bombarded him with gamma radiation, turning his skin and his hair green and making his head and his brain grow larger."
+}, {
+  "article" : "Second Coming",
+  "kind" : "event",
+  "text" : "Which storyline set in San Francisco, Utopia and Limbo follows Cable and Hope arriving at the Xavier Institute ruins after Selene's attack?",
+  "quote" : "First: Second Coming: Prepare Vol 1 1"
+}, {
+  "article" : "Clinton Barton",
+  "kind" : "character",
+  "text" : "Which Marvel marksman founded the West Coast Avengers and was killed by Victor von Doom?",
+  "quote" : "KilledBy: Victor von Doom (Earth-616);"
+}, {
+  "article" : "Franklin Richards",
+  "kind" : "character",
+  "text" : "Which son of a famous scientist and an invisible heroine, known as a powerful reality warper destined to survive beyond the end of time, is described in the article?",
+  "quote" : "Franklin Richards is the son of Reed Richards and Susan Storm-Richards of the world-renowned super hero team, the Fantastic Four. A powerful reality warper, he was one of the most powerful beings in the universe even at a young age."
+}, {
+  "article" : "Frightful Four",
+  "kind" : "organization",
+  "text" : "Which villainous quartet formed by the Wizard, the Sandman, and Trapster after rescuing the Wizard in the upper atmosphere and recruiting Medusa?",
+  "quote" : "Realizing that they all had unique powers and a mutual hatred of the Fantastic Four, the Wizard suggested that they form a group that would be the evil counterparts to the Fantastic Four."
+}, {
+  "article" : "Harlan Ryker",
+  "kind" : "character",
+  "text" : "Which surgeon and cybernetics expert, brother of a General and father of Death Locket, worked for Roxxon’s Brand Corporation?",
+  "quote" : "Ryker's brother Simon Ryker, however, had a successful military career, eventually reaching the rank of General, and had access to privileged information on Harlan's work."
+}, {
+  "article" : "Hydra",
+  "kind" : "organization",
+  "text" : "What terrorist organization, formed from the Axis powers, has been active for several millennia and is known by many aliases such as The East and The Beast?",
+  "quote" : "Origin: Terrorist Organization formed from the Axis powers."
+}, {
+  "article" : "James Madrox",
+  "kind" : "character",
+  "text" : "Which mutant whose duplicating power first appeared when a doctor’s slap created a duplicate at birth was later orphaned by a tornado caused by Damian Tryp?",
+  "quote" : "Early Life Jamie Madrox's duplicating ability manifested at birth when the doctor's slap caused him to create his first duplicate."
+}, {
+  "article" : "New York City",
+  "kind" : "place",
+  "text" : "Which location is the largest metropolis in the United States and includes the Statue of Liberty?",
+  "quote" : "New York City also known as the Big Apple, is the largest city and largest metropolitan area, by population, in the United States of America."
+}, {
+  "article" : "Shi'ar Empire",
+  "kind" : "organization",
+  "text" : "Which intergalactic dominion that rules a million worlds follows a religion that compels it to \"marry\" other cultures by force?",
+  "quote" : "It is an aggressively expansionist empire whose religion instructs the Shi'ar to \"marry\" other cultures, by force if necessary, to become stronger."
+}, {
+  "article" : "Elizabeth Ross",
+  "kind" : "character",
+  "text" : "Which daughter of General Thunderbolt, who later became the Red She‑Hulk and was killed by Emil Blonsky, is described as having bird‑like feet and green wings?",
+  "quote" : "Dad told me to forget Bruce Banner! But I could as soon forget my heart... or my soul!"
+}, {
+  "article" : "Gideon",
+  "kind" : "character",
+  "text" : "Which immortal mutant who sailed on the Pinta in 1492 and later revived after scurvy is known as a High Lord?",
+  "quote" : "In 1492, Gideon became a member of the first expedition led by Christopher Columbus, aboard the Pinta."
+}, {
+  "article" : "Scotty McDowell",
+  "kind" : "character",
+  "text" : "Which wheelchair-bound former Hornet, who partnered with Spider‑Woman as a bounty‑hunting informant, is described as a human mutate?",
+  "quote" : "He had an accident which irreversibly paralyzed his legs."
+}, {
+  "article" : "Aphrodite Ourania",
+  "kind" : "character",
+  "text" : "Which Olympian goddess, daughter of Zeus and Dione and born on the island of Cythera, is the goddess of love and beauty?",
+  "quote" : "She is the Goddess of Love and Beauty."
+}, {
+  "article" : "Eros",
+  "kind" : "character",
+  "text" : "Which Titanian Eternal, younger brother of the Mad Titan, can psychically stimulate others' pleasure centers?",
+  "quote" : "Eros is an Eternal of Titan, gifted with the ability to psychically stimulate the brain's pleasure centers, enabling him to influence others' emotions."
+}, {
+  "article" : "Madelyne Pryor",
+  "kind" : "character",
+  "text" : "Which mutant clone of Jean Grey, created by Mister Sinister, married Cyclops and later became the Goblin Queen?",
+  "quote" : "Madelyne Pryor is a mutant clone of Jean Grey of the X-Men."
+} ]
