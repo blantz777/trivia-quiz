@@ -38,6 +38,8 @@ dependencies {
 
 appConventions {
     coverageExcludes = ['**/TriviaQuizApplication.class']
+    // The image's heap ceiling, the same as run.sh's (cluster-build#47, #56).
+    containerJvmFlags = ['-Xmx256m', '-XX:+ExitOnOutOfMemoryError']
 }
 
 // ── Trivia Quiz page (frontend/) ─────────────────────────────────────────────
