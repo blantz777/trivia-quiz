@@ -102,15 +102,9 @@
     "quote" : "Dukat, S.G. was a Cardassian military officer who served as Prefect of Bajor in the final years of the Bajoran Occupation."
   },
   {
-    "article" : "CGI",
-    "kind" : "object",
-    "text" : "What is the relatively advanced computer‑aided method of producing on‑screen illusory effects that distinguishes post‑production visual effects from live set effects?",
-    "quote" : "CGI, or computer-generated imaging (or imagery), is a relatively advanced computer-aided, or digital, method of producing on-screen illusory effects to depict imaginary events and/or settings."
-  },
-  {
     "article" : "Earth",
     "kind" : "place",
-    "text" : "Which third planet in the Sol system, a Class M world with a single natural satellite named Luna, is described?",
+    "text" : "Which third planet in the Sol system, a Class M world with a single natural satellite named Luna?",
     "quote" : "The planet had one natural satellite, named Luna, and many artificial satellites."
   },
   {
@@ -130,12 +124,6 @@
     "kind" : "character",
     "text" : "Which female Human Starfleet officer, born in 2237 in Kenya and later commanded the USS Leondegrance, served from the mid‑23rd through the early‑24th century?",
     "quote" : "Nyota Uhura was a female Human Starfleet officer who served from the mid-23rd through the early 24th century."
-  },
-  {
-    "article" : "Battlestar Galactica",
-    "kind" : "ship",
-    "text" : "Which capital warship, commanded by Adama, leads the refugee fleet searching for Earth?",
-    "quote" : "Led by, Humanity's last surviving capital warship, called a \"battlestar battlestar\" and under the command of Commander Adama (TOS) Adama, a \"The Fleet (TOS) Rag Tag Refugee Fleet\" carrying the last few remaining Humans, sets out to find the lost and mythical thirteenth colony of mankind, only known as \"Earth\"."
   },
   {
     "article" : "Michael Burnham",
@@ -308,7 +296,7 @@
   {
     "article" : "Sarek",
     "kind" : "character",
-    "text" : "Which male Vulcan ambassador to Earth, father of Spock and husband of Amanda Grayson, fits this description?",
+    "text" : "Which male Vulcan ambassador to Earth, father of Spock and husband of Amanda Grayson?",
     "quote" : "He was also well known as the father of noted Starfleet officer (and fellow diplomat) Spock, the foster father of the first Starfleet mutineer Michael Burnham, and the former husband of the Earth woman Amanda Grayson."
   },
   {
@@ -380,7 +368,7 @@
   {
     "article" : "Qo'noS",
     "kind" : "place",
-    "text" : "Which inhabited third planet, homeworld of the warp‑capable Klingon species and devastated in the 3069 Burn, fits this description?",
+    "text" : "Which inhabited third planet, homeworld of the warp-capable Klingon species and devastated in the 3069 Burn?",
     "quote" : "In 3069, it was devastated in the Burn, forcing a mass exodus from the planet."
   },
   {
@@ -408,12 +396,6 @@
     "quote" : "Starfleet Command General Orders and Regulations were a series of guidelines used to instruct members of Starfleet on the proper etiquette and policy in a situation that required consultation for a resolution."
   },
   {
-    "article" : "Quarters",
-    "kind" : "place",
-    "text" : "What term refers to accommodations on board spacecraft and also to accommodations in a building?",
-    "quote" : "The term quarters referred to accommodations on board spacecraft and space stations and also to accommodations in a building."
-  },
-  {
     "article" : "Vulcan",
     "kind" : "species",
     "text" : "Which warp‑capable humanoid species from Ni'Var is renowned for strict adherence to logic and remarkable stoicism?",
@@ -424,12 +406,6 @@
     "kind" : "species",
     "text" : "Which pseudo-species of cybernetic humanoids from the Delta Quadrant was decimated by a neurolytic pathogen in 2378 and presumed extinct in 2401?",
     "quote" : "In 2378, the original Collective was decimated by a neurolytic pathogen introduced by an alternate Kathryn Janeway, leading to their decay over the next two decades and eventually their presumed destruction on Frontier Day, 2401."
-  },
-  {
-    "article" : "Babylon 5",
-    "kind" : "organization",
-    "text" : "Which American sci‑fi franchise, created by J. Michael Straczynski, ran from 26 January 1994 to 25 November 1998 and was the first successful space‑oriented series outside Star Trek?",
-    "quote" : "The primary series ran from 26 January 1994 to 25 November 1998 after its pilot episode was broadcast on 22 February 1993."
   },
   {
     "article" : "Denobulan",
@@ -452,13 +428,13 @@
   {
     "article" : "Q",
     "kind" : "character",
-    "text" : "Which powerful godlike alien, who appeared as a green ball of gas in 2261 and later as a humanoid captain in the 2360s, matches this description?",
+    "text" : "Which powerful godlike alien, who appeared as a green ball of gas in 2261 and later as a humanoid captain in the 2360s?",
     "quote" : "Q was a powerful individual from a race of godlike aliens also known as the Q."
   },
   {
     "article" : "Bajoran history",
     "kind" : "other",
-    "text" : "Which account stretches back hundreds of thousands of years, describes a spiritual people guided by the Prophets, and notes their strategic location attracting outsiders?",
+    "text" : "Which people's past stretches back hundreds of thousands of years, with a spiritual people guided by the Prophets and a strategic location that attracted outsiders?",
     "quote" : "Stretching back at least hundreds of thousands of years, Bajoran history is the story of a spiritual people shepherded by supernatural beings."
   },
   {
@@ -470,7 +446,7 @@
   {
     "article" : "Kruge",
     "kind" : "character",
-    "text" : "Which male Klingon commander of the 23rd century, who captained a Bird-of-Prey and was killed by James T. Kirk, fits this description?",
+    "text" : "Which male Klingon commander of the 23rd century, who captained a Bird-of-Prey and was killed by James T. Kirk?",
     "quote" : "Commander Kruge was a male Klingon officer of the 23rd century Klingon Empire."
   },
   {
@@ -484,12 +460,6 @@
     "kind" : "character",
     "text" : "Which 24th‑century Talaxian‑Mylean hybrid joined Voyager in 2371 and served as its chef, morale officer and ambassador to the Delta Quadrant?",
     "quote" : "Neelix was a primarily Talaxian (also one-eighth Mylean) hybrid who lived in the 24th century."
-  },
-  {
-    "article" : "Performers considered for film roles",
-    "kind" : "other",
-    "text" : "What is the name of the list that records actors who auditioned for Star Trek movies but never appeared?",
-    "quote" : "This is a list of performers who were considered for Star Trek films roles, but ultimately did not appear in that role."
   },
   {
     "article" : "Quark's Bar, Grill, Gaming House and Holosuite Arcade",
@@ -516,15 +486,9 @@
     "quote" : "Elim Garak was the son of Enabran Tain: a nefarious Cardassian who never grew tired of repeating to his son \"I should have killed your mother before you were born. You have always been a weakness I can't afford.\""
   },
   {
-    "article" : "Industrial Light & Magic",
-    "kind" : "organization",
-    "text" : "Which visual effects company founded in May 1975 by George Lucas to provide VFX for his first movie and later worked on Star Trek films?",
-    "quote" : "Industrial Light & Magic, or ILM, is a visual effects (VFX) company, which over the course of its existence has achieved a near legendary status in the motion picture industry."
-  },
-  {
     "article" : "Jadzia Dax",
     "kind" : "character",
-    "text" : "Which joined Trill science officer served on Deep Space 9 and was married to Worf?",
+    "text" : "Which joined Trill, a science officer on Deep Space 9, was married to Worf?",
     "quote" : "Jadzia Dax was a joined Trill consisting of the Dax symbiont and the eighth host of the symbiont, Jadzia, from 2367 to 2374."
   },
   {
@@ -542,7 +506,7 @@
   {
     "article" : "Human history",
     "kind" : "other",
-    "text" : "What term refers to the record of the species from Earth that begins with ancient DNA seeding 4.5 billion years ago and includes their pre‑warp societies?",
+    "text" : "Which people's past begins with ancient DNA seeding 4.5 billion years ago and includes their pre-warp societies?",
     "quote" : "Human history was the history of the Human species from the planet Earth."
   },
   {
@@ -596,7 +560,7 @@
   {
     "article" : "Defiant class",
     "kind" : "ship",
-    "text" : "Which escort vessel, developed in 2366 as a small, heavily armed warship to defend against the Borg and later equipped with a Romulan cloaking device, is described in the article?",
+    "text" : "Which escort vessel, developed in 2366 as a small, heavily armed warship to defend against the Borg and later equipped with a Romulan cloaking device?",
     "quote" : "The Defiant-class warship, officially an escort vessel, began development in 2366 as a small, highly powered, heavily armed warship intended to defend the against the Borg."
   },
   {
@@ -604,12 +568,6 @@
     "kind" : "event",
     "text" : "Which conflict fought from 2373 to 2375 ended with a Federation Alliance victory over the alliance of the Breen and the Founders?",
     "quote" : "The Dominion War was a major interstellar conflict, fought from 2373 to 2375, though related conflicts began earlier."
-  },
-  {
-    "article" : "Art Asylum",
-    "kind" : "organization",
-    "text" : "Which American toy design house founded in Brooklyn in 1996 was acquired by Diamond Select Toys in 2007?",
-    "quote" : "Art Asylum originated as an American toy design house and was founded by Digger Mesch and Donna Soldano in Brooklyn, New York in 1996."
   },
   {
     "article" : "Dominion",
@@ -643,15 +601,9 @@
   },
   {
     "article" : "Cardassian history",
-    "kind" : "event",
-    "text" : "Which account describes the brutal past of a species, mentions collaboration with the Dominion and the Bajoran occupation?",
+    "kind" : "other",
+    "text" : "Which people's past is brutal, with collaboration with the Dominion and the Bajoran occupation?",
     "quote" : "Cardassian history was the history of the Cardassian people, probably one of the most brutal histories of the species of the Alpha Quadrant."
-  },
-  {
-    "article" : "Horse",
-    "kind" : "species",
-    "text" : "Which large herbivorous terrestrial mammal native to Earth, used for transportation and able to bear the weight of two adult humanoids at four years old?",
-    "quote" : "The horse (Equus caballus) was a large herbivorous terrestrial mammal native to Earth."
   },
   {
     "article" : "Intrepid class",
@@ -666,28 +618,10 @@
     "quote" : "He was the most prominent of the genetically-engineered Human Augments of the Eugenics Wars period on Earth."
   },
   {
-    "article" : "Lincoln Enterprises",
-    "kind" : "organization",
-    "text" : "Which mail-order catalog company founded in 1967 by Majel Barrett Roddenberry and Betty Jo Trimble specializes in Star Trek memorabilia?",
-    "quote" : "Lincoln Enterprises, Inc. (originally known as \"Star Trek Enterprises\") is a mail-order catalog company started by Majel Barrett Roddenberry and Betty Jo \"Bjo\" Trimble in 1967."
-  },
-  {
     "article" : "Starfleet ranks",
     "kind" : "other",
     "text" : "What system of identifying titles denoted the chain of command for officers and enlisted members and was adapted from earlier Earth naval forces?",
     "quote" : "Starfleet ranks were identifying titles of rank for the officers and enlisted members of Starfleet denoting the chain of command under both United Earth and the United Federation of Planets."
-  },
-  {
-    "article" : "Aluminum Model Toys",
-    "kind" : "organization",
-    "text" : "Which company, founded in 1948 making car and truck kits, obtained the first Star Trek merchandise license on 1 August 1966 and remains the longest surviving franchise partner?",
-    "quote" : "Aluminum Model Toys (AMT) was the original producer of Star Trek model kits and acquired the license on 1 August 1966, almost two months before the premiere of TOS."
-  },
-  {
-    "article" : "Cinefantastique",
-    "kind" : "organization",
-    "text" : "Which magazine operating out of Forrest Park, Illinois, devoted to horror, fantasy, and science fiction, began as a 1967 fanzine and introduced double issues in 1977?",
-    "quote" : "Cinefantastique was a magazine operating out of Forrest Park, Illinois, devoted to television and film productions in the horror, fantasy, and science fiction genres, including Star Trek."
   },
   {
     "article" : "Federation-Borg conflict",
@@ -712,12 +646,6 @@
     "kind" : "ship",
     "text" : "Which Crossfield‑class starship operated by Starfleet in the 23rd century with registry NCC‑1031 was first commanded by Captain Gabriel Lorca?",
     "quote" : "The USS Discovery (NCC-1031) was a Crossfield class starship operated by the Federation Starfleet in the 23rd century, initially under the command of Captain Gabriel Lorca and, later, Christopher Pike."
-  },
-  {
-    "article" : "DIS Season 2",
-    "kind" : "event",
-    "text" : "Which series installment premiered on 17 January 2019, consisted of fourteen episodes, and concluded on 18 April 2019?",
-    "quote" : "The second season of premiered on 17 January 2019 on the CBS All Access streaming service, with fourteen episodes that ran through 18 April 2019."
   },
   {
     "article" : "Deep Space 9",
@@ -748,12 +676,6 @@
     "kind" : "event",
     "text" : "Which conflict lasted from the 2340s until 2366 after a starship disappeared into a temporal rift while defending an outpost, ending inconclusively and being erased from history?",
     "quote" : "In an alternate timeline, the Federation-Klingon War was a major conflict between the Klingon Empire and the United Federation of Planets that started in the 2340s and lasted until 2366, following the deterioration of relations between the two powers."
-  },
-  {
-    "article" : "Profanity",
-    "kind" : "other",
-    "text" : "Which term describes slang language like curse words or gestures such as the finger, used to emphasize derision and emotional outbursts?",
-    "quote" : "Profanity was slang language, such as a curse word or swear word, or a physical expression, such as \"the finger\", that was intended to emphasize derision, curses, or other emotional outbursts that may also be otherwise recognized as colorful metaphors."
   },
   {
     "article" : "Ro Laren",
@@ -824,7 +746,7 @@
   {
     "article" : "Dal R'El",
     "kind" : "character",
-    "text" : "Which male Human augment hybrid, created by Dr. Arik Soong's protégés and serving as acting first officer of the USS Prodigy, fits this description?",
+    "text" : "Which male Human augment hybrid, created by Dr. Arik Soong's protégés and serving as acting first officer of the USS Prodigy?",
     "quote" : "Dal R'El was a male Human augment hybrid who lived during the late 24th century."
   },
   {

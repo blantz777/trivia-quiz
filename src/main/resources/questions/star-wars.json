@@ -141,7 +141,7 @@
 }, {
   "article" : "Hero of Tython",
   "kind" : "character",
-  "text" : "Which Jedi Knight, trained by Orgus Din and later awarded a ceremonial title by Grand Master Satele Shan after defeating Sith Lord Angral, fits this description?",
+  "text" : "Which Jedi Knight, trained by Orgus Din, was awarded a ceremonial title by Grand Master Satele Shan after defeating Sith Lord Angral?",
   "quote" : "Grand Master Satele Shan granted the Knight the ceremonial title of \"Hero of Tython.\""
 }, {
   "article" : "R2-D2",
@@ -221,7 +221,7 @@
 }, {
   "article" : "Alema Rar",
   "kind" : "character",
-  "text" : "Which female Twi'lek Jedi Knight from Ryloth, who served the New Jedi Order and later turned to the dark side, fits this description?",
+  "text" : "Which female Twi'lek Jedi Knight from Ryloth, who served the New Jedi Order, later turned to the dark side?",
   "quote" : "Alema Rar was a female Rutian Twi'lek Jedi Knight who served the New Jedi Order while her hardships in life and inner darkness eventually resulted in a turn to the dark side of the Force."
 }, {
   "article" : "Din Djarin",
@@ -311,7 +311,7 @@
 }, {
   "article" : "Yoda",
   "kind" : "character",
-  "text" : "Which legendary Jedi Grand Master, small in stature, who died on Dagobah in 4 ABY, is described?",
+  "text" : "Which legendary Jedi Grand Master, small in stature, died on Dagobah in 4 ABY?",
   "quote" : "Yoda was a legendary Jedi Grand Master who led the Jedi Order through the time of the High Republic, in the years leading up to its destruction by the Sith, and during the transformation of the Galactic Republic into the Galactic Empire."
 }, {
   "article" : "Cad Bane",
@@ -336,7 +336,7 @@
 }, {
   "article" : "Starfighter combat",
   "kind" : "event",
-  "text" : "Which ancient form of warfare, fought by pilots in space or a planet's atmosphere and counted as one of three major war disciplines by 0 BBY, is described in the article?",
+  "text" : "Which ancient form of warfare, fought by pilots in space or a planet's atmosphere, was counted as one of three major war disciplines by 0 BBY?",
   "quote" : "Starfighter combat, also known as dogfighting, referred to engagements fought by starfighters in space or a planet's atmosphere."
 }, {
   "article" : "Echo",
@@ -391,13 +391,8 @@
 }, {
   "article" : "Saw Gerrera",
   "kind" : "character",
-  "text" : "Which human male Onderonian resistance fighter, who led the Onderon rebels against the Confederacy during the Clone Wars and later adopted Jyn Erso, fits this description?",
+  "text" : "Which human male Onderonian resistance fighter, who led the Onderon rebels against the Confederacy during the Clone Wars, later adopted Jyn Erso?",
   "quote" : "Saw Gerrera was a human male Onderonian resistance fighter who, as a leading member of the Onderon rebels, fought against the Confederacy of Independent Systems on Onderon during the Clone Wars."
-}, {
-  "article" : "Torture",
-  "kind" : "other",
-  "text" : "What practice, described as inflicting severe pain or suffering on a being, was used to obtain information, punish, intimidate, or as revenge?",
-  "quote" : "Throughout the galaxy, any practice by which severe pain and/or suffering was inflicted on a being, whether physical or mental, was considered torture."
 }, {
   "article" : "Mustafar",
   "kind" : "place",
@@ -451,7 +446,7 @@
 }, {
   "article" : "Tenebrae",
   "kind" : "character",
-  "text" : "Which illegitimate Sith son of Lord Dramath, who by age ten had massacred thousands on Medriaas and later severed his father's power, is described?",
+  "text" : "Which illegitimate Sith son of Lord Dramath, who by age ten had massacred thousands on Medriaas, later severed his father's power?",
   "quote" : "Born in 5113 BBY as the illegitimate Sith son of Lord Dramath in the Old Sith Empire, Tenebrae carved a path of destruction across the planet Medriaas, torturing and massacring thousands by the age of ten."
 }, {
   "article" : "Zayne Carrick",
@@ -506,7 +501,7 @@
 }, {
   "article" : "Tech",
   "kind" : "character",
-  "text" : "Which clone commando, a member of the Bad Batch who later deserted the Galactic Empire and ultimately sacrificed himself on Eriadu, is described?",
+  "text" : "Which clone commando, a member of the Bad Batch who later deserted the Galactic Empire, ultimately sacrificed himself on Eriadu?",
   "quote" : "Tech, formerly designated CT-9902, was a clone commando who served in the Grand Army of the Republic during the Clone Wars as a member of Clone Force 99, also known as the \"Bad Batch,\" and who later deserted the Galactic Empire."
 }, {
   "article" : "Vestara Khai",
@@ -516,7 +511,7 @@
 }, {
   "article" : "Indara",
   "kind" : "character",
-  "text" : "Which human female Jedi, trapped in the mines of Seswenna and later fought a Sith assassin on Ueda, fits this description?",
+  "text" : "Which human female Jedi, trapped in the mines of Seswenna, later fought a Sith assassin on Ueda?",
   "quote" : "Indara was a human female who joined the Jedi Order as a youngling during the High Republic Era."
 }, {
   "article" : "Marchion Ro",
@@ -581,7 +576,7 @@
 }, {
   "article" : "Vernestra Rwoh",
   "kind" : "character",
-  "text" : "Which Mirialan female Jedi Master, promoted to Knight at fifteen and wielding a purple lightsaber that could become a lightwhip, is described in the article?",
+  "text" : "Which Mirialan female Jedi Master, promoted to Knight at fifteen, wields a purple lightsaber that could become a lightwhip?",
   "quote" : "Rwoh was a Mirialan female Jedi Master who lived during the High Republic Era."
 }, {
   "article" : "Jarael",
@@ -676,12 +671,12 @@
 }, {
   "article" : "Kneesaa a Jari Kintaka",
   "kind" : "character",
-  "text" : "Which female Ewok, daughter of Chief Chirpa and Ra‑Lee and later Chieftainess of Bright Tree Village, fits this description?",
+  "text" : "Which female Ewok, daughter of Chief Chirpa and Ra-Lee, later became Chieftainess of Bright Tree Village?",
   "quote" : "Kneesaa a Jari Kintaka was a female Ewok who served as Princess of Bright Tree Village, daughter of Chief Chirpa and Ra-Lee, and younger sister to Asha."
 }, {
   "article" : "Marn Hierogryph",
   "kind" : "character",
-  "text" : "Which male Snivvian confidence trickster who evaded Padawan Zayne Carrick and later became a restaurant host on Coruscant is described?",
+  "text" : "Which male Snivvian confidence trickster evaded Padawan Zayne Carrick and later became a restaurant host on Coruscant?",
   "quote" : "Marn \"Gryph\" Hierogryph, also known as Baron Hieromarn, Remulus Horne, Professor Gryphomarn, Junior Saber-Twirler, and Bulgryph Mandrake, was a confidence trickster, black marketeer, entrepreneur, and restaurant host who rose to prominence during the Mandalorian Wars."
 }, {
   "article" : "Nas Choka",

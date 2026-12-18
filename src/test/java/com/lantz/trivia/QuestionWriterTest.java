@@ -163,6 +163,25 @@ class QuestionWriterTest {
   }
 
   @Test
+  void aQuestionMayNotBeAboutTheArticleOrItsPage() {
+    final String quote = "Worf was the first Klingon in Starfleet.";
+    final String why =
+        "the question must be about the thing in the story, and may not mention an article, a"
+            + " page, a wiki or a description";
+    for (final String question :
+        List.of(
+            "Which article tells of the first Klingon in Starfleet?",
+            "Who is the first Klingon in Starfleet, as the page says?",
+            "Which Klingon from the wiki served in Starfleet?",
+            "Who is the first Klingon in Starfleet, described in the text?",
+            "Which Klingon in Starfleet fits this description?")) {
+      assertThat(refusal(draft("character", question, quote))).as(question).isEqualTo(why);
+    }
+    // "Pages" and "articles" inside other words, and the other words of the list, are fine.
+    assertThat(QuestionWriter.givenAway("Gus", "Who is a pageant host?")).isEmpty();
+  }
+
+  @Test
   void theShortestAndLongestQuestionsArePassed() {
     final String quote = "Worf was the first Klingon in Starfleet.";
     final String shortest = "Who was the first K?";
@@ -190,6 +209,9 @@ class QuestionWriterTest {
         .contains("luc");
     assertThat(QuestionWriter.givenAway("Qo'noS", "Which world do Klingons call Nos?"))
         .contains("nos");
+    // A word with the name inside it gives it away; a short name inside a longer word does not.
+    assertThat(QuestionWriter.givenAway("Frost", "Who became Hellfrost and absorbed Deathstorm?"))
+        .contains("frost");
     // Part of another word is not the word; small words and initials give nothing away.
     assertThat(QuestionWriter.givenAway("Data", "Who keeps a database of poems?")).isEmpty();
     assertThat(QuestionWriter.givenAway("James T. Kirk", "Who had a T as a middle initial?"))

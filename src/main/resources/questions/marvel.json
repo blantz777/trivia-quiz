@@ -9,11 +9,6 @@
   "text" : "Which publicly known New York vigilante, a human mutated by a spider exposed to the OZ Compound, was killed by Norman Osborn?",
   "quote" : "Peter grew trying to learn more about his father through his incomplete science projects."
 }, {
-  "article" : "James Howlett",
-  "kind" : "character",
-  "text" : "Which character's legal name appears in the template as the name field, while his current alias is Wolverine?",
-  "quote" : "Name = James Howlett"
-}, {
   "article" : "Bruce Banner",
   "kind" : "character",
   "text" : "Which male character, born in Dayton, Ohio, is a human gamma mutate?",
@@ -51,7 +46,7 @@
 }, {
   "article" : "Jean Grey",
   "kind" : "character",
-  "text" : "Which founding member and co-leader of the X-Men, married to Scott Summers and host of the Phoenix Force, fits this description?",
+  "text" : "Which founding member and co-leader of the X-Men, married to Scott Summers and host of the Phoenix Force?",
   "quote" : "Affiliation: Formerly:; X-Men (founding member, co-leader);"
 }, {
   "article" : "Henry McCoy",
@@ -66,7 +61,7 @@
 }, {
   "article" : "Scott Summers",
   "kind" : "character",
-  "text" : "Which character, whose affiliation lists him as a founding member and leader of the X‑Men, has the current alias Cyclops?",
+  "text" : "Which founding member and leader of the X-Men is known as Cyclops?",
   "quote" : "Affiliation: X-Men (founding member, leader, Alaska Team)"
 }, {
   "article" : "Carol Danvers",
@@ -113,11 +108,6 @@
   "kind" : "character",
   "text" : "Which American soldier, born in Shelbyville, Indiana, later became a Soviet spy known as the Winter Soldier and eventually assumed the mantle of Captain America?",
   "quote" : "James Buchanan \"Bucky\" Barnes was an American Soldier turned Soviet spy and assassin."
-}, {
-  "article" : "National Socialist German Workers Party",
-  "kind" : "organization",
-  "text" : "Which defunct far‑right political organization, created by Adolf Hitler to rule his country and allied with Imperial Japan and Fascist Italy?",
-  "quote" : "The Nazi Party was a far-right political party of fanatical Germans who attempted to take over the world during World War II, led by a man named Adolf Hitler."
 }, {
   "article" : "Rom",
   "kind" : "character",
@@ -243,11 +233,6 @@
   "kind" : "character",
   "text" : "Which Eternal born on Titan who murdered his mother as a child and later wielded the Infinity Gauntlet?",
   "quote" : "Thanos was the scourge of the universe."
-}, {
-  "article" : "Earth-199999",
-  "kind" : "place",
-  "text" : "Which universe is identified by the title Marvel Cinematic Universe and aliases such as MCU and Sacred Timeline?",
-  "quote" : "Title: Marvel Cinematic Universe"
 }, {
   "article" : "Cletus Kasady",
   "kind" : "character",
@@ -416,7 +401,7 @@
 }, {
   "article" : "Spider-Man's Suit",
   "kind" : "object",
-  "text" : "Which outfit, originally made and designed by its wearer as a wrestling costume and featuring a mask that muffles the voice to conceal identity, is described?",
+  "text" : "Which outfit, originally made and designed by its wearer as a wrestling costume, has a mask that muffles the voice to conceal identity?",
   "quote" : "Origin: Originally made and designed by Peter Parker to be his wrestling costume"
 }, {
   "article" : "John Kelly",
@@ -451,7 +436,7 @@
 }, {
   "article" : "Phoenix Force",
   "kind" : "object",
-  "text" : "Which immortal, indestructible cosmic entity that bonds with hosts such as Jean Grey and dwells in the White Hot Room is described?",
+  "text" : "Which immortal, indestructible cosmic entity bonds with hosts such as Jean Grey and dwells in the White Hot Room?",
   "quote" : "The Phoenix Force, an ancient and primordial cosmic entity, is an immortal, indestructible, and mutable manifestation of the prime universal force of life and the the nexus of all psionic energy which does, has, and ever will exist in all realities of the Multiverse."
 }, {
   "article" : "Vlad Dracula",
@@ -476,7 +461,7 @@
 }, {
   "article" : "Inhuman History",
   "kind" : "other",
-  "text" : "What article details Romnar's forbidden substance that absorbed mass and includes sections such as Prehistory and Modern Age?",
+  "text" : "Which people's past begins with the ancient chemist Romnar creating a forbidden substance that absorbed mass and was accidentally unleashed?",
   "quote" : "ROMNAR: Centuries ago, the ancient chemist Romnar created a forbidden substance that absorbed mass into itself and drew power which was accidentally unleashed."
 }, {
   "article" : "Exiles",
@@ -533,11 +518,6 @@
   "kind" : "character",
   "text" : "Which Serbian-born Romani speedster, twin of the Scarlet Witch, once joined Magneto's Brotherhood before defecting to the Avengers?",
   "quote" : "Pietro Maximoff is a phenomenal but also arrogant Romani speedster who is better known as Quicksilver, having the capacity to move, react and think at tremendous speed."
-}, {
-  "article" : "Delaware",
-  "kind" : "place",
-  "text" : "Which state has Dover as its capital and borders Maryland, Pennsylvania, New Jersey and the Atlantic Ocean?",
-  "quote" : "Delaware is one of the States in the United States of America; its capital city is Dover. It borders Maryland to its south and west, Pennsylvania to its north, New Jersey to its northeast, and the Atlantic Ocean to its east."
 }, {
   "article" : "Guardians of the Galaxy",
   "kind" : "organization",
@@ -619,11 +599,6 @@
   "text" : "Which government‑sponsored team of extraordinary individuals based in the United Kingdom was founded by Captain Britain, Meggan, Nightcrawler, Shadowcat and Rachel Summers?",
   "quote" : "The sword, Excalibur, represented hope."
 }, {
-  "article" : "Imperial Japan",
-  "kind" : "organization",
-  "text" : "Which defunct absolute constitutional monarchy formed in 1868 that later became a major world power through heavy militarization in the 1920s and '30s?",
-  "quote" : "The Empire of Japan was formed in 1868, an absolute constitutional monarchy that saw Japan become a major world power due to its heavy militarization of the 1920s and '30s."
-}, {
   "article" : "Secret Invasion",
   "kind" : "event",
   "text" : "Which event features Skrulls infiltrating Earth after the Illuminati were captured on the Skrull throneworld?",
@@ -686,7 +661,7 @@
 }, {
   "article" : "Franklin Richards",
   "kind" : "character",
-  "text" : "Which son of a famous scientist and an invisible heroine, known as a powerful reality warper destined to survive beyond the end of time, is described in the article?",
+  "text" : "Which son of a famous scientist and an invisible heroine is a powerful reality warper destined to survive beyond the end of time?",
   "quote" : "Franklin Richards is the son of Reed Richards and Susan Storm-Richards of the world-renowned super hero team, the Fantastic Four. A powerful reality warper, he was one of the most powerful beings in the universe even at a young age."
 }, {
   "article" : "Frightful Four",
@@ -708,11 +683,6 @@
   "kind" : "character",
   "text" : "Which mutant whose duplicating power first appeared when a doctor’s slap created a duplicate at birth was later orphaned by a tornado caused by Damian Tryp?",
   "quote" : "Early Life Jamie Madrox's duplicating ability manifested at birth when the doctor's slap caused him to create his first duplicate."
-}, {
-  "article" : "New York City",
-  "kind" : "place",
-  "text" : "Which location is the largest metropolis in the United States and includes the Statue of Liberty?",
-  "quote" : "New York City also known as the Big Apple, is the largest city and largest metropolitan area, by population, in the United States of America."
 }, {
   "article" : "Shi'ar Empire",
   "kind" : "organization",

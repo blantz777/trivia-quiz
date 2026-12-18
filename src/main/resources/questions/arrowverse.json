@@ -56,7 +56,7 @@
 }, {
   "article" : "Kate Kane",
   "kind" : "character",
-  "text" : "Which wealthy vigilante, daughter of Jacob and twin sister of Beth, formerly operated as Batwoman in the Arrowverse?",
+  "text" : "Which wealthy vigilante, daughter of Jacob and twin sister of Beth, formerly operated as Batwoman?",
   "quote" : "She is the daughter of Jacob Kane and the late Gabi Kane, the twin sister of Beth Kane, the step-daughter of the late Catherine Hamilton-Kane, the step-sister of Mary Hamilton, the maternal cousin of Bruce Wayne, the ex-girlfriend of Sophie Moore, Julia Pennyworth, and Reagan, a close friend of Luke Fox and Kara Danvers, and a former member of The League."
 }, {
   "article" : "Secret identities",
@@ -71,7 +71,7 @@
 }, {
   "article" : "Harry Wells",
   "kind" : "character",
-  "text" : "Which Earth-2 scientist, founder of S.T.A.R. Labs, who later joined Team Flash and was vaporized when antimatter destroyed Earth-2, is described?",
+  "text" : "Which Earth-2 scientist, founder of S.T.A.R. Labs, later joined Team Flash and was vaporized when antimatter destroyed Earth-2?",
   "quote" : "Dr. Harrison \"Harry\" Wells (died October 15, 2019), was the founder of S.T.A.R. Labs on Earth-2, the widower of a late unnamed woman, the father of the late Jesse Wells, a former member of the Team Flash and a close friend of Barry Allen, Caitlin Snow and Cisco Ramon."
 }, {
   "article" : "Cisco Ramon",
@@ -103,11 +103,6 @@
   "kind" : "character",
   "text" : "Which Kryptonian who worked as a Daily Planet reporter and married Lois Lane is known as the world's greatest protector?",
   "quote" : "Clark Joseph Kent (born Kal-El) (February 29, 1986 - June 22, 2024; resurrected June 30, 2024 - July 12th 2056) is the son of the late Jor-El and the late Lara Lor-Van, the husband of Lois Lane, the father of Jordan Kent and Jonathan Kent, and the last child on Krypton before its destruction."
-}, {
-  "article" : "Frost",
-  "kind" : "character",
-  "text" : "Which former criminal who later joined Team Flash became Hellfrost and absorbed Deathstorm?",
-  "quote" : "Eventually, Frost became Hellfrost and confronted Deathstorm with her newly upgraded powers."
 }, {
   "article" : "Ricardo Diaz",
   "kind" : "character",
@@ -141,7 +136,7 @@
 }, {
   "article" : "Earth",
   "kind" : "place",
-  "text" : "Which third planet orbiting the solar system's yellow sun, home to humans and orbited by a moon, is described in the article?",
+  "text" : "Which third planet orbiting the solar system's yellow sun, home to humans and orbited by a moon?",
   "quote" : "Earth-1 is also currently orbited by a moon."
 }, {
   "article" : "Jefferson Pierce",
@@ -339,11 +334,6 @@
   "text" : "Which character, daughter of Oliver and Felicity, was an undefeated cage fighter called Blackstar before becoming the new Green Arrow in 2040?",
   "quote" : "In an erased future in the original multiverse, she was an undefeated cage fighter in Star City known as \"Blackstar\"."
 }, {
-  "article" : "World War II",
-  "kind" : "event",
-  "text" : "Which conflict on Earth-1 lasted from 1939 to 1945, pitting Nazi Germany, Fascist Italy and Imperial Japan against the United States, Soviet Union and China?",
-  "quote" : "World War II was a war that occurred on Earth-1 in the 1940s, from 1939-1945."
-}, {
   "article" : "Team Flash",
   "kind" : "organization",
   "text" : "Which organization based at S.T.A.R. Labs, led by Barry Allen, aims to protect Central City and stop rogue meta‑humans?",
@@ -351,7 +341,7 @@
 }, {
   "article" : "Zed Martin",
   "kind" : "character",
-  "text" : "Which artist with psychic visions of John Constantine, who escaped the Resurrection Crusade cult and joined his exorcist team, is referred to by a nickname?",
+  "text" : "Which artist with psychic visions of John Constantine escaped the Resurrection Crusade cult and joined his exorcist team?",
   "quote" : "Mary \"Zed\" Martin is an artist who had visions of John Constantine."
 }, {
   "article" : "Bruce Wayne",
@@ -374,11 +364,6 @@
   "text" : "Which Kryptonian Worldkiller, created by the Children of Juru and hosted in Samantha Arias, was born in 1979 and died on June 18, 2018?",
   "quote" : "Reign (1979 – June 18, 2018) was a Kryptonian Worldkiller and until she was physically split into her own entity, thanks to the Harun-El, the alternate personality of Samantha Arias."
 }, {
-  "article" : "World War I",
-  "kind" : "event",
-  "text" : "Which major global conflict on Earth‑2, fought from 1914 to 1918 across European, African and Asia‑Pacific theatres?",
-  "quote" : "World War I was a major global conflict on the Earth of Earth-2, fought in both the European, African, and Asia-Pacific theatres during 1914-18."
-}, {
   "article" : "Godspeed war",
   "kind" : "event",
   "text" : "Which 2021 Central City conflict involved two factions of clones seeking the real August Heart, one aiming to empower him and the other to kill him?",
@@ -391,7 +376,7 @@
 }, {
   "article" : "Team Arrow",
   "kind" : "organization",
-  "text" : "Which vigilante organization founded by Oliver Queen, later becoming an SCPD special ops unit, is described as being nicknamed \"Justice League\" and operating from bases such as The Bunker under his former mayoral campaign office?",
+  "text" : "Which vigilante organization founded by Oliver Queen, later becoming an SCPD special ops unit, nicknamed \"Justice League\" and operating from bases such as The Bunker under his former mayoral campaign office?",
   "quote" : "Team Arrow, coined by Roy Harper and Felicity Smoak, and nicknamed \"Justice League\" by Alena Whitlock, was a vigilante team and later SCPD special ops unit and superhero team operating in Star City."
 }, {
   "article" : "Time travel",
@@ -403,11 +388,6 @@
   "kind" : "character",
   "text" : "Which former Central City district attorney, secret member of Team Flash, and mother of Joanie and Jenna West is known as Virtue?",
   "quote" : "Cecile Horton, also known as Virtue, is the former district attorney of Central City and a member of Team Flash."
-}, {
-  "article" : "Civil War",
-  "kind" : "event",
-  "text" : "Which mid‑19th‑century conflict in the United States involved the Union and the Confederacy and lasted from 1861 to 1865?",
-  "quote" : "The American Civil War, or simply the Civil War, was a war that took place in the mid-19th century from 1861-65 in the United States of America, then divided into the Union and the Confederacy."
 }, {
   "article" : "Daxamite invasion",
   "kind" : "event",
@@ -449,11 +429,6 @@
   "text" : "Which legal document, initiated by Olivia Marsdin on October 24, 2016, was repealed in March 2019 and reinstated in May 2019?",
   "quote" : "The Alien Amnesty Act was initiated by Olivia Marsdin, the then-president of the United States on October 24, 2016."
 }, {
-  "article" : "Cold War",
-  "kind" : "event",
-  "text" : "Which 20th‑century Earth‑1 conflict peaked in 1986 and involved the United States opposing the Soviet Union?",
-  "quote" : "The Cold War was a conflict in the 20th century of Earth-1 timeline."
-}, {
   "article" : "Elseworlds",
   "kind" : "event",
   "text" : "Which multiversal phenomenon created by the Monitor using the Book of Destiny tested heroes by swapping Barry Allen and Oliver Queen’s destinies?",
@@ -491,7 +466,7 @@
 }, {
   "article" : "Rising Darkness",
   "kind" : "event",
-  "text" : "Which event orchestrated by the rogue angel Manny to bring about the end of mankind, linked to incidents in Atlanta and Chicago, is described in the article?",
+  "text" : "Which event orchestrated by the rogue angel Manny to bring about the end of mankind was linked to incidents in Atlanta and Chicago?",
   "quote" : "The Rising Darkness is an event orchestrated by the rogue angel, Manny to bring about the end of mankind."
 }, {
   "article" : "Worldwide Unity Festival",
@@ -508,11 +483,6 @@
   "kind" : "event",
   "text" : "Which celebration in Central City on October 8, 2015 honored the hero who received the key to the city after a misattributed sacrifice?",
   "quote" : "Flash Day was an event celebrated in Central City as tribute to its hero, the Flash to commemorate his heroic acts."
-}, {
-  "article" : "Hanukkah",
-  "kind" : "event",
-  "text" : "Which holiday celebrated over eight days in early to mid December by Jews involves lighting a special candelabrum?",
-  "quote" : "Hanukkah is a holiday celebrated over eight days, usually in early to mid December."
 }, {
   "article" : "Interdimensional extrapolator",
   "kind" : "object",
@@ -544,11 +514,6 @@
   "text" : "Who is the former CatCo programmer who married Ayla, has a daughter Mary, and joined the Legion in the 31st century?",
   "quote" : "Winn Schott, after transitioning from 2018 to the 31st century, married Ayla."
 }, {
-  "article" : "Woodstock",
-  "kind" : "event",
-  "text" : "Which 1969 New York outskirts festival attended by 400,000 hippies became the site of a unicorn‑induced massacre?",
-  "quote" : "Woodstock was a festival in 1969 held in the outskirts of the state of New York."
-}, {
   "article" : "Battle on Earth-Prime",
   "kind" : "event",
   "text" : "Which event dated January 15, 2020 involved the Paragons, Team Arrow, Team Flash, Superfriends and Legends defeating the Anti-Monitor and his shadow demons?",
@@ -564,11 +529,6 @@
   "text" : "Which community event reinstated on a Friday night in 2018 at Robinson, where local residents watched a classic 1920 film and a Bat vigilante was seen gliding after fighting Alice?",
   "quote" : "On a Friday night in 2018, Movie in the Park was reinstated and the first viewing was held in Robinson Park, where a film was projected for maximum viewing."
 }, {
-  "article" : "Halloween",
-  "kind" : "event",
-  "text" : "Which celebration observed on Earth-1 and Earth-Prime on October 31 features supernatural themes?",
-  "quote" : "Halloween is a known celebration observed on Earth-1 and Earth-Prime on October 31 with themes of the supernatural."
-}, {
   "article" : "John Henry Irons",
   "kind" : "character",
   "text" : "Which Earth‑TUD22 soldier, who married Lois Lane and held a vendetta against Superman, later became the hero Steel?",
@@ -576,7 +536,7 @@
 }, {
   "article" : "Man of Tomorrow Prize",
   "kind" : "event",
-  "text" : "Which annual Metropolis event awarding the world's greatest humanitarian, held from 2015 to 2020 and won by Lex Luthor twice, fits this description?",
+  "text" : "Which annual Metropolis event awarding the world's greatest humanitarian, held from 2015 to 2020 and won by Lex Luthor twice?",
   "quote" : "The Man of Tomorrow Prize is an event usually celebrated in Metropolis to award the world's greatest humanitarian."
 }, {
   "article" : "Moira Queen",
@@ -588,11 +548,6 @@
   "kind" : "event",
   "text" : "What event in Central City was caused by the reopening of an unstable wormhole due to Eobard Thawne's future power source and was stopped by Firestorm's sacrifice?",
   "quote" : "The Singularity was an event in Central City caused by the reopening of an unstable wormhole due to Eobard Thawne's future power source, resulting in a destructive black hole that was ultimately stopped by Firestorm's sacrifice with help from the Flash."
-}, {
-  "article" : "2015 California wildfire season",
-  "kind" : "event",
-  "text" : "What event that year involved 8,745 fires burning over 893,000 acres in a U.S. state, causing thousands displaced and prompting the governor and the president to appear together?",
-  "quote" : "By the end of 2015 a total of 8,745 fires were recorded, burning 893,362 acres (3,615 km^2) across the state."
 }, {
   "article" : "2023 California wildfire season",
   "kind" : "event",
@@ -616,7 +571,7 @@
 }, {
   "article" : "Grodd",
   "kind" : "character",
-  "text" : "Which silverback gorilla, experimented on by S.T.A.R. Labs and later becoming a near‑unstoppable enemy of the Flash, fits this description?",
+  "text" : "Which silverback gorilla, experimented on by S.T.A.R. Labs, later became a near-unstoppable enemy of the Flash?",
   "quote" : "Grodd, also known as Gorilla Grodd, is a silverback gorilla that was experimented on; by S.T.A.R. Labs."
 }, {
   "article" : "James Olsen",
@@ -626,7 +581,7 @@
 }, {
   "article" : "Julian Albert",
   "kind" : "character",
-  "text" : "Which historian and former Central City meta‑human CSI, who discovered the Philosopher’s Stone in the Indus Valley and was later possessed as Alchemy, is described here?",
+  "text" : "Which historian and former Central City meta-human CSI, who discovered the Philosopher's Stone in the Indus Valley, was later possessed as Alchemy?",
   "quote" : "Dr. Julian Albert Desmond, known simply as Julian Albert, is a historian and a former crime scene investigator at the Central City Police Department, specializing in meta-humans."
 }, {
   "article" : "Khalil Payne",
@@ -638,11 +593,6 @@
   "kind" : "event",
   "text" : "What hostile attack on Central City on November 28, 2017 interrupted Barry Allen and Iris West's wedding?",
   "quote" : "The Nazi invasion was a hostile attack on the Earth of Earth-Prime by time-traveling Nazis' clones, presumably including Overgirl and Metallo, that interrupted the wedding of Iris West and Barry Allen in 2017."
-}, {
-  "article" : "Thanksgiving",
-  "kind" : "event",
-  "text" : "Which holiday celebrated on Earth‑1, Earth‑19, Earth‑38 and Earth‑Prime involves a feast with turkey, stuffing, cranberry jello and pie?",
-  "quote" : "Thanksgiving is a holiday celebrated on Earth-1, Earth-19, Earth-38, and Earth-Prime by Americans."
 }, {
   "article" : "2020 Peace Prize Award Ceremony",
   "kind" : "event",
@@ -678,11 +628,6 @@
   "kind" : "character",
   "text" : "Who was the Kryptonian husband of Lois Lane and brother of Tal-Rho?",
   "quote" : "Kal-El (died 2021; resurrected from 2022-2024), also known as \"Bizarro\" on Earth-TUD25,, was the son of a late unnamed woman, the brother of the late Tal-Rho, the husband of Lois Lane, and the father of Jonathan and Jordan-El."
-}, {
-  "article" : "Olympics",
-  "kind" : "event",
-  "text" : "What recurring set of sporting events took place on Earth‑Prime, with a known occurrence in Tokyo in 2021?",
-  "quote" : "The Olympics are a recurring set of sporting events that took place on the Earth of Earth-Prime, with one known such event having taken place in Tokyo in 2021."
 }, {
   "article" : "Project Non Nocere",
   "kind" : "object",

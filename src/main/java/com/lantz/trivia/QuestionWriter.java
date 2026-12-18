@@ -57,6 +57,13 @@ public class QuestionWriter {
   private static final ObjectMapper MAPPER = new ObjectMapper();
   private static final Pattern NOT_WORD = Pattern.compile("[^\\p{L}\\p{N}]+");
   private static final Pattern OPENING = Pattern.compile("^(Which|Who|Whose|What|Where)\\b");
+
+  /** Words of a question about the article or its page, not about the thing in the story. */
+  private static final Pattern ABOUT_THE_TEXT =
+      Pattern.compile(
+          "\\b(articles?|pages?|wiki|in the template|this description|described (here|in))\\b",
+          Pattern.CASE_INSENSITIVE);
+
   private static final Pattern SPACES = Pattern.compile("\\s+");
   private static final Set<String> SMALL_WORDS = Set.of("the", "and", "for", "von", "van");
 
@@ -139,6 +146,11 @@ public class QuestionWriter {
           "the question must be one sentence of at most 30 words that begins with Which, Who,"
               + " What or Where and ends in ?");
     }
+    if (ABOUT_THE_TEXT.matcher(question).find()) {
+      return refused(
+          "the question must be about the thing in the story, and may not mention an article, a"
+              + " page, a wiki or a description");
+    }
     final Optional<String> given = givenAway(name, question);
     if (given.isPresent()) return refused("the question used the word \"" + given.get() + "\"");
 
@@ -173,7 +185,10 @@ public class QuestionWriter {
       - One sentence, at most 30 words, ending with a question mark.
       Also give "kind", what "%1$s" is, one of: %2$s.
       If the article is not about one thing inside the story (it is a list, or about the making of
-      the stories, their models, props or merchandise), answer only {"kind": "none"}.
+      the stories, their models, props or merchandise, or it is about a company, a magazine, a
+      book, a game, another show, an actor, or something of the real world such as a holiday, a war
+      or a country), answer only {"kind": "none"}.
+      Never write about "the article" or "the page": the question is about the thing itself.
       Also give "quote": one sentence copied word for word from the text that bears the question out.
       %3$s
       JSON: {"kind": "...", "question": "...", "quote": "..."}
@@ -214,7 +229,8 @@ public class QuestionWriter {
 
   /**
    * The first word of the name that the question uses, which would give the answer away. A longer
-   * word is also given away by a word that begins as it does: "Cardassia" for "Cardassian".
+   * word is also given away by a word that begins as it does ("Cardassia" for "Cardassian") or that
+   * has it inside ("Hellfrost" for "Frost").
    */
   static Optional<String> givenAway(final String name, final String question) {
     final Set<String> used = words(question).collect(Collectors.toSet());
@@ -223,10 +239,18 @@ public class QuestionWriter {
             .filter(w -> w.length() >= STEM)
             .map(w -> w.substring(0, STEM))
             .collect(Collectors.toSet());
-    return words(name)
-        .filter(w -> w.length() >= MIN_WORD && !SMALL_WORDS.contains(w))
+    final List<String> parts =
+        words(name).filter(w -> w.length() >= MIN_WORD && !SMALL_WORDS.contains(w)).toList();
+    // A name of one word can be hidden inside a longer one; a name of several is not looked for
+    // inside other words ("mission" is in "permission").
+    final boolean alone = parts.size() == 1;
+    return parts.stream()
         .filter(
-            w -> used.contains(w) || (w.length() >= STEM && stems.contains(w.substring(0, STEM))))
+            w ->
+                used.contains(w)
+                    || (w.length() >= STEM
+                        && (stems.contains(w.substring(0, STEM))
+                            || (alone && used.stream().anyMatch(u -> u.contains(w))))))
         .findFirst();
   }
 
