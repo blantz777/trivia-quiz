@@ -130,3 +130,7 @@ previous releases, restarts the daemon and runs `smoke.sh trivia-quiz` (a failur
   infobox lines (`species: Klingon`) would give both the answer and same-field wrong answers.
 - A wrong answer can be another name for the right one when the wiki has both (a hero's own name
   and the hero's title as two articles); nothing checks for that.
+
+## Licence
+
+This project is licensed under the GNU General Public License, version 3 or later (GPL-3.0-or-later). See [LICENSE](LICENSE).

@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 Brian Lantz
+
 import { describe, expect, it, vi } from 'vitest'
 import { $, CHOICES, QUIZ, QUIZ_URL, boot, card, choice, flush, make, marks, reply, text, visible } from './helpers.js'
 

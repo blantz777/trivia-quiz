@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 Brian Lantz
+
 // Trivia Quiz's page: pick a topic and a level, then answer the questions (each shows at once
 // whether it was right, and the sentence it rests on), print the quiz, or ask for the answers. A
 // quiz's address (topic, level, seed) brings the same quiz back.

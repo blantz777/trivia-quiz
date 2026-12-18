@@ -1,4 +1,7 @@
 #!/bin/bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 Brian Lantz
+
 # Starts the Trivia Quiz in the foreground (launchd supervises it:
 # deploy/com.lantz.trivia-quiz.plist). Runs the jar next to this script (deployed: ~/ai-env/trivia-quiz)
 # or build/libs (dev).
