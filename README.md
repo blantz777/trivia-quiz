@@ -5,8 +5,8 @@ and get a multiple-choice quiz about that world's people, places, ships and peop
 page (each question shows at once whether it was right, and the sentence of the article it rests
 on), print it with its answers in a line at the foot, or ask for the answers. Java app (Spring
 Boot, port 8098). New 2026-12-15 (cluster-build#54): in Forgejo, CI and cluster-build's composite
-build, and under launchd on defiant (`com.lantz.trivia-quiz`, `~/ai-env/trivia-quiz`) since
-2026-12-16.
+build, and under launchd on defiant (`com.lantz.trivia-quiz`) since
+2026-12-16; a container on `mini1` since 2026-12-17.
 
 **Try it: [www.blantz.net/trivia](https://www.blantz.net/trivia/)**
 
@@ -119,10 +119,7 @@ The rest is `trivia.*`, each explained in the file. A new topic is four lines
 cd frontend && npm run dev                                          # the page alone, on :5183
 ```
 
-`./deploy.sh` checks, builds and hands the jar to `cluster-build/ops/activate.sh`, which keeps the
-previous releases, restarts the daemon and runs `smoke.sh trivia-quiz` (a failure rolls back);
-`./restart.sh` restarts it. Installing the daemon is in the plist's comment
-(`deploy/com.lantz.trivia-quiz.plist`).
+A container on `mini1` since 2026-12-17 (cluster-build#56): `cluster-build/ops/container-deploy.sh trivia-quiz` checks, builds the image if it isn't in the registry, starts it and smoke-tests it (`smoke.sh trivia-quiz`); `--rollback` goes back one image, `--list` shows them. The stack is `cluster-build/ops/containers/mini1/trivia-quiz/compose.yml`. The original on defiant is stopped; its `deploy.sh`, `restart.sh` and `deploy/` plist stay only until the week-later clean-up, and `deploy.sh` no longer works.
 
 ## Not done
 
