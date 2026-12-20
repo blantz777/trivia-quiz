@@ -166,6 +166,10 @@ class QuestionWriterTest {
         "the question must be one sentence of at most 30 words that begins with Which, Who, What"
             + " or Where and ends in ?";
     assertThat(refusal(draft("character", "Who is he?", quote))).isEqualTo(shape);
+    // One letter over the longest, though it begins and ends as a question should.
+    final String tooLong = "Who " + "x".repeat(QuestionWriter.MAX_QUESTION - 4) + "?";
+    assertThat(tooLong).hasSize(QuestionWriter.MAX_QUESTION + 1);
+    assertThat(refusal(draft("character", tooLong, quote))).isEqualTo(shape);
     assertThat(refusal(draft("character", "Who " + "was ".repeat(60) + "he?", quote)))
         .isEqualTo(shape);
     assertThat(refusal(draft("character", "Who was the first Klingon in Starfleet.", quote)))

@@ -17,7 +17,13 @@ package com.lantz.trivia;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
+import ch.qos.logback.classic.Level;
+import ch.qos.logback.classic.Logger;
+import ch.qos.logback.classic.spi.ILoggingEvent;
+import ch.qos.logback.core.read.ListAppender;
+import java.util.List;
 import org.junit.jupiter.api.Test;
+import org.slf4j.LoggerFactory;
 
 class QuestionBankTest {
 
@@ -43,6 +49,28 @@ class QuestionBankTest {
     assertThat(bank.questions("star-wars")).isEmpty();
     assertThat(bank.questions("marvel")).isEmpty();
     assertThat(bank.questions("dune")).isEmpty();
+  }
+
+  @Test
+  void aTopicWithoutAFileIsSaidSoAndOneWithABrokenFileIsSaidToBeUnreadable() {
+    final Logger log = (Logger) LoggerFactory.getLogger(QuestionBank.class);
+    final ListAppender<ILoggingEvent> events = new ListAppender<>();
+    events.start();
+    log.addAppender(events);
+    try {
+      new QuestionBank(Fixtures.props(), "test-questions/");
+    } finally {
+      log.detachAppender(events);
+    }
+    final List<String> warnings =
+        events.list.stream()
+            .filter(e -> e.getLevel() == Level.WARN)
+            .map(ILoggingEvent::getFormattedMessage)
+            .toList();
+    assertThat(warnings)
+        .anyMatch(m -> m.equals("star-wars has no questions file (test-questions/star-wars.json)"))
+        .anyMatch(m -> m.startsWith("test-questions/marvel.json can't be read: "))
+        .noneMatch(m -> m.startsWith("test-questions/star-wars.json can't be read"));
   }
 
   @Test

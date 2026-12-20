@@ -25,6 +25,19 @@ import org.junit.jupiter.api.Test;
 
 class QuizMakerTest {
 
+  private static final String[] EXPECTED = {
+    "L31 L18 L21 L28",
+    "L34 L6 L10 L31",
+    "P12 P1 P21 P4",
+    "L28 L2 L20 L27",
+    "P17 P8 P15 P16",
+    "L33 L3 L11 L21",
+    "P35 P13 P31 P1",
+    "P33 P23 P11 P36",
+    "L27 L37 L22 L13",
+    "P19 P5 P32 P8",
+  };
+
   @Test
   void theSameTopicLevelAndSeedMakeTheSameQuiz() {
     final List<Question> bank = Fixtures.bank(40, 40);
@@ -43,6 +56,14 @@ class QuizMakerTest {
             QuizMaker.make("star-trek", Level.HARD, 42, Fixtures.bank(10, 0)).items().stream()
                 .map(Quiz.Item::question)
                 .toList());
+  }
+
+  @Test
+  void aSeedAndLevelAlwaysDrawTheSameQuestionsInTheSameOrder() {
+    final Quiz quiz = QuizMaker.make("t", Level.MEDIUM, 42, Fixtures.bank(40, 40));
+    assertThat(quiz.items())
+        .extracting(i -> String.join(" ", i.choices()))
+        .containsExactly(EXPECTED);
   }
 
   @Test

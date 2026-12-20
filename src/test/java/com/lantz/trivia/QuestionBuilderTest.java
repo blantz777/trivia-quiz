@@ -24,6 +24,9 @@ import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
+import ch.qos.logback.classic.Logger;
+import ch.qos.logback.classic.spi.ILoggingEvent;
+import ch.qos.logback.core.read.ListAppender;
 import com.lantz.appcommons.Library;
 import com.lantz.appcommons.testing.DirectExecutorService;
 import com.lantz.trivia.Articles.Article;
@@ -33,6 +36,7 @@ import java.util.List;
 import java.util.Optional;
 import java.util.stream.IntStream;
 import org.junit.jupiter.api.Test;
+import org.slf4j.LoggerFactory;
 
 class QuestionBuilderTest {
 
@@ -127,6 +131,33 @@ class QuestionBuilderTest {
         .extracting(Question::article)
         .containsExactly("A3", "A4");
     verify(writer, never()).write("A0", "  \n");
+  }
+
+  @Test
+  void eachBatchSaysHowManyArticlesHaveBeenWorkedThrough() throws Exception {
+    articles(QuestionBuilder.BATCH + 2);
+    final Logger log = (Logger) LoggerFactory.getLogger(QuestionBuilder.class);
+    final ListAppender<ILoggingEvent> events = new ListAppender<>();
+    events.start();
+    log.addAppender(events);
+    try {
+      builder(100).build(Fixtures.TREK, List.of(), saved::add);
+    } finally {
+      log.detachAppender(events);
+    }
+    assertThat(events.list)
+        .extracting(ILoggingEvent::getFormattedMessage)
+        .contains(
+            "star-trek: "
+                + QuestionBuilder.BATCH
+                + " questions from the first "
+                + QuestionBuilder.BATCH
+                + " articles",
+            "star-trek: "
+                + (QuestionBuilder.BATCH + 2)
+                + " questions from the first "
+                + (QuestionBuilder.BATCH + 2)
+                + " articles");
   }
 
   @Test
