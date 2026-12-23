@@ -5,7 +5,7 @@ and get a multiple-choice quiz about that world's people, places, ships and peop
 page (each question shows at once whether it was right, and the sentence of the article it rests
 on), print it with its answers in a line at the foot, or ask for the answers. Java app (Spring
 Boot, port 8098). New 2026-12-15 (cluster-build#54): in Forgejo, CI and cluster-build's composite
-build, and under launchd on defiant (`com.lantz.trivia-quiz`) since
+build, and under launchd on defiant (`net.blantz.trivia-quiz`) since
 2026-12-16; a container on `mini1` since 2026-12-17.
 
 **Try it: [www.blantz.net/trivia](https://www.blantz.net/trivia/)**

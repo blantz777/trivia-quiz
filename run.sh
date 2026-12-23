@@ -3,7 +3,7 @@
 # Copyright (C) 2026 Brian Lantz
 
 # Starts the Trivia Quiz in the foreground (launchd supervises it:
-# deploy/com.lantz.trivia-quiz.plist). Runs the jar next to this script (deployed: ~/ai-env/trivia-quiz)
+# deploy/net.blantz.trivia-quiz.plist). Runs the jar next to this script (deployed: ~/ai-env/trivia-quiz)
 # or build/libs (dev).
 set -euo pipefail
 DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"

@@ -8,16 +8,16 @@
 
   Install (once):
     mkdir -p ~/ai-env/trivia-quiz && ~/git/ai/trivia-quiz/deploy.sh    (or copy the jar + run.sh there by hand)
-    sudo cp ~/git/ai/trivia-quiz/deploy/com.lantz.trivia-quiz.plist /Library/LaunchDaemons/
-    sudo chown root:wheel /Library/LaunchDaemons/com.lantz.trivia-quiz.plist
-    sudo chmod 644 /Library/LaunchDaemons/com.lantz.trivia-quiz.plist
-    sudo launchctl bootstrap system /Library/LaunchDaemons/com.lantz.trivia-quiz.plist
-  Restart: ~/git/ai/trivia-quiz/restart.sh   Stop / uninstall: sudo launchctl bootout system/com.lantz.trivia-quiz
+    sudo cp ~/git/ai/trivia-quiz/deploy/net.blantz.trivia-quiz.plist /Library/LaunchDaemons/
+    sudo chown root:wheel /Library/LaunchDaemons/net.blantz.trivia-quiz.plist
+    sudo chmod 644 /Library/LaunchDaemons/net.blantz.trivia-quiz.plist
+    sudo launchctl bootstrap system /Library/LaunchDaemons/net.blantz.trivia-quiz.plist
+  Restart: ~/git/ai/trivia-quiz/restart.sh   Stop / uninstall: sudo launchctl bootout system/net.blantz.trivia-quiz
 -->
 <plist version="1.0">
 <dict>
   <key>Label</key>
-  <string>com.lantz.trivia-quiz</string>
+  <string>net.blantz.trivia-quiz</string>
 
   <key>UserName</key>
   <string>brian</string>
