@@ -95,15 +95,20 @@ export function verdict(got, all) {
   return { emoji: '📚', title: 'Good try!' }
 }
 
-/** Every question is answered: says how it went, and drops paper over the page for a perfect score. */
+/** Where a finished quiz is told: above the questions, and again below them, over the buttons. */
+const DONE = ['done', 'done-foot']
+
+/** Every question is answered: says how it went, twice, and drops paper over the page for a perfect score. */
 function finished() {
   const got = right()
   const all = quiz.items.length
   const said = verdict(got, all)
-  el('done-emoji').textContent = said.emoji
-  el('done-title').textContent = said.title
-  el('done-sub').textContent = `You got ${got} of ${all} right.`
-  el('done').classList.remove('hidden')
+  for (const id of DONE) {
+    el(`${id}-emoji`).textContent = said.emoji
+    el(`${id}-title`).textContent = said.title
+    el(`${id}-sub`).textContent = `You got ${got} of ${all} right.`
+    el(id).classList.remove('hidden')
+  }
   if (got < all) return
   // Spread by the piece's number, not by chance: across the page, a few at a time.
   el('confetti').innerHTML = Array.from({ length: PIECES }, (_, i) =>
@@ -112,7 +117,7 @@ function finished() {
 
 /** A new quiz, or none: nothing is finished. */
 function unfinished() {
-  el('done').classList.add('hidden')
+  for (const id of DONE) el(id).classList.add('hidden')
   el('confetti').innerHTML = ''
 }
 
